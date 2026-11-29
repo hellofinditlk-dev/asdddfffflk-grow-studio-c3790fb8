@@ -8,6 +8,7 @@ import { digitalMarketingFaqPrerender } from "./scripts/digital-marketing-faq-pr
 import { eventManagementPrerender } from "./scripts/event-management-prerender";
 import { eventPlanningPrerender } from "./scripts/event-planning-prerender";
 import { eventArticlesPrerender } from "./scripts/event-articles-prerender";
+import { careerArticlesPrerender } from "./scripts/career-articles-prerender";
 import { productPhotographyPrerender } from "./scripts/product-photography-prerender";
 import { digitalMarketingServicesPrerender } from "./scripts/digital-marketing-services-prerender";
 import { buildPackPrerender } from "./scripts/build-pack-prerender";
@@ -21,7 +22,7 @@ export default defineConfig(({ mode }) => ({
       overlay: false,
     },
   },
-  plugins: [react(), mode === "development" && componentTagger(), newPagePrerender(), telesalesPrerender(), digitalMarketingFaqPrerender(), eventManagementPrerender(), eventPlanningPrerender(), eventArticlesPrerender(), productPhotographyPrerender(), digitalMarketingServicesPrerender(), buildPackPrerender()].filter(Boolean),
+  plugins: [react(), mode === "development" && componentTagger(), newPagePrerender(), telesalesPrerender(), digitalMarketingFaqPrerender(), eventManagementPrerender(), eventPlanningPrerender(), eventArticlesPrerender(), careerArticlesPrerender(), productPhotographyPrerender(), digitalMarketingServicesPrerender(), buildPackPrerender()].filter(Boolean),
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),

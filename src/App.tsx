@@ -66,6 +66,7 @@ const InstagramMarketing = lazy(() => import("./pages/InstagramMarketing"));
 const EventManagement = lazy(() => import("./pages/EventManagement"));
 const EventPlanningSriLanka = lazy(() => import("./pages/EventPlanningSriLanka"));
 const EventArticle = lazy(() => import("./pages/EventArticle"));
+const CareerArticle = lazy(() => import("./pages/CareerArticle"));
 const DigitalMarketingFaq = lazy(() => import("./pages/DigitalMarketingFaq"));
 const CorporateEventManagement = lazy(() => import("./pages/CorporateEventManagement"));
 const WeddingPlanning = lazy(() => import("./pages/WeddingPlanning"));
@@ -591,6 +592,7 @@ const AppContent = () => {
               <Route path="/label-design-sri-lanka" element={<DesignSubService />} />
               <Route path="/event-management-sri-lanka" element={<EventManagement />} />
               <Route path="/event-planning-sri-lanka" element={<EventPlanningSriLanka />} />
+              <Route path="/blog/digital-marketing-jobs-sri-lanka" element={<CareerArticle slug="digital-marketing-jobs-sri-lanka" />} />
               <Route path="/blog/event-venues-colombo-guide" element={<EventArticle slug="event-venues-colombo-guide" />} />
               <Route path="/blog/event-decoration-ideas-sri-lanka" element={<EventArticle slug="event-decoration-ideas-sri-lanka" />} />
               <Route path="/blog/graduation-inauguration-ceremony-planning-sri-lanka" element={<EventArticle slug="graduation-inauguration-ceremony-planning-sri-lanka" />} />

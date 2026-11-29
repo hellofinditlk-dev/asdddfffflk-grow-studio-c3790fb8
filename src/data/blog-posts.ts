@@ -722,6 +722,13 @@ export const blogPosts: BlogPost[] = [
     keyword: "Ecommerce Marketing Sri Lanka",
   },
   {
+    slug: "digital-marketing-jobs-sri-lanka",
+    title: "Digital Marketing Jobs in Sri Lanka: Skills, Courses and How to Start (2026)",
+    excerpt: "The main digital marketing jobs in Sri Lanka, the skills each needs, how to choose a course, free learning, portfolios, internships and applying.",
+    date: "2026-11-29",
+    keyword: "Digital Marketing Jobs Sri Lanka",
+  },
+  {
     slug: "event-budget-planning-sri-lanka",
     title: "Event Budget Planning in Sri Lanka: What to Include and Where Costs Go",
     excerpt: "The cost categories to include in an event budget in Sri Lanka, how to compare quotes, contingency and a simple budget template.",
