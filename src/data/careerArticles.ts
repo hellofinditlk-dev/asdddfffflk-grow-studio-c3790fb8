@@ -104,6 +104,7 @@ export const careerArticles: CareerArticle[] = [
         title: "How to Find and Apply for Digital Marketing Jobs",
         paragraphs: [
           "Vacancies appear on job websites, LinkedIn, company Facebook pages and agency careers pages. Follow the agencies and brands you would like to work for, because many share openings on social media first.",
+          "Before applying, explore the services offered by Cypher Digital, a [digital marketing agency Sri Lanka](/), to understand the kinds of client projects you could support.",
           "Tailor every application. Read the duties and match your CV and portfolio to them. If a role asks for Meta ads experience, put your ads campaign plan first. If it asks for content in Sinhala, include Sinhala samples. Keep your CV to one or two pages and add a link to your portfolio near the top.",
           "Prepare for interviews by reviewing the company's own social media pages and ads. Arrive with two or three practical suggestions. Employers remember candidates who have already thought about their business.",
           "You can see the [current job vacancies](/careers) at Cypher Digital on our careers page. Roles are posted with their requirements and closing dates.",
