@@ -25,6 +25,7 @@ export const careerArticles: CareerArticle[] = [
         title: "The Main Digital Marketing Jobs You Will See Advertised",
         paragraphs: [
           "Job titles vary from company to company, but most digital marketing vacancies in Sri Lanka fall into a few groups. Reading the duties, not only the title, tells you what the employer actually needs.",
+          "If you are ready to apply, see our open roles for [graphic designer jobs in Sri Lanka](/careers/graphic-designer-jobs-sri-lanka), [video editor jobs in Sri Lanka](/careers/video-editor-jobs-sri-lanka), [social media jobs in Sri Lanka](/careers/social-media-jobs-sri-lanka), [content specialist jobs in Sri Lanka](/careers/content-specialist-jobs-sri-lanka), [digital marketing executive jobs in Sri Lanka](/careers/digital-marketing-executive-jobs-sri-lanka), [digital marketing manager jobs in Sri Lanka](/careers/digital-marketing-manager-jobs-sri-lanka) and the [marketing internship in Sri Lanka](/careers/marketing-internship-sri-lanka).",
         ],
         list: [
           "Social media executive or coordinator: plans and publishes posts, replies to comments and messages, and reports on page growth. Close to the work behind professional social media management.",
