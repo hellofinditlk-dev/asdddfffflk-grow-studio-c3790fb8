@@ -26,7 +26,6 @@ const socialItems = [
 
 const navLinks = [
   { label: "Google Ads", path: "/google-ads-sri-lanka" },
-  { label: "Graphic Design", path: "/graphic-design-sri-lanka" },
   { label: "AI Visibility", path: "/ai-visibility-sri-lanka" },
   { label: "AI Video", path: "/ai-video-production-sri-lanka" },
   { label: "Launches & Events", path: "/launch-campaigns-sri-lanka" },
