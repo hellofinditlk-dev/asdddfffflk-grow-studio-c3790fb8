@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import SEOHead from "@/components/SEOHead";
 import { launchCampaignsHtml } from "@/data/launchCampaignsHtml";
 import "@/styles/launch-campaigns.css";
+import { launchCampaignsSchema } from "@/lib/launchCampaignsSeo";
 
 const TITLE = "Launch & Awareness Campaigns + Event Management Sri Lanka | Cypher Digital";
 const DESCRIPTION =
@@ -9,6 +10,18 @@ const DESCRIPTION =
 
 const LaunchCampaignsSriLanka = () => {
   const ref = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    let schema = document.querySelector("script[data-launch-campaigns-schema]") as HTMLScriptElement | null;
+    if (!schema) {
+      schema = document.createElement("script");
+      schema.type = "application/ld+json";
+      schema.setAttribute("data-launch-campaigns-schema", "");
+      document.head.appendChild(schema);
+    }
+    schema.text = JSON.stringify(launchCampaignsSchema());
+    return () => { schema?.remove(); };
+  }, []);
 
   useEffect(() => {
     const root = ref.current;
