@@ -7,6 +7,7 @@ const PAGE_WHATSAPP_NUMBERS: Record<string, string> = {
   "/event-management-sri-lanka": "94760317477",
   "/event-marketing-sri-lanka": "94760317477",
   "/event-planning-sri-lanka": "94760317477",
+  "/launch-campaigns-sri-lanka": "94760317477",
   "/blog/event-venues-colombo-guide": "94760317477",
   "/blog/event-decoration-ideas-sri-lanka": "94760317477",
   "/blog/graduation-inauguration-ceremony-planning-sri-lanka": "94760317477",
