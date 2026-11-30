@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { isCareerPage } from "@/lib/careerPages";
 
-describe("career pages hide the floating WhatsApp button", () => {
+describe("career pages hide the floating WhatsApp and Call buttons", () => {
   it.each([
     "/careers",
     "/careers/",

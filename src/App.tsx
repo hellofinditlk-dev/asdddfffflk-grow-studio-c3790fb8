@@ -627,7 +627,7 @@ const AppContent = () => {
         <Footer />
         {/* Hidden on career pages: applicants use the application form instead of sending CVs by chat. */}
         {!isCareerPage(pathname) && <WhatsAppButton />}
-        <FloatingCallButton />
+        {!isCareerPage(pathname) && <FloatingCallButton />}
         <BlogCTAInjector />
         <SocialOpportunityIncomingLinks />
   </>;

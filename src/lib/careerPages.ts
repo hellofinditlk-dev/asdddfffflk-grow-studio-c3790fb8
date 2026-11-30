@@ -2,8 +2,9 @@ import { careerArticles } from "@/data/careerArticles";
 
 /**
  * Career pages are the vacancies list, every vacancy detail page and the
- * career-guidance articles. The floating WhatsApp button is hidden there so
- * applicants go through the application form instead of sending CVs by chat.
+ * career-guidance articles. The floating WhatsApp and Call buttons are hidden
+ * there so applicants go through the application form instead of sending CVs
+ * by chat or phone.
  */
 const CAREER_PREFIXES = ["/careers"];
 
