@@ -8,6 +8,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import RelatedNewServices from "@/components/RelatedNewServices";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import { isCareerPage } from "@/lib/careerPages";
 import FloatingCallButton from "@/components/FloatingCallButton";
 import BlogCTAInjector from "@/components/BlogCTAInjector";
 import ServiceStickyCTA from "@/components/ServiceStickyCTA";
@@ -624,7 +625,8 @@ const AppContent = () => {
         </SiteShell>
         <RelatedNewServices />
         <Footer />
-        <WhatsAppButton />
+        {/* Hidden on career pages: applicants use the application form instead of sending CVs by chat. */}
+        {!isCareerPage(pathname) && <WhatsAppButton />}
         <FloatingCallButton />
         <BlogCTAInjector />
         <SocialOpportunityIncomingLinks />
