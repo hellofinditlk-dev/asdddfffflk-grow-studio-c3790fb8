@@ -94,6 +94,11 @@ const META_MAP: Record<string, { title: string; description: string; h1: string 
     description: "AI-powered video production in Sri Lanka. AI avatars, product videos, Reels, TikToks & ad creatives in Sinhala, Tamil & English from LKR 15,000. 48hr turnaround by Cypher Digital.",
     h1: "AI Video Production Sri Lanka – AI Avatars, Reels & Ads That Convert",
   },
+  "/launch-campaigns-sri-lanka": {
+    title: "Launch & Awareness Campaigns + Event Management Sri Lanka | Cypher Digital",
+    description: "Product launches, showroom openings, open days, graduations and big announcements. Cypher Digital creates huge reach in days, with campaign-only and campaign + event packages across Sri Lanka.",
+    h1: "Make all of Sri Lanka hear about your product launch.",
+  },
   "/social-media-advertising-sri-lanka": {
     title: "Social Media Advertising Sri Lanka | Paid Social Agency | Cypher Digital",
     description: "Social media advertising in Sri Lanka — Facebook, Instagram, TikTok and LinkedIn ad campaigns built for leads and sales. Targeting, creative, retargeting and transparent reporting.",
