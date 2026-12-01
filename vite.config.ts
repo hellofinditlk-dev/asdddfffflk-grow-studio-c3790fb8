@@ -10,6 +10,7 @@ import { eventPlanningPrerender } from "./scripts/event-planning-prerender";
 import { eventArticlesPrerender } from "./scripts/event-articles-prerender";
 import { careerArticlesPrerender } from "./scripts/career-articles-prerender";
 import { productPhotographyPrerender } from "./scripts/product-photography-prerender";
+import { chatgptAdsPrerender } from "./scripts/chatgpt-ads-prerender";
 import { digitalMarketingServicesPrerender } from "./scripts/digital-marketing-services-prerender";
 import { buildPackPrerender } from "./scripts/build-pack-prerender";
 import { launchCampaignsPrerender } from "./scripts/launch-campaigns-prerender";
@@ -23,7 +24,7 @@ export default defineConfig(({ mode }) => ({
       overlay: false,
     },
   },
-  plugins: [react(), mode === "development" && componentTagger(), newPagePrerender(), telesalesPrerender(), digitalMarketingFaqPrerender(), eventManagementPrerender(), eventPlanningPrerender(), eventArticlesPrerender(), careerArticlesPrerender(), productPhotographyPrerender(), digitalMarketingServicesPrerender(), buildPackPrerender(), launchCampaignsPrerender()].filter(Boolean),
+  plugins: [react(), mode === "development" && componentTagger(), newPagePrerender(), telesalesPrerender(), digitalMarketingFaqPrerender(), eventManagementPrerender(), eventPlanningPrerender(), eventArticlesPrerender(), careerArticlesPrerender(), productPhotographyPrerender(), digitalMarketingServicesPrerender(), buildPackPrerender(), launchCampaignsPrerender(), chatgptAdsPrerender()].filter(Boolean),
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),

@@ -60,7 +60,7 @@ export const chatgptAdsSteps = [
 ];
 
 export const chatgptAdsIndustries = [
-  "[Education institutes and campuses](/blog/digital-marketing-education-sri-lanka): students compare courses, fees and universities in detail.",
+  "[Education institutes and campuses](/blog/digital-marketing-schools-tuition-classes-sri-lanka): students compare courses, fees and universities in detail.",
   "[Hospitals, clinics and channelling centres](/blog/digital-marketing-healthcare-sri-lanka): patients research doctors, treatments and prices.",
   "[Real estate developers and agents](/blog/real-estate-digital-marketing-sri-lanka-lead-generation): buyers compare apartments, land and loan options.",
   "[Salons and spas](/blog/how-salons-spas-attract-clients-online-sri-lanka): customers ask for treatments, bridal packages and nearby options.",

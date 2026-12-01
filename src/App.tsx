@@ -265,6 +265,7 @@ const ProgrammaticAdvertising = lazy(() => import("./pages/ProgrammaticAdvertisi
 const OurWork = lazy(() => import("./pages/OurWork"));
 const ReelCreation = lazy(() => import("./pages/ReelCreation"));
 const ProductPhotographySriLanka = lazy(() => import("./pages/ProductPhotographySriLanka"));
+const ChatgptAdsSriLanka = lazy(() => import("./pages/ChatgptAdsSriLanka"));
 const LaunchCampaignsSriLanka = lazy(() => import("./pages/LaunchCampaignsSriLanka"));
 const SocialMediaAdvertising = lazy(() => import("./pages/SocialMediaAdvertising"));
 const SocialMediaCampaigns = lazy(() => import("./pages/SocialMediaCampaigns"));
@@ -557,6 +558,7 @@ const AppContent = () => {
               <Route path="/our-work" element={<OurWork />} />
               <Route path="/reel-creation-sri-lanka" element={<ReelCreation />} />
               <Route path="/product-photography-sri-lanka" element={<ProductPhotographySriLanka />} />
+              <Route path="/chatgpt-ads-sri-lanka" element={<ChatgptAdsSriLanka />} />
               <Route path="/launch-campaigns-sri-lanka" element={<LaunchCampaignsSriLanka />} />
               <Route path="/social-media-advertising-sri-lanka" element={<SocialMediaAdvertising />} />
               <Route path="/social-media-campaigns-sri-lanka" element={<SocialMediaCampaigns />} />
