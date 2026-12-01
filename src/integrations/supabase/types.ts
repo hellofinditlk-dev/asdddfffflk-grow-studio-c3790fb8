@@ -83,6 +83,36 @@ export type Database = {
         }
         Relationships: []
       }
+      contact_followups: {
+        Row: {
+          contacted_by: string
+          id: string
+          record_id: string
+          record_kind: string
+          status: string
+          updated_at: string
+          updated_by: string | null
+        }
+        Insert: {
+          contacted_by: string
+          id?: string
+          record_id: string
+          record_kind: string
+          status?: string
+          updated_at?: string
+          updated_by?: string | null
+        }
+        Update: {
+          contacted_by?: string
+          id?: string
+          record_id?: string
+          record_kind?: string
+          status?: string
+          updated_at?: string
+          updated_by?: string | null
+        }
+        Relationships: []
+      }
       cta_clicks: {
         Row: {
           created_at: string
