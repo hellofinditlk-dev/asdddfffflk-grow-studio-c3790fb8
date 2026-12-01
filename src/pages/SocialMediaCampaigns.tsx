@@ -299,6 +299,83 @@ const sections: ClusterSection[] = [
     ),
   },
   {
+    id: "how-to-plan",
+    h2: "How to plan a social media campaign in Sri Lanka, step by step",
+    intro:
+      "This is the order we follow for every social media campaign in Sri Lanka, whether it is a two-week promotion or a ten-week season push.",
+    body: (
+      <>
+        <ol className="list-decimal pl-5">
+          <li><strong>Set one objective</strong> — awareness, leads, sales, registrations or applications. Pick one.</li>
+          <li><strong>Define the audience</strong> — location radius, language, age band, interests and past customers.</li>
+          <li><strong>Write the offer</strong> — a price, a deadline, a limited number of slots or a clear reason to act now.</li>
+          <li><strong>Fix the period</strong> — start date, end date and the lead time needed for shoots and approvals.</li>
+          <li><strong>Choose platforms</strong> — Facebook, Instagram, TikTok or LinkedIn, based on where the audience is.</li>
+          <li><strong>Plan the creative</strong> — two to four different angles, in Sinhala, Tamil or English as needed.</li>
+          <li><strong>Split the budget</strong> — cold audience, engaged audience and retargeting, with ad spend kept separate from fees.</li>
+          <li><strong>Prepare the response path</strong> — WhatsApp, inbox or a landing page that shows the price and next step.</li>
+          <li><strong>Launch and watch the first week</strong> — check delivery, cost per result and enquiry quality daily.</li>
+          <li><strong>Review and report</strong> — compare the result with the number agreed at the start and plan the next campaign.</li>
+        </ol>
+      </>
+    ),
+  },
+  {
+    id: "boost-vs-campaign",
+    h2: "Boosting a Facebook post vs running a proper campaign",
+    intro:
+      "Many Sri Lankan businesses start by pressing the Boost button. It is quick, but it is not the same as a planned campaign.",
+    body: (
+      <>
+        <p>
+          A boosted post pushes one piece of content to a broad audience with limited targeting and almost no testing.
+          It can help a post reach more people, but it rarely gives a clear cost per enquiry or sale.
+        </p>
+        <p>
+          A campaign built in Meta Ads Manager uses a chosen objective, separate audiences, several creatives,
+          retargeting and conversion tracking. That is what lets you see which message produced enquiries and move
+          budget toward it. Detailed ad setup is covered on our{" "}
+          <Link to="/facebook-ads-sri-lanka" className="text-primary hover:underline">
+            Facebook ads
+          </Link>{" "}
+          page.
+        </p>
+        <ul className="list-disc pl-5">
+          <li><strong>Boost suits:</strong> a single announcement, an event reminder, extra reach on a post already doing well</li>
+          <li><strong>A campaign suits:</strong> leads, sales, launches, intakes, bookings and anything you need to measure</li>
+        </ul>
+      </>
+    ),
+  },
+  {
+    id: "campaign-ideas",
+    h2: "Social media campaign ideas for Sri Lankan businesses",
+    intro: "Starting points we adapt to the business, the offer and the season. They are ideas, not results claims.",
+    body: (
+      <>
+        <ul className="list-disc pl-5">
+          <li><strong>Avurudu bundle countdown</strong> — a seven-day Stories countdown with a limited family pack</li>
+          <li><strong>Behind-the-counter Reels</strong> — staff showing how the product is made, packed or delivered</li>
+          <li><strong>Customer question series</strong> — short videos answering the five questions people ask on WhatsApp</li>
+          <li><strong>Intake deadline campaign</strong> — course details, lecturer introduction and a fixed enrolment date</li>
+          <li><strong>Site visit weekend</strong> — property walk-through Reels with a booking slot for the weekend</li>
+          <li><strong>Before-and-after proof</strong> — real client results for salons, clinics, cleaning and renovation work</li>
+          <li><strong>Local radius offer</strong> — a branch-opening discount shown only within a few kilometres</li>
+          <li><strong>User-generated content drive</strong> — customers share photos with your product for a monthly prize</li>
+          <li><strong>Win-back retargeting</strong> — a returning-customer offer shown to past enquirers and buyers</li>
+          <li><strong>Hiring campaign</strong> — role, location, pay range where available and a simple way to apply</li>
+        </ul>
+        <p>
+          For bigger moments such as a launch or an exhibition, see{" "}
+          <Link to="/event-marketing-sri-lanka" className="text-primary hover:underline">
+            event marketing
+          </Link>
+          .
+        </p>
+      </>
+    ),
+  },
+  {
     id: "mistakes",
     h2: "Why campaigns fail",
     body: (
@@ -392,6 +469,18 @@ const faqs = [
   {
     q: "Can you rescue a campaign that is already running badly?",
     a: "Often. We audit the objective, audience structure, creative and conversion path first, tell you what is wrong, and only then propose changes or additional spend.",
+  },
+  {
+    q: "Is boosting a Facebook post the same as a social media campaign?",
+    a: "No. Boosting pushes one post to more people with basic targeting. A campaign uses a set objective, chosen audiences, several creatives, retargeting and tracking, so you can measure the cost per enquiry or sale.",
+  },
+  {
+    q: "What are good social media campaign ideas for a small business in Sri Lanka?",
+    a: "Festival countdowns, intake deadline campaigns, local radius branch offers, before-and-after proof, customer question videos, user-generated content drives and retargeting offers for past enquirers all work well when they carry one clear offer.",
+  },
+  {
+    q: "What are the steps to plan a social media campaign?",
+    a: "Set one objective, define the audience, write the offer, fix the period, choose platforms, plan two to four creative angles, split the budget, prepare the WhatsApp or landing page response path, launch, then review against the agreed number.",
   },
 ];
 
