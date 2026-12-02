@@ -34,3 +34,4 @@
 - Render the remaining build-pack pages from their dedicated allowlist through lazy wrappers and a pack-only layout/form; share schema and safe Markdown with capped initial HTML so existing templates stay unchanged.
 - Prerender the launch campaigns route from its supplied HTML dataset with shared schema (FAQs parsed from that markup) so crawlers get identical copy without changing other pages.
 - Keep the ChatGPT Ads page copy, schema and route-only prerender in dedicated modules; show "Price on request" and no availability dates until the owner supplies them, since ChatGPT ads are still rolling out.
+- Keep the SEO/AEO/GEO service pages in `src/data/seoAeo/` with their own capped prerender, reusing the build-pack layout unchanged, so existing SEO pages and build-pack templates stay untouched.

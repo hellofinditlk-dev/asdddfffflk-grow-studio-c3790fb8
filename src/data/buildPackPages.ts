@@ -919,7 +919,15 @@ export const buildPackLinkedRoutes: string[] = [
   "/website-ui-design-sri-lanka",
   "/wedding-planning-sri-lanka",
   "/whatsapp-marketing-sri-lanka",
-  "/youtube-ads-sri-lanka"
+  "/youtube-ads-sri-lanka",
+  "/chatgpt-ads-sri-lanka",
+  "/seo-consultant-sri-lanka",
+  "/seo-company-sri-lanka",
+  "/aeo-services-sri-lanka",
+  "/generative-engine-optimization-sri-lanka",
+  "/seo-audit-sri-lanka",
+  "/local-seo-services-sri-lanka",
+  "/blog/aeo-vs-seo-vs-geo-sri-lanka"
 ];
 export const buildPackOmissions = [
   {

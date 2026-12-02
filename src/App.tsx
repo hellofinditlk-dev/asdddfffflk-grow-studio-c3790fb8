@@ -266,6 +266,7 @@ const OurWork = lazy(() => import("./pages/OurWork"));
 const ReelCreation = lazy(() => import("./pages/ReelCreation"));
 const ProductPhotographySriLanka = lazy(() => import("./pages/ProductPhotographySriLanka"));
 const ChatgptAdsSriLanka = lazy(() => import("./pages/ChatgptAdsSriLanka"));
+const SeoAeoPage = lazy(() => import("./pages/SeoAeoPage"));
 const LaunchCampaignsSriLanka = lazy(() => import("./pages/LaunchCampaignsSriLanka"));
 const SocialMediaAdvertising = lazy(() => import("./pages/SocialMediaAdvertising"));
 const SocialMediaCampaigns = lazy(() => import("./pages/SocialMediaCampaigns"));
@@ -559,6 +560,13 @@ const AppContent = () => {
               <Route path="/reel-creation-sri-lanka" element={<ReelCreation />} />
               <Route path="/product-photography-sri-lanka" element={<ProductPhotographySriLanka />} />
               <Route path="/chatgpt-ads-sri-lanka" element={<ChatgptAdsSriLanka />} />
+              <Route path="/seo-consultant-sri-lanka" element={<SeoAeoPage path="/seo-consultant-sri-lanka" />} />
+              <Route path="/seo-company-sri-lanka" element={<SeoAeoPage path="/seo-company-sri-lanka" />} />
+              <Route path="/aeo-services-sri-lanka" element={<SeoAeoPage path="/aeo-services-sri-lanka" />} />
+              <Route path="/generative-engine-optimization-sri-lanka" element={<SeoAeoPage path="/generative-engine-optimization-sri-lanka" />} />
+              <Route path="/seo-audit-sri-lanka" element={<SeoAeoPage path="/seo-audit-sri-lanka" />} />
+              <Route path="/local-seo-services-sri-lanka" element={<SeoAeoPage path="/local-seo-services-sri-lanka" />} />
+              <Route path="/blog/aeo-vs-seo-vs-geo-sri-lanka" element={<SeoAeoPage path="/blog/aeo-vs-seo-vs-geo-sri-lanka" />} />
               <Route path="/launch-campaigns-sri-lanka" element={<LaunchCampaignsSriLanka />} />
               <Route path="/social-media-advertising-sri-lanka" element={<SocialMediaAdvertising />} />
               <Route path="/social-media-campaigns-sri-lanka" element={<SocialMediaCampaigns />} />

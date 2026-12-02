@@ -1898,6 +1898,8 @@ export default async function handler(request: Request, context: any) {
   if (path === "/digital-marketing-services-sri-lanka" || path === "/digital-marketing-services-sri-lanka/index.html") return context.next();
   if (path === "/product-photography-sri-lanka" || path === "/product-photography-sri-lanka/index.html") return context.next();
   if (path === "/chatgpt-ads-sri-lanka" || path === "/chatgpt-ads-sri-lanka/index.html") return context.next();
+  // SEO/AI search pages ship complete generated content and metadata.
+  if (/^\/(seo-consultant-sri-lanka|seo-company-sri-lanka|aeo-services-sri-lanka|generative-engine-optimization-sri-lanka|seo-audit-sri-lanka|local-seo-services-sri-lanka|blog\/aeo-vs-seo-vs-geo-sri-lanka)(\/index\.html)?$/.test(path)) return context.next();
   if (path === "/launch-campaigns-sri-lanka" || path === "/launch-campaigns-sri-lanka/index.html") return context.next();
   // Preserve the event page's shared initial guide, photos, FAQs and complete metadata.
   if (path === "/event-management-sri-lanka" || path === "/event-management-sri-lanka/index.html") return context.next();
