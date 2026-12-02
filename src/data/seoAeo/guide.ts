@@ -1,4 +1,4 @@
-import type { BuildPackPage } from "@/data/buildPackPages";
+import type { BuildPackPage } from "../buildPackPages";
 
 export const aeoSeoGeoGuidePage: BuildPackPage = {
   id: "seo-07",

@@ -1,4 +1,4 @@
-import type { BuildPackPage } from "@/data/buildPackPages";
+import type { BuildPackPage } from "./buildPackPages";
 import { seoConsultantPage } from "./seoAeo/consultant";
 import { seoCompanyPage } from "./seoAeo/company";
 import { aeoServicesPage } from "./seoAeo/aeo";
