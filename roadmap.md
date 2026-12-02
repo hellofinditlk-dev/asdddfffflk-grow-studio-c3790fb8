@@ -1,4 +1,5 @@
 # Roadmap
+- [x] Audit sitemap coverage for all public pages and products: added seven missing URLs; static lastmod sources undetermined, preserved existing dates and omitted new dates; coverage tests and served XML passed
 - [x] Build remaining eight new build-pack pages together with forms, schema, sitemap and scoped initial HTML; preserve existing Product Photography page
 - [ ] Resolve owner-only details in remaining pack (blocked: timelines, usage rights, platforms, optional services and real portfolio assets not supplied; omitted meanwhile)
 - [x] Build-pack Page 01: All Services page, additive route, sitemap and route-only initial HTML
