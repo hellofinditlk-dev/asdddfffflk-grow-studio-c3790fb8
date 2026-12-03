@@ -732,7 +732,7 @@ const SocialMediaManagement = () => {
       </section>
 
       {/* Pricing */}
-      <OurWorkSection service="social media management" />
+      <OurWorkSection service="social media management" showLatestVideos />
       <section className="py-20 lg:py-28 bg-secondary" id="pricing">
         <div className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto">

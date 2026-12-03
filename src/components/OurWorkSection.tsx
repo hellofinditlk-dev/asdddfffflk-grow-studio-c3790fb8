@@ -2,14 +2,17 @@ import { Link } from "react-router-dom";
 import { ArrowRight, Play } from "lucide-react";
 import { useWhatsappNumber } from "@/lib/whatsapp";
 import { videos, creatives } from "@/data/work-samples";
+import PortfolioVideoShowcase from "@/components/PortfolioVideoShowcase";
 
 interface OurWorkSectionProps {
   service?: string;
   /** "preview" = compact scroll rail, "full" = complete portfolio grid */
   variant?: "preview" | "full";
+  /** Show the owner-supplied shoot videos only on explicitly selected pages. */
+  showLatestVideos?: boolean;
 }
 
-const OurWorkSection = ({ service = "digital marketing", variant = "preview" }: OurWorkSectionProps) => {
+const OurWorkSection = ({ service = "digital marketing", variant = "preview", showLatestVideos = false }: OurWorkSectionProps) => {
   const number = useWhatsappNumber();
   const wa = `https://wa.me/${number}?text=${encodeURIComponent(
     `Hi, I saw your work samples and I need ${service} for my business`,
@@ -46,6 +49,8 @@ const OurWorkSection = ({ service = "digital marketing", variant = "preview" }: 
 
           {/* 3-row compact gallery */}
           <div className="flex flex-col gap-4 md:gap-5">
+            {showLatestVideos && <PortfolioVideoShowcase variant="preview" />}
+
             {/* Behind the scenes */}
             <div>
               <h3 className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground mb-2 flex items-center gap-1.5">
@@ -164,6 +169,8 @@ const OurWorkSection = ({ service = "digital marketing", variant = "preview" }: 
             Video production, reels, campaign creatives and behind-the-scenes content for education, retail, travel, logistics and hospitality.
           </p>
         </div>
+
+        <PortfolioVideoShowcase variant="full" />
 
         {/* Behind the scenes — highlighted row */}
         <div className="mb-8 md:mb-10">
