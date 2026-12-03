@@ -36,3 +36,4 @@
 - Keep the ChatGPT Ads page copy, schema and route-only prerender in dedicated modules; show "Price on request" and no availability dates until the owner supplies them, since ChatGPT ads are still rolling out.
 - Keep the SEO/AEO/GEO service pages in `src/data/seoAeo/` with their own capped prerender, reusing the build-pack layout unchanged, so existing SEO pages and build-pack templates stay untouched.
 - Check static public routes and industry/vacancy datasets against the static sitemap in coverage tests; exclude private routes and omit new lastmod values without authoritative page-specific timestamps, so discovery stays complete without invented freshness.
+- Include shared owner-supplied video highlights by default in existing service portfolio sections, with explicit article opt-outs, so updates stay consistent without altering older samples or article presentation.

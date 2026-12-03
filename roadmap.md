@@ -1,4 +1,5 @@
 # Roadmap
+- [x] Show the three supplied videos in the existing Our Portfolio sections on other service pages; preserve article portfolios and existing samples
 - [x] Add three owner-supplied YouTube videos as playable portfolio cards on Home, Our Work, Video Production and Social Media Management; keep unrelated pages unchanged
 - [x] Audit sitemap coverage for all public pages and products: added seven missing URLs; static lastmod sources undetermined, preserved existing dates and omitted new dates; coverage tests and served XML passed
 - [x] Build remaining eight new build-pack pages together with forms, schema, sitemap and scoped initial HTML; preserve existing Product Photography page

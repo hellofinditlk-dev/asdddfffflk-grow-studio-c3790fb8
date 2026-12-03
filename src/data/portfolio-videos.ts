@@ -6,9 +6,9 @@ export interface PortfolioVideo {
 }
 
 /**
- * Owner-supplied Cypher Digital YouTube videos for selected public portfolio sections.
- * Keep this separate from the shared work-samples dataset so unrelated service pages
- * do not change when these highlights are added or replaced.
+ * Owner-supplied Cypher Digital YouTube videos shared by public portfolio sections.
+ * Keep highlights separate from the older work-samples dataset so existing samples
+ * remain intact when these videos are added or replaced.
  */
 export const portfolioVideos: PortfolioVideo[] = [
   {

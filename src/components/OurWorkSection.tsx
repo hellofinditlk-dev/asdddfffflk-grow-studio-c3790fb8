@@ -8,11 +8,11 @@ interface OurWorkSectionProps {
   service?: string;
   /** "preview" = compact scroll rail, "full" = complete portfolio grid */
   variant?: "preview" | "full";
-  /** Show the owner-supplied shoot videos only on explicitly selected pages. */
+  /** Include the owner-supplied shoot videos; articles can explicitly opt out. */
   showLatestVideos?: boolean;
 }
 
-const OurWorkSection = ({ service = "digital marketing", variant = "preview", showLatestVideos = false }: OurWorkSectionProps) => {
+const OurWorkSection = ({ service = "digital marketing", variant = "preview", showLatestVideos = true }: OurWorkSectionProps) => {
   const number = useWhatsappNumber();
   const wa = `https://wa.me/${number}?text=${encodeURIComponent(
     `Hi, I saw your work samples and I need ${service} for my business`,
