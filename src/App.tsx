@@ -267,6 +267,7 @@ const ReelCreation = lazy(() => import("./pages/ReelCreation"));
 const ProductPhotographySriLanka = lazy(() => import("./pages/ProductPhotographySriLanka"));
 const ChatgptAdsSriLanka = lazy(() => import("./pages/ChatgptAdsSriLanka"));
 const SeoAeoPage = lazy(() => import("./pages/SeoAeoPage"));
+const GrowthPage = lazy(() => import("./pages/GrowthPage"));
 const LaunchCampaignsSriLanka = lazy(() => import("./pages/LaunchCampaignsSriLanka"));
 const SocialMediaAdvertising = lazy(() => import("./pages/SocialMediaAdvertising"));
 const SocialMediaCampaigns = lazy(() => import("./pages/SocialMediaCampaigns"));
@@ -567,6 +568,16 @@ const AppContent = () => {
               <Route path="/seo-audit-sri-lanka" element={<SeoAeoPage path="/seo-audit-sri-lanka" />} />
               <Route path="/local-seo-services-sri-lanka" element={<SeoAeoPage path="/local-seo-services-sri-lanka" />} />
               <Route path="/blog/aeo-vs-seo-vs-geo-sri-lanka" element={<SeoAeoPage path="/blog/aeo-vs-seo-vs-geo-sri-lanka" />} />
+              <Route path="/meta-ads-agency-sri-lanka" element={<GrowthPage path="/meta-ads-agency-sri-lanka" />} />
+              <Route path="/performance-marketing-sri-lanka" element={<GrowthPage path="/performance-marketing-sri-lanka" />} />
+              <Route path="/ugc-content-creation-sri-lanka" element={<GrowthPage path="/ugc-content-creation-sri-lanka" />} />
+              <Route path="/ai-marketing-services-sri-lanka" element={<GrowthPage path="/ai-marketing-services-sri-lanka" />} />
+              <Route path="/ai-chatbot-whatsapp-automation-sri-lanka" element={<GrowthPage path="/ai-chatbot-whatsapp-automation-sri-lanka" />} />
+              <Route path="/content-writing-services-sri-lanka" element={<GrowthPage path="/content-writing-services-sri-lanka" />} />
+              <Route path="/video-editing-services-sri-lanka" element={<GrowthPage path="/video-editing-services-sri-lanka" />} />
+              <Route path="/blog/digital-marketing-plan-template-sri-lanka" element={<GrowthPage path="/blog/digital-marketing-plan-template-sri-lanka" />} />
+              <Route path="/blog/ugc-vs-influencer-marketing-sri-lanka" element={<GrowthPage path="/blog/ugc-vs-influencer-marketing-sri-lanka" />} />
+              <Route path="/blog/whatsapp-chatbot-examples-sri-lanka" element={<GrowthPage path="/blog/whatsapp-chatbot-examples-sri-lanka" />} />
               <Route path="/launch-campaigns-sri-lanka" element={<LaunchCampaignsSriLanka />} />
               <Route path="/social-media-advertising-sri-lanka" element={<SocialMediaAdvertising />} />
               <Route path="/social-media-campaigns-sri-lanka" element={<SocialMediaCampaigns />} />

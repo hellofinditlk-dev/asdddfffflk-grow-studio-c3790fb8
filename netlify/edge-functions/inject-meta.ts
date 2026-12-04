@@ -1898,6 +1898,8 @@ export default async function handler(request: Request, context: any) {
   if (path === "/digital-marketing-services-sri-lanka" || path === "/digital-marketing-services-sri-lanka/index.html") return context.next();
   if (path === "/product-photography-sri-lanka" || path === "/product-photography-sri-lanka/index.html") return context.next();
   if (path === "/chatgpt-ads-sri-lanka" || path === "/chatgpt-ads-sri-lanka/index.html") return context.next();
+  // Growth pages ship complete generated content and metadata.
+  if (/^\/(meta-ads-agency-sri-lanka|performance-marketing-sri-lanka|ugc-content-creation-sri-lanka|ai-marketing-services-sri-lanka|ai-chatbot-whatsapp-automation-sri-lanka|content-writing-services-sri-lanka|video-editing-services-sri-lanka|blog\/digital-marketing-plan-template-sri-lanka|blog\/ugc-vs-influencer-marketing-sri-lanka|blog\/whatsapp-chatbot-examples-sri-lanka)(\/index\.html)?$/.test(path)) return context.next();
   // SEO/AI search pages ship complete generated content and metadata.
   if (/^\/(seo-consultant-sri-lanka|seo-company-sri-lanka|aeo-services-sri-lanka|generative-engine-optimization-sri-lanka|seo-audit-sri-lanka|local-seo-services-sri-lanka|blog\/aeo-vs-seo-vs-geo-sri-lanka)(\/index\.html)?$/.test(path)) return context.next();
   if (path === "/launch-campaigns-sri-lanka" || path === "/launch-campaigns-sri-lanka/index.html") return context.next();

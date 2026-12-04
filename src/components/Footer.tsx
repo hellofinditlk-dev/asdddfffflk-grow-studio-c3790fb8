@@ -66,6 +66,16 @@ const Footer = () => (
             <Link to="/seo-audit-sri-lanka" className="hover:text-foreground transition-colors">SEO Audit</Link>
             <Link to="/local-seo-services-sri-lanka" className="hover:text-foreground transition-colors">Local SEO</Link>
             <Link to="/blog/aeo-vs-seo-vs-geo-sri-lanka" className="hover:text-foreground transition-colors">AEO vs SEO vs GEO Guide</Link>
+            <Link to="/meta-ads-agency-sri-lanka" className="hover:text-foreground transition-colors">Meta Ads Agency</Link>
+            <Link to="/performance-marketing-sri-lanka" className="hover:text-foreground transition-colors">Performance Marketing</Link>
+            <Link to="/ugc-content-creation-sri-lanka" className="hover:text-foreground transition-colors">UGC Content Creation</Link>
+            <Link to="/ai-marketing-services-sri-lanka" className="hover:text-foreground transition-colors">AI Marketing Services</Link>
+            <Link to="/ai-chatbot-whatsapp-automation-sri-lanka" className="hover:text-foreground transition-colors">AI Chatbot &amp; WhatsApp Automation</Link>
+            <Link to="/content-writing-services-sri-lanka" className="hover:text-foreground transition-colors">Content Writing</Link>
+            <Link to="/video-editing-services-sri-lanka" className="hover:text-foreground transition-colors">Video Editing</Link>
+            <Link to="/blog/digital-marketing-plan-template-sri-lanka" className="hover:text-foreground transition-colors">Digital Marketing Plan Template</Link>
+            <Link to="/blog/ugc-vs-influencer-marketing-sri-lanka" className="hover:text-foreground transition-colors">UGC vs Influencer Marketing</Link>
+            <Link to="/blog/whatsapp-chatbot-examples-sri-lanka" className="hover:text-foreground transition-colors">WhatsApp Chatbot Examples</Link>
             <Link to="/digital-marketing-services-sri-lanka" className="hover:text-foreground transition-colors">All Services</Link>
             <Link to="/advertising-agency-sri-lanka" className="hover:text-foreground transition-colors">Advertising Agency</Link>
             <Link to="/digital-marketing-consultant-sri-lanka" className="hover:text-foreground transition-colors">Digital Marketing Consultant</Link>

@@ -927,7 +927,17 @@ export const buildPackLinkedRoutes: string[] = [
   "/generative-engine-optimization-sri-lanka",
   "/seo-audit-sri-lanka",
   "/local-seo-services-sri-lanka",
-  "/blog/aeo-vs-seo-vs-geo-sri-lanka"
+  "/blog/aeo-vs-seo-vs-geo-sri-lanka",
+  "/meta-ads-agency-sri-lanka",
+  "/performance-marketing-sri-lanka",
+  "/ugc-content-creation-sri-lanka",
+  "/ai-marketing-services-sri-lanka",
+  "/ai-chatbot-whatsapp-automation-sri-lanka",
+  "/content-writing-services-sri-lanka",
+  "/video-editing-services-sri-lanka",
+  "/blog/digital-marketing-plan-template-sri-lanka",
+  "/blog/ugc-vs-influencer-marketing-sri-lanka",
+  "/blog/whatsapp-chatbot-examples-sri-lanka"
 ];
 export const buildPackOmissions = [
   {
