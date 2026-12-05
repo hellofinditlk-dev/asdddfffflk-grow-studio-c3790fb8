@@ -75,6 +75,7 @@ const BlogPost62 = () => (
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Cypher Digital's Corporate Event Service</h2>
             <p>Cypher Digital's <Link to="/corporate-event-management-sri-lanka" className="text-primary font-semibold hover:underline">corporate event management service</Link> combines event planning expertise with integrated <Link to="/event-marketing-sri-lanka" className="text-primary font-semibold hover:underline">event marketing</Link> — ensuring your event is well-managed, well-attended, and well-documented. We also offer <Link to="/product-launch-events-sri-lanka" className="text-primary font-semibold hover:underline">product launch event management</Link> for brands launching new products in Sri Lanka.</p>
+            <p>For another service overview, explore Cypher Events for <a href="https://cypherevents.lk/event-management-sri-lanka" className="text-primary font-semibold hover:underline">Event Management Sri Lanka</a> before comparing proposals.</p>
 
             <p><Link to="/contact" className="text-primary font-semibold hover:underline">📞 Book a Free Event Planning Consultation →</Link></p>
           </div>

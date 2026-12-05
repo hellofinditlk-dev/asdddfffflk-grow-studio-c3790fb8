@@ -92,6 +92,7 @@ export default function EventPlanningSriLanka() {
         <section id="plan-hire">
           <h2 className="font-heading text-2xl md:text-3xl font-extrabold mb-4">When to Hire an Event Management Company</h2>
           {hireAdvice.map((p, i) => <p key={i} className="text-muted-foreground leading-relaxed mb-4">{p}</p>)}
+          <p className="text-muted-foreground leading-relaxed mb-4">You can also explore Cypher Events for <a href="https://cypherevents.lk/event-planning-sri-lanka" className="text-primary underline">event planning Sri Lanka</a> when preparing your brief.</p>
           <div className="flex flex-wrap gap-3">
             <Button asChild size="lg"><Link to="/event-management-sri-lanka">Hire an event management company</Link></Button>
             <Button asChild size="lg" variant="secondary"><a href={wa} target="_blank" rel="noopener noreferrer"><MessageCircle className="w-4 h-4 mr-2" />WhatsApp your brief</a></Button>

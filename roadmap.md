@@ -1,4 +1,5 @@
 # Roadmap
+- [x] Add the three requested Cypher Events keyword backlinks to the planning guide and two specified articles; preserve existing links and metadata
 - [x] Show the three supplied videos in the existing Our Portfolio sections on other service pages; preserve article portfolios and existing samples
 - [x] Add three owner-supplied YouTube videos as playable portfolio cards on Home, Our Work, Video Production and Social Media Management; keep unrelated pages unchanged
 - [x] Audit sitemap coverage for all public pages and products: added seven missing URLs; static lastmod sources undetermined, preserved existing dates and omitted new dates; coverage tests and served XML passed

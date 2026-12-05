@@ -20,7 +20,7 @@ export function eventPlanningHtml(template: string, pathname: string): string {
 ${planningSections.map(s => `<section id="${s.id}"><h2>${escapeHtml(s.title)}</h2>${s.paragraphs.map(p).join("")}${s.list ? ul(s.list) : ""}</section>`).join("\n")}
 <section id="plan-event-types"><h2>Planning Tips by Event Type</h2>${eventTypeGuides.map(g => `<h3>${escapeHtml(g.title)}</h3>${p(g.text)}`).join("")}</section>
 <section id="plan-checklist"><h2>Event Planning Checklist</h2>${ul(planningChecklist)}</section>
-<section id="plan-hire"><h2>When to Hire an Event Management Company</h2>${hireAdvice.map(p).join("")}<p><a href="/event-management-sri-lanka">Event management in Sri Lanka</a></p></section>
+<section id="plan-hire"><h2>When to Hire an Event Management Company</h2>${hireAdvice.map(p).join("")}<p>You can also explore Cypher Events for <a href="https://cypherevents.lk/event-planning-sri-lanka">event planning Sri Lanka</a> when preparing your brief.</p><p><a href="/event-management-sri-lanka">Event management in Sri Lanka</a></p></section>
 <section id="plan-faq"><h2>Event Planning FAQs</h2>${planningFaqs.map(f => `<details open><summary>${escapeHtml(f.q)}</summary>${p(f.a)}</details>`).join("")}</section>
 <section id="plan-enquiry"><h2>Need Help Planning Your Event?</h2><a href="https://wa.me/94760317477">WhatsApp +94 76 031 7477</a></section>
 </article></main>`;
