@@ -24,6 +24,9 @@ import InfluencerMarketing from "@/pages/InfluencerMarketing";
 import NewspaperAdvertising from "@/pages/NewspaperAdvertising";
 import TvAdvertising from "@/pages/TvAdvertising";
 import AIVisibility from "@/pages/AIVisibility";
+import CallCenterOutsourcing from "@/pages/CallCenterOutsourcing";
+import LeadFollowUpServices from "@/pages/LeadFollowUpServices";
+import WeddingPlanning from "@/pages/WeddingPlanning";
 import ProgrammaticAdvertising from "@/pages/ProgrammaticAdvertising";
 import RadioAdvertising from "@/pages/RadioAdvertising";
 import SocialMediaLeadGeneration from "@/pages/SocialMediaLeadGeneration";
@@ -79,6 +82,27 @@ export const moneyPageRoutes: Record<string, React.ComponentType> = {
   "/media-buying-agencies-sri-lanka": MediaBuyingAgencies,
   "/radio-advertising-sri-lanka": RadioAdvertising,
   "/programmatic-advertising-sri-lanka": ProgrammaticAdvertising,
+  "/brand-identity-design-sri-lanka": DesignSubService,
+  "/banner-design-sri-lanka": DesignSubService,
+  "/brochure-design-sri-lanka": DesignSubService,
+  "/flyer-design-sri-lanka": DesignSubService,
+  "/poster-design-sri-lanka": DesignSubService,
+  "/packaging-design-sri-lanka": DesignSubService,
+  "/label-design-sri-lanka": DesignSubService,
+  "/company-profile-design-sri-lanka": DesignSubService,
+  "/presentation-design-sri-lanka": DesignSubService,
+  "/infographic-design-sri-lanka": DesignSubService,
+  "/instagram-post-design-sri-lanka": DesignSubService,
+  "/facebook-ad-design-sri-lanka": DesignSubService,
+  "/video-ad-design-sri-lanka": DesignSubService,
+  "/email-design-sri-lanka": DesignSubService,
+  "/landing-page-design-sri-lanka": DesignSubService,
+  "/ui-ux-design-sri-lanka": DesignSubService,
+  "/website-ui-design-sri-lanka": DesignSubService,
+  "/motion-graphics-sri-lanka": DesignSubService,
+  "/wedding-planning-sri-lanka": WeddingPlanning,
+  "/call-center-outsourcing-sri-lanka": CallCenterOutsourcing,
+  "/lead-follow-up-services-sri-lanka": LeadFollowUpServices,
 };
 
 export function renderMoneyPage(path: string) {

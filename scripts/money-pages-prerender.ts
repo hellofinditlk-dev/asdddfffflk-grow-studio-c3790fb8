@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { moneyPageHtml } from "./money-pages-html";
 
-const MAX_PAGES = 40;
+const MAX_PAGES = 64;
 
 export function moneyPagesPrerender(): Plugin {
   let outDir = "dist";
