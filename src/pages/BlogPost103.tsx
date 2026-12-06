@@ -19,6 +19,7 @@ const BlogPost103 = () => (
           </header>
           <div className="prose prose-sm max-w-none text-muted-foreground leading-relaxed space-y-5">
             <p>Your website is your most important digital marketing asset. Over 75% of web browsing in Sri Lanka happens on mobile, and visitors abandon sites that take longer than three seconds to load. This guide breaks down realistic <strong className="text-foreground">web design pricing in Sri Lanka</strong>, what should be included, and how the process works from brief to launch.</p>
+            <p>Ready to start? See our <Link to="/web-design-sri-lanka" className="text-primary font-semibold hover:underline">web design Sri Lanka</Link> service for packages and a free quote.</p>
 
             <h2 className="text-foreground font-heading text-xl font-bold mt-8 mb-3">What type of website does your business need?</h2>
             <ul className="list-disc pl-6 space-y-2">

@@ -21,6 +21,10 @@ const IndustryPage = () => {
         sentence: " You can also see how a ",
       },
     },
+    "ecommerce-digital-marketing-sri-lanka": {
+      anchor: "digital marketing agency Sri Lanka", target: "/",
+      sentence: " Partner with our ",
+    },
     "b2b-digital-marketing-sri-lanka": {
       anchor: "LinkedIn marketing", target: "/linkedin-marketing-sri-lanka",
     },
