@@ -1,4 +1,7 @@
 # Roadmap
+- [x] Research Sri Lankan AI marketing and AI-search keywords and identify the next optimization opportunities
+- [x] Improve only the AI Marketing Services page with clearer customer journeys, CTAs and links to existing AI services
+- [x] Verify the revised page in React and crawler HTML, including metadata, schema and CTA destinations
 - [x] Add the three requested Cypher Events keyword backlinks to the planning guide and two specified articles; preserve existing links and metadata
 - [x] Show the three supplied videos in the existing Our Portfolio sections on other service pages; preserve article portfolios and existing samples
 - [x] Add three owner-supplied YouTube videos as playable portfolio cards on Home, Our Work, Video Production and Social Media Management; keep unrelated pages unchanged

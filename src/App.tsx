@@ -268,6 +268,7 @@ const ProductPhotographySriLanka = lazy(() => import("./pages/ProductPhotography
 const ChatgptAdsSriLanka = lazy(() => import("./pages/ChatgptAdsSriLanka"));
 const SeoAeoPage = lazy(() => import("./pages/SeoAeoPage"));
 const GrowthPage = lazy(() => import("./pages/GrowthPage"));
+const AiMarketingServicesSriLanka = lazy(() => import("./pages/AiMarketingServicesSriLanka"));
 const LaunchCampaignsSriLanka = lazy(() => import("./pages/LaunchCampaignsSriLanka"));
 const SocialMediaAdvertising = lazy(() => import("./pages/SocialMediaAdvertising"));
 const SocialMediaCampaigns = lazy(() => import("./pages/SocialMediaCampaigns"));
@@ -571,7 +572,7 @@ const AppContent = () => {
               <Route path="/meta-ads-agency-sri-lanka" element={<GrowthPage path="/meta-ads-agency-sri-lanka" />} />
               <Route path="/performance-marketing-sri-lanka" element={<GrowthPage path="/performance-marketing-sri-lanka" />} />
               <Route path="/ugc-content-creation-sri-lanka" element={<GrowthPage path="/ugc-content-creation-sri-lanka" />} />
-              <Route path="/ai-marketing-services-sri-lanka" element={<GrowthPage path="/ai-marketing-services-sri-lanka" />} />
+              <Route path="/ai-marketing-services-sri-lanka" element={<AiMarketingServicesSriLanka />} />
               <Route path="/ai-chatbot-whatsapp-automation-sri-lanka" element={<GrowthPage path="/ai-chatbot-whatsapp-automation-sri-lanka" />} />
               <Route path="/content-writing-services-sri-lanka" element={<GrowthPage path="/content-writing-services-sri-lanka" />} />
               <Route path="/video-editing-services-sri-lanka" element={<GrowthPage path="/video-editing-services-sri-lanka" />} />
