@@ -8,4 +8,5 @@
 - [x] 4. Main-page links on duplicate package and "best agency" posts
 - [x] 6. Mobile speed: logo and homepage mascots shrunk, below-fold images lazy-loaded
 - [x] 5. Raw HTML check: Google/Bing get full text; AI bots got blank pages on ~40 URLs via hosting prerender — fallback added; recheck after publish
-- [ ] 7. Directory listings and team bios — owner details
+- [ ] 7. Directory listings — owner-side sign-ups (Yellow Pages, LankaBizz, Clutch, Bing Places)
+- [x] 7. Team bios on About — skipped by owner (2026-12-06)
