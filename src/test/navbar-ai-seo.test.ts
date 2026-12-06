@@ -5,14 +5,14 @@ const navbar = readFileSync("src/components/Navbar.tsx", "utf8");
 const app = readFileSync("src/App.tsx", "utf8");
 
 const aiItemsBlock = navbar.slice(
-  navbar.indexOf("const aiItems = ["),
-  navbar.indexOf("];", navbar.indexOf("const aiItems = [")),
+  navbar.indexOf("const aiItems"),
+  navbar.indexOf("];", navbar.indexOf("const aiItems")),
 );
 
 describe("AI & SEO header dropdown", () => {
   it("lists SEO Services with the correct path", () => {
     expect(
-      /label:\s*"SEO Services",\s*path:\s*"\/seo-services-sri-lanka"/.test(aiItemsBlock),
+      /label:\s*"SEO Services[^"]*",\s*path:\s*"\/seo-services-sri-lanka"/.test(aiItemsBlock),
     ).toBe(true);
   });
 

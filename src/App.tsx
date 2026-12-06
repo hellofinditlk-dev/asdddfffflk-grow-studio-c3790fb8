@@ -7,6 +7,7 @@ import { BrowserRouter, Routes, Route, Navigate, useLocation } from "react-route
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import RelatedNewServices from "@/components/RelatedNewServices";
+import SearchServicesNavigator from "@/components/SearchServicesNavigator";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import { isCareerPage } from "@/lib/careerPages";
 import FloatingCallButton from "@/components/FloatingCallButton";
@@ -645,6 +646,7 @@ const AppContent = () => {
           </Suspense>
           <ServiceStickyCTA />
         </SiteShell>
+        <SearchServicesNavigator />
         <RelatedNewServices />
         <Footer />
         {/* Hidden on career pages: applicants use the application form instead of sending CVs by chat. */}

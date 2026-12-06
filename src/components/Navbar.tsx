@@ -27,18 +27,19 @@ const socialItems = [
 const navLinksBefore = [{ label: "Google Ads", path: "/google-ads-sri-lanka" }];
 const navLinksAfter = [{ label: "Launches & Events", path: "/launch-campaigns-sri-lanka" }];
 
-const aiItems = [
-  { label: "AI Visibility (ChatGPT, Gemini, Google AI)", path: "/ai-visibility-sri-lanka" },
-  { label: "AEO Services", path: "/aeo-services-sri-lanka" },
-  { label: "Generative Engine Optimization", path: "/generative-engine-optimization-sri-lanka" },
-  { label: "AI Marketing Services", path: "/ai-marketing-services-sri-lanka" },
-  { label: "AI Chatbot & WhatsApp Automation", path: "/ai-chatbot-whatsapp-automation-sri-lanka" },
-  { label: "ChatGPT Ads", path: "/chatgpt-ads-sri-lanka" },
-  { label: "AI Video Production", path: "/ai-video-production-sri-lanka" },
-  { label: "SEO Services", path: "/seo-services-sri-lanka" },
-  { label: "SEO Consultant", path: "/seo-consultant-sri-lanka" },
-  { label: "SEO Audit", path: "/seo-audit-sri-lanka" },
-  { label: "Local SEO", path: "/local-seo-services-sri-lanka" },
+const aiItems: { label: string; path: string; group: string; main?: boolean }[] = [
+  { label: "SEO Services — start here", path: "/seo-services-sri-lanka", group: "SEO", main: true },
+  { label: "SEO Company", path: "/seo-company-sri-lanka", group: "SEO" },
+  { label: "SEO Consultant", path: "/seo-consultant-sri-lanka", group: "SEO" },
+  { label: "SEO Audit", path: "/seo-audit-sri-lanka", group: "SEO" },
+  { label: "Local SEO", path: "/local-seo-services-sri-lanka", group: "SEO" },
+  { label: "AI Visibility — start here", path: "/ai-visibility-sri-lanka", group: "AI Search", main: true },
+  { label: "AEO Services", path: "/aeo-services-sri-lanka", group: "AI Search" },
+  { label: "Generative Engine Optimization", path: "/generative-engine-optimization-sri-lanka", group: "AI Search" },
+  { label: "ChatGPT Ads", path: "/chatgpt-ads-sri-lanka", group: "AI Search" },
+  { label: "AI Marketing Services — start here", path: "/ai-marketing-services-sri-lanka", group: "AI Marketing", main: true },
+  { label: "AI Chatbot & WhatsApp Automation", path: "/ai-chatbot-whatsapp-automation-sri-lanka", group: "AI Marketing" },
+  { label: "AI Video Production", path: "/ai-video-production-sri-lanka", group: "AI Marketing" },
 ];
 
 const industryItems = industries.map((i) => ({
@@ -145,11 +146,14 @@ const Navbar = () => {
             </button>
             {aiOpen && (
               <div className="absolute top-full left-0 mt-1 w-72 bg-card border border-border rounded-xl shadow-lg py-2 z-50">
-                {aiItems.map((item) => (
+                {aiItems.map((item, i) => (
+                  <div key={item.path}>
+                  {(i === 0 || aiItems[i - 1].group !== item.group) && (
+                    <p className={`px-4 pt-2 pb-1 text-xs font-semibold uppercase tracking-wide text-muted-foreground ${i > 0 ? "mt-1 border-t border-border" : ""}`}>{item.group}</p>
+                  )}
                   <Link
-                    key={item.path}
                     to={item.path}
-                    className={`block px-4 py-2.5 text-sm transition-colors ${
+                    className={`block py-2 text-sm transition-colors ${item.main ? "px-4 font-semibold" : "pl-7 pr-4"} ${
                       location.pathname === item.path
                         ? "text-primary bg-primary/5"
                         : "text-muted-foreground hover:text-foreground hover:bg-secondary"
@@ -157,6 +161,7 @@ const Navbar = () => {
                   >
                     {item.label}
                   </Link>
+                  </div>
                 ))}
               </div>
             )}
@@ -276,12 +281,15 @@ const Navbar = () => {
             </button>
             {mobileAiOpen && (
               <div className="pl-4 flex flex-col gap-0.5">
-                {aiItems.map((item) => (
+                {aiItems.map((item, i) => (
+                  <div key={item.path} className="flex flex-col">
+                  {(i === 0 || aiItems[i - 1].group !== item.group) && (
+                    <p className="px-3 pt-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">{item.group}</p>
+                  )}
                   <Link
-                    key={item.path}
                     to={item.path}
                     onClick={() => setOpen(false)}
-                    className={`text-sm py-2 px-3 rounded-lg transition-colors ${
+                    className={`text-sm py-2 rounded-lg transition-colors ${item.main ? "px-3 font-semibold" : "pl-6 pr-3"} ${
                       location.pathname === item.path
                         ? "text-primary bg-primary/5"
                         : "text-muted-foreground hover:text-foreground hover:bg-secondary"
@@ -289,6 +297,7 @@ const Navbar = () => {
                   >
                     {item.label}
                   </Link>
+                  </div>
                 ))}
               </div>
             )}
