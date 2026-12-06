@@ -213,7 +213,7 @@ const SocialMediaManagement = () => {
     <div className="pt-16">
       <SEOHead
         title="Social Media Marketing Sri Lanka | Social Media Management"
-        description="#1 Social media management Sri Lanka & social media marketing Sri Lanka. Best social media marketing packages, trusted social media marketing company. Free call."
+        description="Social media management Sri Lanka & social media marketing Sri Lanka. Best social media marketing packages, trusted social media marketing company. Free call."
         canonical="https://cypherdigital.lk/social-media-management-sri-lanka"
       />
 
@@ -239,7 +239,7 @@ const SocialMediaManagement = () => {
               Social Media Marketing Sri Lanka – Expert <span className="text-[hsl(25,95%,53%)]">Social Media Management</span> Services
             </h1>
             <p className="text-lg text-white/60 leading-relaxed mb-8 max-w-2xl mx-auto">
-              Cypher Digital is Sri Lanka's #1 <strong className="text-white/80">Social Media Marketing Sri Lanka</strong> agency — delivering data-driven Social Media Marketing Sri Lanka campaigns, expert social media management, creative content and powerful Social Media Marketing Sri Lanka strategies that generate real leads, real followers and real revenue for businesses across Colombo, Kandy, Galle and beyond.
+              Cypher Digital is a leading <strong className="text-white/80">Social Media Marketing Sri Lanka</strong> agency — delivering data-driven Social Media Marketing Sri Lanka campaigns, expert social media management, creative content and powerful Social Media Marketing Sri Lanka strategies that generate real leads, real followers and real revenue for businesses across Colombo, Kandy, Galle and beyond.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Button asChild size="lg" className="bg-primary text-primary-foreground font-semibold hover:bg-primary/90 transition-colors text-sm px-7 h-12 rounded-xl">

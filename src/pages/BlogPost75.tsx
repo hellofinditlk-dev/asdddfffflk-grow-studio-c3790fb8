@@ -52,7 +52,7 @@ const BlogPost75 = () => (
                 { label: "Social Media Management Sri Lanka", path: "/social-media-management-sri-lanka", desc: "Expert page management & marketing for Sri Lankan brands." },
                 { label: "Facebook Ads Sri Lanka", path: "/facebook-ads-sri-lanka", desc: "Lead generation campaigns that convert." },
                 { label: "Google Ads Sri Lanka", path: "/google-ads-sri-lanka", desc: "High-intent search and display campaigns." },
-                { label: "SEO Services Sri Lanka", path: "/seo-services-sri-lanka", desc: "Rank #1 on Google with proven SEO." },
+                { label: "SEO Services Sri Lanka", path: "/seo-services-sri-lanka", desc: "Rank higher on Google with proven SEO." },
                 { label: "SEO Packages Sri Lanka", path: "/blog/seo-packages-sri-lanka", desc: "Transparent SEO pricing & inclusions." },
                 { label: "Social Media Marketing Packages", path: "/blog/social-media-marketing-packages", desc: "Facebook + Instagram + TikTok pricing." },
                 { label: "Web Design Sri Lanka", path: "/blog/web-design-sri-lanka", desc: "Website pricing from LKR 75K." },

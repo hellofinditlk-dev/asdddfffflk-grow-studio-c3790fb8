@@ -64,7 +64,7 @@ const BlogPost140 = () => (
               </Link>
               <Link to="/seo-services-sri-lanka" className="bg-card border border-border rounded-xl p-5 hover:border-primary/20 hover:shadow-card transition-all group">
                 <h3 className="font-heading text-sm font-bold mb-1 group-hover:text-primary transition-colors">SEO Services Sri Lanka</h3>
-                <p className="text-xs text-muted-foreground">Rank #1 for the keywords your customers search.</p>
+                <p className="text-xs text-muted-foreground">Rank higher for the keywords your customers search.</p>
               </Link>
               <Link to="/ai-visibility-sri-lanka" className="bg-card border border-border rounded-xl p-5 hover:border-primary/20 hover:shadow-card transition-all group">
                 <h3 className="font-heading text-sm font-bold mb-1 group-hover:text-primary transition-colors">AI Visibility Check Sri Lanka</h3>

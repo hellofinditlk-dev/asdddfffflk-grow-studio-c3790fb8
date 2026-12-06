@@ -965,7 +965,7 @@ const GoogleAds = () => {
                 { m: "Month 2", title: "Optimisation & CPC Reduction", desc: "Negative keywords expanded, low-performing ads paused, Quality Score climbs, CPC typically drops 20–40%. Cost per lead stabilises and starts trending down." },
                 { m: "Month 3", title: "Scaling Winners", desc: "Top-performing ad groups get budget reallocated, remarketing audiences mature, Shopping/Performance Max kicks in for e-commerce. ROAS typically reaches the 3–5x range." },
                 { m: "Month 4 – 6", title: "Compounding Returns", desc: "Account history builds Google's machine-learning confidence. CPCs continue to decrease, conversion rates climb. Top accounts reach 5–8x ROAS and unlock new campaign types (YouTube, Display remarketing)." },
-                { m: "Month 6+", title: "Market Leadership", desc: "Sustained #1 ad positions on core keywords, full-funnel coverage from awareness to conversion, predictable monthly lead volume. Budget can be scaled aggressively without inflating CPL." },
+                { m: "Month 6+", title: "Market Leadership", desc: "Strong top ad positions on core keywords, full-funnel coverage from awareness to conversion, predictable monthly lead volume. Budget can be scaled aggressively without inflating CPL." },
               ].map((t, i) => (
                 <div key={i} className="flex gap-4 bg-card border border-border rounded-xl p-5">
                   <div className="w-20 shrink-0 text-center">

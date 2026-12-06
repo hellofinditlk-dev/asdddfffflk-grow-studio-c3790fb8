@@ -78,8 +78,8 @@ const WHATSAPP_CONSULT = "https://wa.me/94701772626?text=Hi,%20I%20want%20to%20b
 const BlogCreativeAgency = () => (
   <>
     <SEOHead
-      title="Creative Agency Sri Lanka (2026) | #1 Creative & Design Agency | Cypher Digital"
-      description="Looking for a creative agency in Sri Lanka? Cypher Digital is Colombo's #1 creative agency offering logo design, brand identity, social media design, packaging, motion graphics & more. Free consultation today."
+      title="Creative Agency Sri Lanka (2026) | Creative & Design Agency | Cypher Digital"
+      description="Looking for a creative agency in Sri Lanka? Cypher Digital is a Colombo creative agency offering logo design, brand identity, social media design, packaging, motion graphics & more. Free consultation today."
       canonical="https://cypherdigital.lk/blog/creative-agency-sri-lanka"
     />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({

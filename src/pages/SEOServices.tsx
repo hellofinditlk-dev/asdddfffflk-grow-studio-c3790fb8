@@ -175,7 +175,7 @@ const SEOServices = () => {
     <div className="pt-16">
       <SEOHead
         title="SEO Sri Lanka (2026) | SEO Services Sri Lanka | On-Page & Off-Page SEO from LKR 25,000 | Cypher Digital"
-        description="Professional SEO services in Sri Lanka. On-page optimization, technical SEO, link building, content marketing & local SEO from LKR 25,000/month. Rank #1 on Google with Cypher Digital."
+        description="Professional SEO services in Sri Lanka. On-page optimization, technical SEO, link building, content marketing & local SEO from LKR 25,000/month. Grow your Google rankings with Cypher Digital."
         canonical="https://cypherdigital.lk/seo-services-sri-lanka"
       />
 
@@ -199,7 +199,7 @@ const SEOServices = () => {
             </div>
             <p className="text-xs font-semibold uppercase tracking-widest text-primary mb-4">Results-Driven SEO Services</p>
             <h1 className="font-heading text-3xl md:text-5xl font-extrabold text-white mb-6 leading-tight">
-              SEO Sri Lanka – Rank #1 on Google with Data-Driven SEO Services
+              SEO Sri Lanka – Grow on Google with Data-Driven SEO Services
             </h1>
             <p className="text-lg text-white/60 leading-relaxed mb-8 max-w-2xl mx-auto">
               Search Engine Optimization is the most powerful digital marketing strategy for long-term business growth. At <strong className="text-white/80">Cypher Digital</strong>, we provide <strong className="text-white/80">results-driven SEO services in Sri Lanka</strong>, helping businesses rank higher, attract qualified traffic, and generate consistent leads.
@@ -429,7 +429,7 @@ const SEOServices = () => {
       <section id="advanced-seo" className="py-16 bg-secondary scroll-mt-20">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
-            <h2 className="font-heading text-2xl md:text-3xl font-bold text-foreground mb-4 text-center">Advanced SEO Strategies to Rank #1</h2>
+            <h2 className="font-heading text-2xl md:text-3xl font-bold text-foreground mb-4 text-center">Advanced SEO Strategies to Rank Higher</h2>
             <p className="text-muted-foreground text-center max-w-2xl mx-auto mb-10">Beyond the basics, these advanced strategies are what separate top-ranking websites from the rest.</p>
             <div className="grid sm:grid-cols-2 gap-6">
               {[
@@ -634,7 +634,7 @@ const SEOServices = () => {
                 <div className="flex items-center gap-4 mb-6">
                   <img src={mascotGlasses} alt="Cypher Digital mascot" className="w-16 h-16 rounded-full border-2 border-primary/20 object-cover" />
                   <div>
-                    <p className="text-sm font-bold text-foreground">Ready to rank #1? 🚀</p>
+                    <p className="text-sm font-bold text-foreground">Ready to rank higher? 🚀</p>
                     <p className="text-xs text-muted-foreground">Drop us a message — let's dominate Google together!</p>
                   </div>
                 </div>

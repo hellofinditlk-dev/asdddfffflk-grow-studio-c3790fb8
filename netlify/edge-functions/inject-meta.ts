@@ -35,8 +35,8 @@ const META_MAP: Record<string, { title: string; description: string; h1: string 
     h1: "How Fashion Brands in Sri Lanka Can Grow With Digital Marketing",
   },
   "/blog/creative-agency-sri-lanka": {
-    title: "Creative Agency Sri Lanka (2026) | #1 Creative & Design Agency | Cypher Digital",
-    description: "Looking for a creative agency in Sri Lanka? Cypher Digital is Colombo's #1 creative agency offering logo design, brand identity, social media design, packaging, motion graphics & more. Free consultation today.",
+    title: "Creative Agency Sri Lanka (2026) | Creative & Design Agency | Cypher Digital",
+    description: "Looking for a creative agency in Sri Lanka? Cypher Digital is a Colombo creative agency offering logo design, brand identity, social media design, packaging, motion graphics & more. Free consultation today.",
     h1: "Creative Agency Sri Lanka — The Complete Guide to Hiring the Right Creative Partner",
   },
   "/linkedin-marketing-sri-lanka": {
@@ -56,7 +56,7 @@ const META_MAP: Record<string, { title: string; description: string; h1: string 
   },
   "/social-media-management-sri-lanka": {
     title: "Social Media Marketing Sri Lanka | Social Media Management",
-    description: "#1 Social media management Sri Lanka & social media marketing Sri Lanka. Best social media marketing packages, trusted social media marketing company. Free call.",
+    description: "Social media management Sri Lanka & social media marketing Sri Lanka. Best social media marketing packages, trusted social media marketing company. Free call.",
     h1: "Social Media Marketing Sri Lanka – Grow Your Business with Expert Social Media Management",
   },
   "/facebook-ads-sri-lanka": {
@@ -176,8 +176,8 @@ const META_MAP: Record<string, { title: string; description: string; h1: string 
   },
   "/seo-services-sri-lanka": {
     title: "SEO Sri Lanka (2026) | SEO Services Sri Lanka | On-Page & Off-Page SEO from LKR 25,000 | Cypher Digital",
-    description: "Professional SEO services in Sri Lanka. On-page optimization, technical SEO, link building, content marketing & local SEO from LKR 25,000/month. Rank #1 on Google with Cypher Digital.",
-    h1: "SEO Sri Lanka – Rank #1 on Google with Data-Driven SEO Services",
+    description: "Professional SEO services in Sri Lanka. On-page optimization, technical SEO, link building, content marketing & local SEO from LKR 25,000/month. Grow your Google rankings with Cypher Digital.",
+    h1: "SEO Sri Lanka – Grow on Google with Data-Driven SEO Services",
   },
   "/graphic-design-sri-lanka": {
     title: "Graphic Design Sri Lanka | Creative Design Services | Cypher Digital",

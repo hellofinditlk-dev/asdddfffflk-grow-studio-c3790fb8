@@ -573,7 +573,7 @@ const TvAdvertising = () => {
             </Link>
             <Link to="/seo-services-sri-lanka" className="block p-5 rounded-xl border border-border bg-card hover:border-primary transition-colors">
               <div className="font-heading font-bold mb-1">SEO Services</div>
-              <div className="text-sm text-muted-foreground">Make sure your website ranks #1 when viewers search after seeing your TVC.</div>
+              <div className="text-sm text-muted-foreground">Make sure your website shows up when viewers search after seeing your TVC.</div>
             </Link>
             <Link to="/video-production-sri-lanka" className="block p-5 rounded-xl border border-border bg-card hover:border-primary transition-colors">
               <div className="font-heading font-bold mb-1">Video Production</div>

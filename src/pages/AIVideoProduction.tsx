@@ -130,7 +130,7 @@ const AIVideoProduction = () => {
     <>
       <SEOHead
         title="AI Video Production Sri Lanka | Cypher Digital"
-        description="Sri Lanka's #1 AI video production agency. Social reels, brand films & ad creatives from LKR 18,000. 48-hour delivery. Trusted by 100+ businesses. Free quote today."
+        description="AI video production agency in Sri Lanka. Social reels, brand films & ad creatives from LKR 18,000. 48-hour delivery. Trusted by 100+ businesses. Free quote today."
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
@@ -193,7 +193,7 @@ const AIVideoProduction = () => {
             <div className="hero-grid">
               <div className="hero-copy">
                 <div style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(255,107,43,0.08)", border: "0.5px solid rgba(255,107,43,0.25)", borderRadius: 20, padding: "5px 14px", fontSize: 11, fontWeight: 700, color: "#FF6B2B", letterSpacing: "0.6px", textTransform: "uppercase", marginBottom: 22 }}>
-                  ✦ Sri Lanka's #1 AI Video Production Agency
+                  ✦ AI Video Production Agency in Sri Lanka
                 </div>
                 <h1 className="syne hero" style={{ fontWeight: 800, fontSize: 52, lineHeight: 1.04, letterSpacing: "-1.5px", marginBottom: 18, maxWidth: 620 }}>
                   AI Video Production<br />in <span style={{ color: "#FF6B2B" }}>Sri Lanka</span>
