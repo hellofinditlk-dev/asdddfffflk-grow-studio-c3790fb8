@@ -51,7 +51,7 @@ const META_MAP: Record<string, { title: string; description: string; h1: string 
   },
   "/about": {
     title: "About Cypher Digital | Digital Marketing Agency in Sri Lanka",
-    description: "Learn about Cypher Digital — a results-driven digital marketing agency in Colombo, Sri Lanka. 200+ brands, 15K+ leads, 340% average ROI. Meet the team behind the growth.",
+    description: "Learn about Cypher Digital — a results-driven digital marketing agency in Colombo, Sri Lanka. 100+ brands, 15K+ leads, 340% average ROI. Meet the team behind the growth.",
     h1: "The Digital Marketing Agency Helping Sri Lankan Brands Win Online",
   },
   "/social-media-management-sri-lanka": {
@@ -1234,7 +1234,7 @@ const SMM_FAQS: { q: string; a: string }[] = [
   { q: "Is social media management affordable for small businesses?", a: "Yes! Our packages are specifically designed for Sri Lankan small businesses and startups. Starting from LKR 60,000/month." },
   { q: "What does a Social Media Management Sri Lanka package include?", a: "Our Social Media Management Sri Lanka packages include content strategy, monthly content calendars, professional graphic and video creation, post scheduling, hashtag research, community engagement, inbox & comment management, monthly performance reports, and ongoing optimization across Facebook, Instagram, and TikTok." },
   { q: "How much does Social Media Management Sri Lanka cost?", a: "Social Media Management Sri Lanka pricing starts from LKR 60,000/month for our Starter package, LKR 120,000/month for Growth, and LKR 200,000+/month for Pro plans." },
-  { q: "Why choose Cypher Digital for Social Media Management Sri Lanka?", a: "Cypher Digital is one of the highest-rated agencies for Social Media Management Sri Lanka — offering no long-term contracts, fast 48-hour content delivery, dedicated account managers, transparent monthly reporting, and proven results across 200+ Sri Lankan SMEs." },
+  { q: "Why choose Cypher Digital for Social Media Management Sri Lanka?", a: "Cypher Digital is one of the highest-rated agencies for Social Media Management Sri Lanka — offering no long-term contracts, fast 48-hour content delivery, dedicated account managers, transparent monthly reporting, and proven results across 100+ Sri Lankan SMEs." },
   { q: "Do I need Social Media Management Sri Lanka if I already run Facebook Ads?", a: "Yes. Social Media Management Sri Lanka and Facebook Ads work best together. Pages with active, professional content typically see 30–50% better ad performance." },
   { q: "Can you handle Social Media Management Sri Lanka in Sinhala and Tamil?", a: "Absolutely. Our Social Media Management Sri Lanka team creates fully localized content in Sinhala, Tamil, and English to maximize reach and engagement across all demographics in Sri Lanka." },
 ];

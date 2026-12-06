@@ -43,7 +43,7 @@ const AIVideoProduction = () => {
     { icon: "💰", title: "Transparent, Fixed-Price Packages in LKR", desc: "No surprise bills, no hidden shoot-day costs, no overseas invoicing in USD. Affordable for local businesses." },
     { icon: "🎯", title: "Strategy-First Production", desc: "Every video is built around a clear objective — awareness, lead gen, or conversion — with hook and CTA designed to achieve it." },
     { icon: "👥", title: "Dedicated Creative Team", desc: "You work directly with our in-house Sri Lanka team — your account manager, scriptwriter, and editor are reachable on WhatsApp." },
-    { icon: "📈", title: "Results Across 50+ Businesses", desc: "From solo entrepreneurs to enterprise clients across Colombo, Kandy, Galle, Negombo, Jaffna, and Kurunegala. +340% avg paid video ROI." },
+    { icon: "📈", title: "Results Across 100+ Businesses", desc: "From solo entrepreneurs to enterprise clients across Colombo, Kandy, Galle, Negombo, Jaffna, and Kurunegala. +340% avg paid video ROI." },
   ];
 
   const industries = [
@@ -130,7 +130,7 @@ const AIVideoProduction = () => {
     <>
       <SEOHead
         title="AI Video Production Sri Lanka | Cypher Digital"
-        description="Sri Lanka's #1 AI video production agency. Social reels, brand films & ad creatives from LKR 18,000. 48-hour delivery. Trusted by 500+ businesses. Free quote today."
+        description="Sri Lanka's #1 AI video production agency. Social reels, brand films & ad creatives from LKR 18,000. 48-hour delivery. Trusted by 100+ businesses. Free quote today."
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
@@ -199,7 +199,7 @@ const AIVideoProduction = () => {
                   AI Video Production<br />in <span style={{ color: "#FF6B2B" }}>Sri Lanka</span>
                 </h1>
                 <p style={{ fontSize: 16, color: "#555", lineHeight: 1.65, maxWidth: 520, marginBottom: 32 }}>
-                  Sri Lanka's leading AI video production agency for AI brand videos, AI-generated social media reels, AI video ads, and AI avatar videos in Sinhala, Tamil, and English. We create cinematic AI commercials, AI product videos, and TikTok and Instagram AI reels for businesses across Colombo and Sri Lanka, delivered in 48 hours from just LKR 18,000. Rated 5.0★ and trusted by 500+ businesses.
+                  Sri Lanka's leading AI video production agency for AI brand videos, AI-generated social media reels, AI video ads, and AI avatar videos in Sinhala, Tamil, and English. We create cinematic AI commercials, AI product videos, and TikTok and Instagram AI reels for businesses across Colombo and Sri Lanka, delivered in 48 hours from just LKR 18,000. Rated 5.0★ and trusted by 100+ businesses.
                 </p>
                 <div className="hero-actions" style={{ display: "flex", gap: 12, flexWrap: "wrap", marginBottom: 40 }}>
                   <a href={waBase + encodeURIComponent("Hi, I want a free quote for AI video production")} target="_blank" rel="noreferrer" className="btn-primary">Get a Free Quote →</a>
@@ -396,7 +396,7 @@ const AIVideoProduction = () => {
           <section style={{ padding: "48px 0", borderBottom: "0.5px solid rgba(0,0,0,0.09)" }}>
             <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "1px", textTransform: "uppercase", color: "#FF6B2B", marginBottom: 10 }}>Why Cypher Digital</div>
             <h2 className="syne" style={{ fontWeight: 700, fontSize: 28, marginBottom: 6, lineHeight: 1.2 }}>Why Sri Lankan Businesses Choose Cypher Digital for AI Video Production</h2>
-            <p style={{ fontSize: 14, color: "#666", marginBottom: 32 }}>Six reasons 500+ businesses across Sri Lanka trust our AI video production team.</p>
+            <p style={{ fontSize: 14, color: "#666", marginBottom: 32 }}>Six reasons 100+ businesses across Sri Lanka trust our AI video production team.</p>
             <div className="grid-2" style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: 10 }}>
               {whyUs.map((w) => (
                 <div key={w.title} className="why-card">
@@ -517,7 +517,7 @@ const AIVideoProduction = () => {
           <section style={{ padding: "48px 0 64px" }}>
             <div className="final-cta" style={{ background: "#FF6B2B", borderRadius: 14, padding: "44px 32px", textAlign: "center" }}>
               <h2 className="syne" style={{ fontWeight: 800, fontSize: 30, color: "#fff", marginBottom: 10 }}>Ready to Create Your First AI Video in Sri Lanka?</h2>
-              <p style={{ fontSize: 14, color: "rgba(255,255,255,0.92)", maxWidth: 560, margin: "0 auto 24px", lineHeight: 1.6 }}>Join 500+ businesses across Sri Lanka that trust Cypher Digital to produce their video content. Get a free consultation and fixed-price quote — no commitment required.</p>
+              <p style={{ fontSize: 14, color: "rgba(255,255,255,0.92)", maxWidth: 560, margin: "0 auto 24px", lineHeight: 1.6 }}>Join 100+ businesses across Sri Lanka that trust Cypher Digital to produce their video content. Get a free consultation and fixed-price quote — no commitment required.</p>
               <div className="final-cta-actions" style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap", marginBottom: 22 }}>
                 <a href={waBase + encodeURIComponent("Hi, I want a free quote for AI video production in Sri Lanka")} target="_blank" rel="noreferrer" className="wa-btn">💬 WhatsApp Us Now</a>
                 <a href="tel:+94701772626" style={{ background: "rgba(255,255,255,0.18)", color: "#fff", padding: "12px 22px", borderRadius: 8, fontSize: 14, fontWeight: 700, textDecoration: "none", border: "1px solid rgba(255,255,255,0.35)" }}>📞 Call +94 70 177 2626</a>

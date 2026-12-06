@@ -61,7 +61,7 @@ const ServiceStickyCTA = () => {
                     <Star className="h-4 w-4 fill-current" />
                     <Star className="h-4 w-4 fill-current" />
                   </span>
-                  <span className="text-xs font-semibold text-foreground">5.0 · 50+ Sri Lankan clients</span>
+                  <span className="text-xs font-semibold text-foreground">5.0 · 100+ Sri Lankan clients</span>
                 </div>
                 <p className="text-xs text-muted-foreground">Trusted by SMEs across Colombo, Kandy, Galle, Negombo, Jaffna and beyond.</p>
               </div>

@@ -35,7 +35,7 @@ const allServices = [
 ];
 
 const defaultStats = [
-  { value: "50+", label: "Happy Clients" },
+  { value: "100+", label: "Happy Clients" },
   { value: "200+", label: "Campaigns Run" },
   { value: "3x", label: "Avg ROI Increase" },
   { value: "24hr", label: "Response Time" },

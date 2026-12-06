@@ -240,7 +240,7 @@ const stats = [
   { value: "15,000+", label: "Leads Generated", tone: "neutral" as const },
   { value: "2,000+", label: "Campaigns Run", tone: "purple" as const },
   { value: "5.0★", label: "Client Rating", tone: "neutral" as const },
-  { value: "50+", label: "Sri Lankan Clients", tone: "orange" as const },
+  { value: "100+", label: "Sri Lankan Clients", tone: "orange" as const },
 ];
 
 const trustedLogos = ["Facebook", "Google", "TikTok", "Instagram", "YouTube", "LinkedIn"];

@@ -9,7 +9,7 @@ import { Card, CardContent } from "@/components/ui/card";
 const stats = [
   { value: "15K+", label: "Qualified Leads Generated" },
   { value: "Islandwide", label: "Clients Across Sri Lanka" },
-  { value: "50+", label: "Sri Lankan Brands Served" },
+  { value: "100+", label: "Sri Lankan Brands Served" },
   { value: "8+", label: "Years of Experience" },
 ];
 
@@ -42,7 +42,7 @@ const About = () => (
   <div className="pt-16">
     <SEOHead
       title="About Cypher Digital | Digital Marketing Agency in Sri Lanka"
-      description="Learn about Cypher Digital — a results-driven digital marketing agency in Colombo, Sri Lanka. 200+ brands, 15K+ leads, 340% average ROI. Meet the team behind the growth."
+      description="Learn about Cypher Digital — a results-driven digital marketing agency in Colombo, Sri Lanka. 100+ brands, 15K+ leads, 340% average ROI. Meet the team behind the growth."
       canonical="https://cypherdigital.lk/about"
     />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutSchema) }} />
