@@ -35,6 +35,7 @@ const aiItems = [
   { label: "AI Chatbot & WhatsApp Automation", path: "/ai-chatbot-whatsapp-automation-sri-lanka" },
   { label: "ChatGPT Ads", path: "/chatgpt-ads-sri-lanka" },
   { label: "AI Video Production", path: "/ai-video-production-sri-lanka" },
+  { label: "SEO Services", path: "/seo-services-sri-lanka" },
   { label: "SEO Consultant", path: "/seo-consultant-sri-lanka" },
   { label: "SEO Audit", path: "/seo-audit-sri-lanka" },
   { label: "Local SEO", path: "/local-seo-services-sri-lanka" },
