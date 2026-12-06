@@ -1,34 +1,26 @@
-# Request indexing for the updated pages
+# Improve Social Media Management for "social media marketing Sri Lanka"
 
-Nothing on the site changes. You request indexing yourself in Google Search Console, because Google doesn't let me do it for you.
+The page address, Google title and Google description stay the same, so current rankings are protected. Your protected page is not split into a new "social-media-marketing" page.
 
-## How to do it (for each page)
-1. Open Google Search Console and pick the cypherdigital.lk property.
-2. Paste the page address into the search bar at the top and press Enter.
-3. Click "Request indexing" and wait for the confirmation.
-4. Google allows about 10 requests a day, so do them in the order below over 2–3 days.
+## Where the page stands now (Semrush, Sri Lanka)
+- "social media marketing companies in sri lanka": position 21 (about 260 searches a month). That's page 3, close to page 2.
+- "social media agency sri lanka": position 55 (about 590 a month).
+- The page already uses "social media marketing" many times, mostly in its questions and answers. More repeats won't help much. Clearer sections, matching facts and links will.
 
-## Day 1 (most important, changed the most)
-1. https://cypherdigital.lk/
-2. https://cypherdigital.lk/seo-services-sri-lanka
-3. https://cypherdigital.lk/social-media-management-sri-lanka
-4. https://cypherdigital.lk/ai-video-production-sri-lanka
-5. https://cypherdigital.lk/about
-6. https://cypherdigital.lk/graphic-design-sri-lanka
-7. https://cypherdigital.lk/google-ads-sri-lanka
-8. https://cypherdigital.lk/event-management-sri-lanka
-9. https://cypherdigital.lk/launch-campaigns-sri-lanka
-10. https://cypherdigital.lk/ai-marketing-services-sri-lanka
+## Suggested improvements, in order
+1. **Fix facts that don't match.** One answer still says "managing 50+ business pages", while the site says 100+. Some lines claim "measurable results" with no proof. These need to change to 100+ and neutral wording.
+2. **Add a "Social media marketing in Sri Lanka" section near the top.** A short, plain explanation of what you do across Facebook, Instagram, TikTok and WhatsApp, and how management (posting, replies) differs from marketing (campaigns, ads, leads). This matches what people search for.
+3. **Add a "Why choose us as a social media marketing company" section.** It uses only facts you've confirmed: 100+ clients, Sri Lankan focus, Sinhala, Tamil and English content, monthly plans with no annual contract, and reels from LKR 30,000. No case studies or result numbers.
+4. **Make pricing clearer.** Add a short summary of the existing Basic, Standard and Premium prices near the top, with a WhatsApp button. Prices stay the same.
+5. **Link the related pages better.** Link from this page to Social Media Packages, Social Media Campaigns, Facebook Ads, Instagram Ads, TikTok Ads, Reel Creation and the cost calculator. Add one "social media marketing Sri Lanka" link back to this page from three to five related blog posts.
+6. **Add more questions and answers** for searches like "best social media marketing company in Sri Lanka", "how much does social media marketing cost in Sri Lanka" and "do you handle boosting/ads?". Each answer stays honest, with no "#1" claims.
+7. **After you publish:** request indexing for this page in Google Search Console and check the ranking again in two to four weeks.
 
-## Day 2 (pages AI tools could not read before)
-- Event Planning, Web Design, Instagram Ads, TikTok Ads, YouTube Ads, WhatsApp Marketing, Google Ads Cost, Digital Marketing FAQ, TV Advertising, Creative Agency pages.
+## What I won't do
+- Change the address, Google title or Google description.
+- Add case studies, result numbers, team members or a street address.
+- Change existing prices.
 
-## Day 3
-- The blog posts where "#1" claims were removed or main-page links were added.
-
-## Also
-- In Search Console, open Sitemaps and resubmit sitemap.xml once, so Google finds every page.
-
-## What I'll do after you approve
-- Check each address above on the live site, fix any wrong addresses in this list and give you the final, exact list to paste.
-- Use your connected Search Console account to check each page's current Google status, so you know which ones need a request most.
+## Technical details
+- Edits are limited to `src/pages/SocialMediaManagement.tsx` and a few blog post files (for the links back to this page). The FAQ questions-and-answers data is updated to match.
+- The facts check covers the page's React text and its edge content in `inject-meta.ts`, but not the meta description.
