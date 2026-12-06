@@ -21,7 +21,7 @@ const BlogPost80 = () => (
             <p>One of the most common questions businesses ask is: how much does advertising actually cost in Sri Lanka? Costs depend on channels, industry, audience and goals. Start by understanding which <Link to="/advertising-in-sri-lanka" className="text-primary font-semibold hover:underline">advertising channels in Sri Lanka</Link> are available and what each delivers for your budget.</p>
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">How Pricing Works</h2>
-            <p><strong className="text-foreground">Media spend</strong> goes to the platform (Facebook, Google, TV station). <strong className="text-foreground">Agency/management fees</strong> pay for planning, creative and management. For digital both apply; for traditional you pay media owners and production separately.</p>
+            <p><strong className="text-foreground">Media spend</strong> goes to the platform (Facebook, Google, TV station). <strong className="text-foreground">Agency/management fees</strong> pay for planning, creative and management. For digital both apply; for traditional you pay media owners and production separately. For fixed monthly social media management prices, see our <Link to="/social-media-marketing-packages-sri-lanka" className="text-primary font-semibold hover:underline">social media marketing packages</Link>.</p>
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Facebook Ads (2026)</h2>
             <table className="w-full text-xs border border-border">

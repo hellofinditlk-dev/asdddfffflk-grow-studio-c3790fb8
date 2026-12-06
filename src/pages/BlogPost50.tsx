@@ -19,7 +19,7 @@ const BlogPost50 = () => (
           </header>
           <div className="prose prose-sm max-w-none text-muted-foreground leading-relaxed space-y-5">
             <p>Cypher Digital is among the trusted <Link to="/" className="text-primary font-semibold hover:underline">digital marketing agencies Sri Lanka</Link> businesses rely on to grow consistent leads and sales.</p>
-            <p>Whether you're organising a corporate conference, a product launch, a concert, a wedding expo, or a charity fundraiser — digital marketing is how you fill seats in Sri Lanka in 2026. The businesses and organisers consistently selling out events are doing so through targeted digital campaigns.</p>
+            <p>Whether you're organising a corporate conference, a product launch, a concert, a wedding expo, or a charity fundraiser — digital marketing is how you fill seats in Sri Lanka in 2026. The businesses and organisers consistently selling out events are doing so through targeted digital campaigns. If you also need the event itself organised, see our <Link to="/event-management-sri-lanka" className="text-primary font-semibold hover:underline">event management in Sri Lanka</Link> service.</p>
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Start Promoting Earlier Than You Think</h2>
             <p>The most common mistake is starting too late. Recommended timeline:</p>
