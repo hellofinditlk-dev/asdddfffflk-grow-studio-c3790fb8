@@ -4,6 +4,7 @@ import SEOHead from "@/components/SEOHead";
 import InquiryForm from "@/components/InquiryForm";
 import RelatedPosts from "@/components/RelatedPosts";
 import AIVisibilityHighlightCard from "@/components/AIVisibilityHighlightCard";
+import { seoServicesStartingRate } from "@/data/seoServicesPricing";
 import { useEffect } from "react";
 import {
   Search, CheckCircle, BarChart3, Users, TrendingUp, Zap, Shield, Clock,
@@ -629,6 +630,45 @@ const SEOServices = () => {
                   <p className="text-xs text-muted-foreground">{t.desc}</p>
                 </div>
               ))}
+            </div>
+            <div className="mt-12 border-t border-border pt-10" aria-labelledby="seo-price-guide">
+              <h3 id="seo-price-guide" className="font-heading text-xl md:text-2xl font-bold text-foreground mb-4 scroll-mt-20">SEO pricing guide: plan your budget</h3>
+              <p className="text-2xl font-bold text-primary mb-3">
+                From {seoServicesStartingRate.currency} {seoServicesStartingRate.amount.toLocaleString("en-LK")}
+                <span className="text-base font-normal text-muted-foreground"> / {seoServicesStartingRate.billingPeriod}</span>
+              </p>
+              <p className="text-muted-foreground leading-relaxed mb-8">
+                This is the starting price for ongoing SEO services, not a fixed price for every website. Your quote depends on the work your website needs and the searches you want to compete for. A smaller service website and a large online shop may need very different levels of work.
+              </p>
+              <div className="grid md:grid-cols-2 gap-8">
+                <div>
+                  <h4 className="font-heading text-base font-bold text-foreground mb-3">What affects your SEO quote?</h4>
+                  <ul className="list-disc pl-5 space-y-3 text-sm text-muted-foreground leading-relaxed">
+                    <li><strong className="text-foreground">Competition:</strong> how established the websites ranking for your target searches are.</li>
+                    <li><strong className="text-foreground">Website condition:</strong> technical problems, missing content and pages that search engines cannot discover.</li>
+                    <li><strong className="text-foreground">Scope:</strong> the services, products, locations and priority pages you want to focus on.</li>
+                    <li><strong className="text-foreground">Content needs:</strong> whether existing pages need improvement or new helpful content is needed.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 className="font-heading text-base font-bold text-foreground mb-3">What should you clarify before starting?</h4>
+                  <ul className="list-disc pl-5 space-y-3 text-sm text-muted-foreground leading-relaxed">
+                    <li>Which pages and search topics are the first priorities?</li>
+                    <li>Which tasks are included in your quoted monthly scope?</li>
+                    <li>Who supplies business information, approves content and implements website changes?</li>
+                    <li>How will reports connect visibility and traffic to relevant inquiries?</li>
+                  </ul>
+                </div>
+              </div>
+              <p className="text-sm text-muted-foreground leading-relaxed mt-8">
+                The starting rate does not specify a fixed number of keywords, articles or backlinks. Confirm the deliverables in your quote rather than assuming everything listed on this page is included at the starting price. SEO is ongoing work, not a purchase of a guaranteed Google position.
+              </p>
+              <p className="text-sm text-muted-foreground leading-relaxed mt-4 mb-5">
+                To request a suitable quote, share your website link, main services, target customers and approximate monthly budget. We can then discuss the priorities that fit your business.
+              </p>
+              <Button asChild className="bg-cta text-cta-foreground hover:bg-cta/90 border-none rounded-lg">
+                <a href="#inquiry-form">Discuss my SEO budget <ArrowRight className="w-4 h-4 ml-2" aria-hidden="true" /></a>
+              </Button>
             </div>
           </div>
         </div>
