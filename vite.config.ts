@@ -16,6 +16,7 @@ import { growthPrerender } from "./scripts/growth-prerender";
 import { digitalMarketingServicesPrerender } from "./scripts/digital-marketing-services-prerender";
 import { buildPackPrerender } from "./scripts/build-pack-prerender";
 import { launchCampaignsPrerender } from "./scripts/launch-campaigns-prerender";
+import { moneyPagesPrerender } from "./scripts/money-pages-prerender";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
@@ -26,7 +27,7 @@ export default defineConfig(({ mode }) => ({
       overlay: false,
     },
   },
-  plugins: [react(), mode === "development" && componentTagger(), newPagePrerender(), telesalesPrerender(), digitalMarketingFaqPrerender(), eventManagementPrerender(), eventPlanningPrerender(), eventArticlesPrerender(), careerArticlesPrerender(), productPhotographyPrerender(), digitalMarketingServicesPrerender(), buildPackPrerender(), launchCampaignsPrerender(), chatgptAdsPrerender(), seoAeoPrerender(), growthPrerender()].filter(Boolean),
+  plugins: [react(), mode === "development" && componentTagger(), newPagePrerender(), telesalesPrerender(), digitalMarketingFaqPrerender(), eventManagementPrerender(), eventPlanningPrerender(), eventArticlesPrerender(), careerArticlesPrerender(), productPhotographyPrerender(), digitalMarketingServicesPrerender(), buildPackPrerender(), launchCampaignsPrerender(), chatgptAdsPrerender(), seoAeoPrerender(), growthPrerender(), moneyPagesPrerender()].filter(Boolean),
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),

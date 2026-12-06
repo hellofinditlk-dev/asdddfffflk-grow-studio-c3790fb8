@@ -1,0 +1,18 @@
+import { describe, expect, it } from "vitest";
+import fs from "node:fs";
+import { moneyPageHtml } from "../../scripts/money-pages-html";
+
+const routes = ["/seo-services-sri-lanka", "/social-media-management-sri-lanka", "/social-media-marketing-packages-sri-lanka", "/social-media-campaigns-sri-lanka", "/google-ads-sri-lanka", "/facebook-ads-sri-lanka", "/graphic-design-sri-lanka", "/video-production-sri-lanka", "/reel-creation-sri-lanka"];
+const redirects = fs.readFileSync("public/_redirects", "utf8");
+
+describe("money page prerender", () => {
+  it("puts page text inside the root and drops the generic noscript", () => {
+    const out = moneyPageHtml('<head></head><body><div id="root"></div><noscript><p><strong>Cypher Digital</strong></p></noscript></body>', "<h1>SEO</h1>");
+    expect(out).toContain('<div id="root" data-money-page-initial><h1>SEO</h1></div>');
+    expect(out).not.toContain("<noscript>");
+  });
+  it.each(routes)("serves generated HTML for %s with and without a trailing slash", route => {
+    expect(redirects).toContain(`${route} ${route}/index.html 200!`);
+    expect(redirects).toContain(`${route}/ ${route}/index.html 200!`);
+  });
+});

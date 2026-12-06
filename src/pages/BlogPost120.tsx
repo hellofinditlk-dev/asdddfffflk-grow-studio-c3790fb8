@@ -91,7 +91,8 @@ agency fees.</p>
 a partner who genuinely understands your business, your audience, and
 the local market — not just the cheapest option. The right investment in
 professional social media management pays for itself many times over
-through brand growth and business leads.</p>
+through brand growth and business leads. To compare current monthly
+rates and inclusions, see our <a href="/social-media-marketing-packages-sri-lanka">social media marketing packages in Sri Lanka</a>.</p>
 ` }} />
 
           <div className="bg-primary/5 border border-primary/20 rounded-lg p-5 not-prose mt-10">

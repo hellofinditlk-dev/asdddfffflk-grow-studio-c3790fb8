@@ -18,6 +18,7 @@ const BlogPost63 = () => (
             <time className="text-xs text-muted-foreground">May 5, 2026</time>
             <h1 className="font-heading text-2xl md:text-3xl font-extrabold mt-3 mb-4">How Much Does Social Media Management Cost in Sri Lanka? (2025 Pricing Guide)</h1>
           </header>
+          <p className="mb-6 rounded-lg border border-primary/20 bg-primary/5 p-4 text-sm text-foreground">Looking for current prices? See our <Link to="/social-media-marketing-packages-sri-lanka" className="font-semibold text-primary hover:underline">social media marketing packages in Sri Lanka</Link>.</p>
           <div className="prose prose-sm max-w-none text-muted-foreground leading-relaxed space-y-5">
             <p>If you've been wondering how much social media management costs in Sri Lanka, you're not alone. It's one of the most common questions we get at Cypher Digital — pricing varies wildly depending on agency, services, and number of platforms. This guide breaks down everything you need to know about <Link to="/social-media-marketing-packages-sri-lanka" className="!text-inherit ![font-weight:inherit] !no-underline">social media management pricing</Link> in Sri Lanka for 2025 — what affects cost, typical price ranges in LKR, and how to decide whether an agency, freelancer, or in-house hire makes the most financial sense.</p>
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">What Affects the Cost of Social Media Management in Sri Lanka</h2>
