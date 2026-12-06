@@ -19,7 +19,7 @@ const BlogPost154 = () => (
               <time className="text-xs text-muted-foreground">August 17, 2026</time>
             </div>
             <h1 className="font-heading text-2xl md:text-3xl font-extrabold mt-2 mb-4 leading-tight">How to Make Social Media Reels That Actually Convert: A Guide for Sri Lankan Businesses</h1>
-            <p className="text-base text-muted-foreground leading-relaxed">Reels are the single highest-reach content format on Facebook, Instagram and TikTok right now — and for Sri Lankan businesses, they're often the cheapest way to reach a local audience organically. But most business reels never get watched past the first second. Here's how to fix that.</p>
+            <p className="text-base text-muted-foreground leading-relaxed">Reels are the single highest-reach content format on Facebook, Instagram and TikTok right now — and for Sri Lankan businesses, they're often the cheapest way to reach a local audience organically. But most business reels never get watched past the first second. Here's how to fix that. If you would rather hand this off, see our <Link to="/reel-creation-sri-lanka" className="text-primary font-semibold hover:underline">reel creation in Sri Lanka</Link>.</p>
           </header>
 
           <div className="prose prose-sm max-w-none text-muted-foreground leading-relaxed space-y-5">

@@ -34,7 +34,7 @@ const BlogPost83 = () => (
             <p><strong className="text-foreground">Post Scheduling & Publishing.</strong> The agency should handle scheduling at optimal times based on when your Sri Lankan audience is most active — typically between 8–9 AM, 12–1 PM, and 6–8 PM on weekdays.</p>
             <p><strong className="text-foreground">Community Management.</strong> Comments and DMs should be responded to professionally. This is not optional — slow response times cost you customers.</p>
             <p><strong className="text-foreground">Monthly Analytics Report.</strong> You should receive a clear report each month showing reach, engagement, follower growth, and what's working. No report means no accountability.</p>
-            <p><strong className="text-foreground">Reels & Short-Form Video.</strong> In 2025, video is not a bonus — it's essential. Instagram Reels and TikTok videos consistently deliver 3–5x more reach than static posts.</p>
+            <p><strong className="text-foreground">Reels & Short-Form Video.</strong> In 2025, video is not a bonus — it's essential. Instagram Reels and TikTok videos consistently deliver 3–5x more reach than static posts. For Reels on their own, see our <Link to="/reel-creation-sri-lanka" className="text-primary font-semibold hover:underline">reel creation in Sri Lanka</Link>.</p>
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Social Media Marketing Package Pricing in Sri Lanka (2025)</h2>
             <table className="w-full text-xs border border-border">

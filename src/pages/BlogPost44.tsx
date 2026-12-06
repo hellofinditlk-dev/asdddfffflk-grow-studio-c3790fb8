@@ -27,7 +27,7 @@ const BlogPost44 = () => (
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Platform-by-Platform Restaurant Marketing Strategy</h2>
             <h3 className="font-heading text-lg font-bold text-foreground mt-6">Instagram — Your Most Powerful Tool</h3>
-            <p>Food is inherently visual, and Instagram's image and video format is perfect for showcasing dishes, atmosphere, and the dining experience. Post high-quality food photography, behind-the-scenes kitchen content, Reels of sizzling dishes, customer reactions, special menu items, and team introductions. Post 5–7 times per week and daily Stories.</p>
+            <p>Food is inherently visual, and Instagram's image and video format is perfect for showcasing dishes, atmosphere, and the dining experience. Post high-quality food photography, behind-the-scenes kitchen content, Reels of sizzling dishes, customer reactions, special menu items, and team introductions. Post 5–7 times per week and daily Stories. For opening offers and festive menus, see our <Link to="/social-media-campaigns-sri-lanka" className="text-primary font-semibold hover:underline">social media campaigns in Sri Lanka</Link>.</p>
             <p>Our <Link to="/social-media-management-sri-lanka" className="text-primary font-semibold hover:underline">social media management service</Link> handles restaurant Instagram pages with focus on food photography curation, captions, and engagement.</p>
 
             <h3 className="font-heading text-lg font-bold text-foreground mt-6">Facebook — Local Reach and Promotions</h3>

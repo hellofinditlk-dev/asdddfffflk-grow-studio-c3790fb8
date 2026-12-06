@@ -72,7 +72,7 @@ const BlogPost64 = () => (
 
             <div className="bg-secondary border border-border rounded-xl p-5 not-prose">
               <p className="text-foreground font-semibold text-sm mb-2">Short answer</p>
-              <p className="text-sm">The campaigns that work in Sri Lanka are: Avurudu, flash sale countdowns, behind-the-scenes series, festival tie-ins, customer testimonials, cricket-season reactions, friend-tag referrals, micro-influencer collabs, educational carousels, and year-end thank-you Reels. Run one always-on trust campaign and layer seasonal campaigns on top.</p>
+              <p className="text-sm">The campaigns that work in Sri Lanka are: Avurudu, flash sale countdowns, behind-the-scenes series, festival tie-ins, customer testimonials, cricket-season reactions, friend-tag referrals, micro-influencer collabs, educational carousels, and year-end thank-you Reels. Run one always-on trust campaign and layer seasonal campaigns on top. For launches and seasonal offers, see how we plan <Link to="/social-media-campaigns-sri-lanka" className="text-primary font-semibold hover:underline">social media campaigns in Sri Lanka</Link>.</p>
             </div>
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Quick reference: which campaign, when, and why</h2>

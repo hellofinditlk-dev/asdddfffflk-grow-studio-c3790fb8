@@ -40,7 +40,7 @@ const BlogPost85 = () => (
             <p><strong className="text-foreground">Trust through consistency.</strong> A business page that posts consistently, responds to comments, and creates professional content is perceived as more trustworthy than one that posts once a month.</p>
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Content That Works in Sri Lanka Right Now</h2>
-            <p><strong className="text-foreground">Short-form video (Reels & TikTok).</strong> The highest-reach content on Instagram and TikTok — 3–5x more reach than static posts.</p>
+            <p><strong className="text-foreground">Short-form video (Reels & TikTok).</strong> The highest-reach content on Instagram and TikTok — 3–5x more reach than static posts. For ready-to-post short videos, see our <Link to="/reel-creation-sri-lanka" className="text-primary font-semibold hover:underline">reel creation in Sri Lanka</Link>.</p>
             <p><strong className="text-foreground">Educational content.</strong> Posts answering common questions build trust and drive saves and shares.</p>
             <p><strong className="text-foreground">Localized and cultural content.</strong> Content tied to Sri Lankan festivals, cricket moments, and Sinhala captions consistently outperforms generic English content.</p>
             <p><strong className="text-foreground">Customer testimonials.</strong> WhatsApp review screenshots and before/after results convert exceptionally well.</p>

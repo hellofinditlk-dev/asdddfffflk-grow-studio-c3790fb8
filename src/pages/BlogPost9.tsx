@@ -20,7 +20,7 @@ const BlogPost9 = () => (
           <div className="prose prose-sm max-w-none text-muted-foreground leading-relaxed space-y-5">
             <p>Looking for a results-driven <Link to="/" className="text-primary font-semibold hover:underline">digital marketing agencies in Sri Lanka</Link>? This guide explains the strategy that actually moves the needle for Sri Lankan businesses.</p>
             <p>Businesses today use different types of video content to attract, educate, and convert customers. In Sri Lanka, short-form videos, promotional videos, and explainer videos are becoming essential marketing tools.</p>
-            <p>Promotional videos help introduce products or services in a compelling way. Explainer videos simplify complex ideas and improve customer understanding. Social media reels increase reach and visibility, while testimonial videos build trust.</p>
+            <p>Promotional videos help introduce products or services in a compelling way. Explainer videos simplify complex ideas and improve customer understanding. Social media reels increase reach and visibility, while testimonial videos build trust. To get started, see our <Link to="/reel-creation-sri-lanka" className="text-primary font-semibold hover:underline">reel creation in Sri Lanka</Link>.</p>
             <p>Video content performs well because it combines visuals, sound, and storytelling. This creates stronger emotional connections compared to static content.</p>
             <p>Another advantage is multi-platform usage. A single video can be used across social media, ads, websites, and YouTube, maximizing return on investment.</p>
             <p>Brands that consistently produce video content stay ahead of competitors and maintain audience attention.</p>

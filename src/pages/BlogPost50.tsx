@@ -57,7 +57,7 @@ const BlogPost50 = () => (
             <p>Your event page must load fast on mobile, clearly state what/when/where/why, include past event photos/videos, have a prominent registration button, show ticket scarcity, and include attendee testimonials. Our <Link to="/landing-page-design-sri-lanka" className="text-primary font-semibold hover:underline">landing page design service</Link> creates high-converting event pages.</p>
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Post-Event Marketing</h2>
-            <p>Capture the audience while fresh: highlight photos within 24 hours, collect testimonials, create a highlight Reel/TikTok, and announce the next event to attendees.</p>
+            <p>Capture the audience while fresh: highlight photos within 24 hours, collect testimonials, create a highlight Reel/TikTok, and announce the next event to attendees. For the promotion before and after the event, see <Link to="/social-media-campaigns-sri-lanka" className="text-primary font-semibold hover:underline">social media campaigns in Sri Lanka</Link>.</p>
 
             <p><Link to="/contact" className="text-primary font-semibold hover:underline">📞 Book an Event Marketing Consultation →</Link></p>
           </div>

@@ -20,6 +20,6 @@
 ## Claude suggestions review (2026-12-06)
 - [x] Full page text in HTML for 9 main money pages
 - [x] Duplicate package posts link to main packages page (no redirects, owner choice)
-- [x] Each money page has 5+ blog links with keyword text (already true)
+- [x] Each money page has 5+ blog links with keyword text (added 14 for campaigns, reels, web design)
 - [ ] Optional canonical on duplicate posts — waiting for owner yes/no
 - [ ] Google reviews, directories, publish + request indexing — owner

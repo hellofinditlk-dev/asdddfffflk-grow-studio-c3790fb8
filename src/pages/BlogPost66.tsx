@@ -19,7 +19,7 @@ const BlogPost66 = () => (
             <h1 className="font-heading text-2xl md:text-3xl font-extrabold mt-3 mb-4">How to Run a Successful Social Media Campaign in Sri Lanka: Step-by-Step Guide</h1>
           </header>
           <div className="prose prose-sm max-w-none text-muted-foreground leading-relaxed space-y-5">
-            <p>Running a social media campaign in Sri Lanka sounds straightforward — post content, boost a photo, wait for customers. Without a clear strategy, most campaigns burn budget with little to show. This step-by-step guide covers everything you need to plan, execute, and measure a successful social media campaign in Sri Lanka.</p>
+            <p>Running a social media campaign in Sri Lanka sounds straightforward — post content, boost a photo, wait for customers. Without a clear strategy, most campaigns burn budget with little to show. This step-by-step guide covers everything you need to plan, execute, and measure a successful social media campaign in Sri Lanka. If you want help planning one, see how we run <Link to="/social-media-campaigns-sri-lanka" className="text-primary font-semibold hover:underline">social media campaigns in Sri Lanka</Link>.</p>
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Step 1: Define Your Campaign Goal</h2>
             <p>Every campaign must start with one clear, measurable goal: brand awareness, engagement, lead generation, sales/conversions, or follower growth. Choose ONE primary goal — campaigns trying to achieve everything achieve nothing.</p>
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Step 2: Define Your Target Audience</h2>

@@ -26,7 +26,7 @@ const BlogPost148 = () => (
             <p>This guide breaks down exactly what drives video production costs in Sri Lanka and how to get the best value for your budget.</p>
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">What Affects Video Production Pricing in Sri Lanka?</h2>
-            <p><strong>1. Video Length.</strong> A 15–30 second social media reel costs significantly less than a 2-minute brand film. Short-form content is more affordable because it requires less scripting, fewer shots, and faster editing.</p>
+            <p><strong>1. Video Length.</strong> A 15–30 second social media reel costs significantly less than a 2-minute brand film. Short-form content is more affordable because it requires less scripting, fewer shots, and faster editing. For short social videos, see our <Link to="/reel-creation-sri-lanka" className="text-primary font-semibold hover:underline">reel creation in Sri Lanka</Link>.</p>
             <p><strong>2. Production Type — Traditional vs AI-Powered.</strong> Traditional video production involves a full crew, location scouting, lighting rigs and multiple shoot days. <Link to="/ai-video-production-sri-lanka" className="text-primary font-semibold hover:underline">AI video production Sri Lanka</Link> services, like those offered by Cypher Digital, use AI tools to automate scripting, voiceover and editing — delivering the same quality at a fraction of the cost and in half the time.</p>
             <p><strong>3. Type of Video.</strong></p>
             <ul className="list-disc pl-6 space-y-1">

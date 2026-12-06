@@ -19,7 +19,7 @@ const BlogPost61 = () => (
           </header>
           <div className="prose prose-sm max-w-none text-muted-foreground leading-relaxed space-y-5">
             <p>Looking for a results-driven <Link to="/" className="text-primary font-semibold hover:underline">digital marketing agency</Link> in Sri Lanka? Cypher Digital helps local businesses turn online attention into measurable revenue.</p>
-            <p>Sri Lanka's ecommerce market has grown significantly, accelerated by changing consumer behaviour and increased mobile internet penetration. Yet many Sri Lankan online stores leave significant revenue on the table by not running structured digital marketing campaigns. If you sell products online — your own website, Shopify, or social commerce — this guide covers the most effective strategies for 2026.</p>
+            <p>Sri Lanka's ecommerce market has grown significantly, accelerated by changing consumer behaviour and increased mobile internet penetration. Yet many Sri Lankan online stores leave significant revenue on the table by not running structured digital marketing campaigns. If you sell products online — your own website, Shopify, or social commerce — this guide covers the most effective strategies for 2026. Before you build a store, read our guide to <Link to="/web-design-sri-lanka" className="text-primary font-semibold hover:underline">web design in Sri Lanka</Link>.</p>
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">The Ecommerce Marketing Funnel</h2>
             <p>Unlike service businesses, ecommerce needs purchase decisions: <strong>Awareness → Consideration → Purchase → Retention</strong>. Your strategy must address all four stages.</p>
