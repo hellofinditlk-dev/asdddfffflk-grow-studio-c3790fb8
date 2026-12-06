@@ -18,6 +18,12 @@ import InstagramMarketing from "@/pages/InstagramMarketing";
 import TikTokMarketing from "@/pages/TikTokMarketing";
 import SocialMediaAdvertising from "@/pages/SocialMediaAdvertising";
 import IndustryPage from "@/pages/IndustryPage";
+import AIVideoProduction from "@/pages/AIVideoProduction";
+import DesignSubService from "@/pages/DesignSubService";
+import InfluencerMarketing from "@/pages/InfluencerMarketing";
+import NewspaperAdvertising from "@/pages/NewspaperAdvertising";
+import TvAdvertising from "@/pages/TvAdvertising";
+import AIVisibility from "@/pages/AIVisibility";
 
 /** Build-time only: renders existing money pages unchanged so their text is in the initial HTML. */
 export const moneyPageRoutes: Record<string, React.ComponentType> = {
@@ -36,6 +42,12 @@ export const moneyPageRoutes: Record<string, React.ComponentType> = {
   "/instagram-marketing-sri-lanka": InstagramMarketing,
   "/tiktok-marketing-sri-lanka": TikTokMarketing,
   "/social-media-advertising-sri-lanka": SocialMediaAdvertising,
+  "/ai-video-production-sri-lanka": AIVideoProduction,
+  "/logo-design-sri-lanka": DesignSubService,
+  "/influencer-marketing-sri-lanka": InfluencerMarketing,
+  "/newspaper-advertising-sri-lanka": NewspaperAdvertising,
+  "/tv-advertising-sri-lanka": TvAdvertising,
+  "/ai-visibility-sri-lanka": AIVisibility,
 };
 
 export function renderMoneyPage(path: string) {

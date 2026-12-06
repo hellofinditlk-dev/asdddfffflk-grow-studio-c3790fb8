@@ -25,3 +25,4 @@
 - [ ] Google reviews, directories, publish + request indexing — owner
 - [x] Google-readable text for LinkedIn, Ecommerce, Instagram, TikTok, Social Media Advertising pages
 - [x] Event management/planning pages checked — already readable
+- [x] Google-readable text for AI Video, Logo Design, Influencer, Newspaper, TV, AI Visibility pages

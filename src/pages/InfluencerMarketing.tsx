@@ -613,7 +613,7 @@ const InfluencerMarketing = () => {
       {/* Noscript */}
       <noscript>
         <div style={{ padding: "2rem", maxWidth: "800px", margin: "0 auto" }}>
-          <h1>Influencer Marketing Sri Lanka – Drive Real Engagement with Trusted Influencers | Cypher Digital</h1>
+          <p><strong>Influencer Marketing Sri Lanka – Drive Real Engagement with Trusted Influencers | Cypher Digital</strong></p>
           <p>Professional influencer marketing services in Sri Lanka. Instagram, TikTok, YouTube & Facebook influencer campaigns. Data-driven selection & end-to-end campaign management by Cypher Digital.</p>
           <h2>Our Services</h2>
           <ul>
