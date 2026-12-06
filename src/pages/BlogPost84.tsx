@@ -47,7 +47,7 @@ const BlogPost84 = () => (
             <p>An agency that understands Sri Lanka will know which festivals to plan content around (Vesak, Avurudu, Christmas, cricket seasons), that Facebook dominates with 8.75 million users, that Sinhala-language content often outperforms English, that posting at 8 PM on weekdays outperforms mid-morning, and that TikTok's 5.79 million Sri Lankan users skew younger.</p>
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Work With an Agency That Knows Sri Lanka</h2>
-            <p>Cypher Digital is a full-service <Link to="/social-media-management-sri-lanka" className="text-primary font-semibold hover:underline">social media marketing agency in Sri Lanka</Link> based in Colombo. Our team manages 30+ Sri Lankan business pages across Facebook, Instagram, and TikTok. No lock-in contracts. Transparent monthly reporting.</p>
+            <p>Cypher Digital is a full-service <Link to="/social-media-management-sri-lanka" className="text-primary font-semibold hover:underline">social media marketing agency in Sri Lanka</Link> based in Colombo. Our team manages 50+ Sri Lankan business pages across Facebook, Instagram, and TikTok. No lock-in contracts. Transparent monthly reporting.</p>
             <p><a href="https://wa.me/94701772626?text=Hi%2C%20I%27m%20looking%20for%20a%20social%20media%20marketing%20agency" className="text-primary font-semibold hover:underline">📞 Talk to us on WhatsApp →</a></p>
           </div>
           <div className="mt-10 text-center"><Link to="/blog" className="text-primary font-semibold underline">← Back to Blog</Link></div>

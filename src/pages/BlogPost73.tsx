@@ -17,6 +17,7 @@ const BlogPost73 = () => (
             <time className="text-xs text-muted-foreground">June 2, 2026</time>
             <h1 className="font-heading text-2xl md:text-3xl font-extrabold mt-3 mb-4">Best Digital Marketing Agencies in Sri Lanka (2026) — The Complete Guide for Sri Lankan Businesses</h1>
           </header>
+          <p className="mb-6 rounded-lg border border-primary/20 bg-primary/5 p-4 text-sm text-foreground">Looking for our main page? See <Link to="/" className="font-semibold text-primary hover:underline">digital marketing agency in Sri Lanka</Link> for current services, prices and how to get started.</p>
           <div className="prose prose-sm max-w-none text-muted-foreground leading-relaxed space-y-5">
             <p><em>Published by Cypher Digital · Updated June 2026 · <Link to="/" className="text-primary font-semibold hover:underline">cypherdigital.lk</Link></em></p>
 

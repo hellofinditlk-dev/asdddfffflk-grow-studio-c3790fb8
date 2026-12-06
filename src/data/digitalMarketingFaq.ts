@@ -100,7 +100,7 @@ export const digitalMarketingFaq: DigitalMarketingFaqItem[] = [
     categoryId: "pricing",
     category: "Costs & Pricing",
     question: "How much does a reel or business video cost in Sri Lanka?",
-    answerHtml: "<strong class=\"direct\">At Cypher Digital, social media reels start from LKR 18,000, professional reels cost LKR 30,000 and brand videos start from LKR 45,000.</strong> AI video packages start from LKR 60,000 per month and are a good option when you need lots of ad variations quickly. Reels are also included in every social media package. <a href=\"/video-production-sri-lanka\">Video production</a>.",
+    answerHtml: "<strong class=\"direct\">At Cypher Digital, social media reels start from LKR 30,000 and brand videos start from LKR 45,000.</strong> AI video packages start from LKR 60,000 per month and are a good option when you need lots of ad variations quickly. Reels are also included in every social media package. <a href=\"/video-production-sri-lanka\">Video production</a>.",
   },
   {
     id: "how-much-does-graphic-design-or-a-logo-cost",

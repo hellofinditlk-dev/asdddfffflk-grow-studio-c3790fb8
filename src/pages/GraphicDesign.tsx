@@ -20,7 +20,7 @@ const stats = [
   { value: "500+", label: "Designs Delivered" },
   { value: "48hr", label: "Turnaround Time" },
   { value: "100%", label: "Custom Designs" },
-  { value: "30+", label: "Brands Served" },
+  { value: "50+", label: "Brands Served" },
 ];
 
 const features = [

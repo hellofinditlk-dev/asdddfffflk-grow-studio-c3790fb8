@@ -561,7 +561,7 @@ const AdvertisingInSriLanka = () => {
             ["CVR", "Conversion Rate", "% of clicks that convert. Improve with landing pages and CTAs"],
             ["ROAS", "Return on Ad Spend", "Revenue per LKR spent. Target minimum 3× for digital"],
             ["GRP", "Gross Rating Points", "TV/radio audience delivery. Used by LMRB"],
-            ["ROI", "Return on Investment", "Profit vs total investment. Cypher Digital clients avg +340%"],
+            ["ROI", "Return on Investment", "Profit vs total investment."],
           ].map(([a, n, d]) => (
             <Card key={a} className="p-4 text-center">
               <div className="font-heading text-xl font-bold text-primary">{a}</div>

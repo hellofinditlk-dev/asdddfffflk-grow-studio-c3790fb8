@@ -196,7 +196,7 @@ const sections: ClusterSection[] = [
           <Link to="/reel-creation-sri-lanka" className="text-primary hover:underline">
             reel creation service
           </Link>{" "}
-          from LKR 18,000 per reel, and inside the monthly packages.
+          from LKR 30,000 per reel, and inside the monthly packages.
         </p>
       </>
     ),

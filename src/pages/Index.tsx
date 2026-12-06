@@ -240,7 +240,7 @@ const stats = [
   { value: "15,000+", label: "Leads Generated", tone: "neutral" as const },
   { value: "2,000+", label: "Campaigns Run", tone: "purple" as const },
   { value: "5.0★", label: "Client Rating", tone: "neutral" as const },
-  { value: "+340%", label: "Avg Campaign ROI", tone: "orange" as const },
+  { value: "50+", label: "Sri Lankan Clients", tone: "orange" as const },
 ];
 
 const trustedLogos = ["Facebook", "Google", "TikTok", "Instagram", "YouTube", "LinkedIn"];
@@ -368,6 +368,7 @@ const Index = () => (
             </div>
 
             <h1 className="font-heading text-[2.5rem] sm:text-6xl lg:text-[3.5rem] xl:text-[4rem] font-extrabold leading-[1.02] text-hero-foreground mb-7">
+              <span className="block font-sans text-base sm:text-lg font-bold text-primary mb-3">Digital Marketing Agency in Sri Lanka</span>
               <span className="hero-headline-mark">Marketing that actually</span>
               <span className="hero-headline-mark mt-2">gets you</span>
               <span className="hero-word-window mt-3" aria-label="Paid, Remembered, Seen, Booked">

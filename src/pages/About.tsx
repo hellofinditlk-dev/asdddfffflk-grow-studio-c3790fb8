@@ -8,8 +8,8 @@ import { Card, CardContent } from "@/components/ui/card";
 
 const stats = [
   { value: "15K+", label: "Qualified Leads Generated" },
-  { value: "340%", label: "Average Client ROI" },
-  { value: "200+", label: "Sri Lankan Brands Served" },
+  { value: "Islandwide", label: "Clients Across Sri Lanka" },
+  { value: "50+", label: "Sri Lankan Brands Served" },
   { value: "8+", label: "Years of Experience" },
 ];
 

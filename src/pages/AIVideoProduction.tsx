@@ -43,7 +43,7 @@ const AIVideoProduction = () => {
     { icon: "💰", title: "Transparent, Fixed-Price Packages in LKR", desc: "No surprise bills, no hidden shoot-day costs, no overseas invoicing in USD. Affordable for local businesses." },
     { icon: "🎯", title: "Strategy-First Production", desc: "Every video is built around a clear objective — awareness, lead gen, or conversion — with hook and CTA designed to achieve it." },
     { icon: "👥", title: "Dedicated Creative Team", desc: "You work directly with our in-house Sri Lanka team — your account manager, scriptwriter, and editor are reachable on WhatsApp." },
-    { icon: "📈", title: "Results Across 500+ Businesses", desc: "From solo entrepreneurs to enterprise clients across Colombo, Kandy, Galle, Negombo, Jaffna, and Kurunegala. +340% avg paid video ROI." },
+    { icon: "📈", title: "Results Across 50+ Businesses", desc: "From solo entrepreneurs to enterprise clients across Colombo, Kandy, Galle, Negombo, Jaffna, and Kurunegala. +340% avg paid video ROI." },
   ];
 
   const industries = [

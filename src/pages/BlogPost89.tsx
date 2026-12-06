@@ -17,6 +17,7 @@ const BlogPost89 = () => (
             <time className="text-xs text-muted-foreground">May 18, 2026</time>
             <h1 className="font-heading text-2xl md:text-3xl font-extrabold mt-3 mb-4">Affordable Social Media Marketing Services in Sri Lanka (2026 Pricing Guide)</h1>
           </header>
+          <p className="mb-6 rounded-lg border border-primary/20 bg-primary/5 p-4 text-sm text-foreground">Looking for our main page? See <Link to="/social-media-marketing-packages-sri-lanka" className="font-semibold text-primary hover:underline">social media marketing packages in Sri Lanka</Link> for current services, prices and how to get started.</p>
           <div className="prose prose-sm max-w-none text-muted-foreground leading-relaxed space-y-5">
             <p>Every Sri Lankan business owner asks the same question before hiring a digital agency: <em>"How much does this actually cost — and is it worth it?"</em></p>
             <p>It's a fair question. Social media marketing is no longer optional for businesses competing in 2026. With over 8.4 million active social media users in Sri Lanka spending nearly three hours daily on Facebook, Instagram, and TikTok, your audience is already online. The only question is whether your business is showing up professionally — or leaving that space to your competitors.</p>

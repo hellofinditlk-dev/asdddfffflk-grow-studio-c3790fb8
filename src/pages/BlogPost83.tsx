@@ -17,6 +17,7 @@ const BlogPost83 = () => (
             <time className="text-xs text-muted-foreground">May 17, 2026</time>
             <h1 className="font-heading text-2xl md:text-3xl font-extrabold mt-3 mb-4">Social Media Marketing Packages in Sri Lanka: What's Included & How to Choose (2025 Guide)</h1>
           </header>
+          <p className="mb-6 rounded-lg border border-primary/20 bg-primary/5 p-4 text-sm text-foreground">Looking for our main page? See <Link to="/social-media-marketing-packages-sri-lanka" className="font-semibold text-primary hover:underline">social media marketing packages in Sri Lanka</Link> for current services, prices and how to get started.</p>
           <div className="prose prose-sm max-w-none text-muted-foreground leading-relaxed space-y-5">
             <p>If you've been searching for <Link to="/social-media-management-sri-lanka" className="text-primary font-semibold hover:underline">social media marketing packages in Sri Lanka</Link>, you already know one thing — every agency seems to offer something different. Some quote LKR 15,000. Others quote LKR 300,000. And most don't even tell you what's included.</p>
             <p>This guide breaks down exactly what you should expect from <Link to="/social-media-marketing-packages-sri-lanka" className="!text-inherit ![font-weight:inherit] !no-underline">social media marketing packages in Sri Lanka</Link>, what fair pricing looks like in 2025, and how to choose the right package for your business.</p>

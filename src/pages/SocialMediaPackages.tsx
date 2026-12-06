@@ -233,7 +233,7 @@ const sections: ClusterSection[] = [
       <>
         <ul className="list-disc pl-5">
           <li>
-            <strong>Reels and short-form video</strong> — from LKR 18,000 per reel, with pro reels at LKR 30,000 and
+            <strong>Reels and short-form video</strong> — from LKR 30,000 per reel, and
             brand videos at LKR 45,000. See{" "}
             <Link to="/reel-creation-sri-lanka" className="text-primary hover:underline">
               reel creation
@@ -540,7 +540,7 @@ const relatedLinks = [
   { label: "Social Media Advertising", path: "/social-media-advertising-sri-lanka", desc: "How paid campaigns, targeting and retargeting work." },
   { label: "Social Media Campaigns", path: "/social-media-campaigns-sri-lanka", desc: "Launches, seasonal pushes and lead generation campaigns." },
   { label: "Facebook Ads", path: "/facebook-ads-sri-lanka", desc: "Facebook and Instagram ad management from LKR 25,000/month." },
-  { label: "Reel Creation", path: "/reel-creation-sri-lanka", desc: "Reels and short-form video from LKR 18,000." },
+  { label: "Reel Creation", path: "/reel-creation-sri-lanka", desc: "Reels and short-form video from LKR 30,000." },
   { label: "AI Video Production", path: "/ai-video-production-sri-lanka", desc: "AI avatar and product video packages from LKR 60,000." },
   { label: "Instagram Marketing", path: "/instagram-marketing-sri-lanka", desc: "Instagram-specific content and ad strategy." },
   { label: "Our Work", path: "/our-work", desc: "Creatives, reels and campaign work we have produced." },

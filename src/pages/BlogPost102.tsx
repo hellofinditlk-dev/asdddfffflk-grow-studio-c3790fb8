@@ -166,6 +166,7 @@ const BlogPost102 = () => (
             <h1 className="font-heading text-2xl md:text-3xl font-extrabold mt-3 mb-4">Social media marketing packages in Sri Lanka — 2026 pricing guide</h1>
             <p className="text-sm text-muted-foreground">Real prices, real deliverables. Compare four <strong className="text-foreground">social media marketing packages in Sri Lanka</strong> — from LKR 85,000 to LKR 250,000 per month — and see exactly how many posts, reels, shoots and email campaigns you get at each tier.</p>
           </header>
+          <p className="mb-6 rounded-lg border border-primary/20 bg-primary/5 p-4 text-sm text-foreground">Looking for our main page? See <Link to="/social-media-marketing-packages-sri-lanka" className="font-semibold text-primary hover:underline">social media marketing packages in Sri Lanka</Link> for current services, prices and how to get started.</p>
           <div className="prose prose-sm max-w-none text-muted-foreground leading-relaxed space-y-5">
 
             <div className="not-prose bg-muted/40 border border-border rounded-xl p-5 my-2">

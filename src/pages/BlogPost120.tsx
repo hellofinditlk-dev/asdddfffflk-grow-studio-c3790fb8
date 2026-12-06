@@ -17,6 +17,7 @@ const BlogPost120 = () => (
             <time className="text-xs text-muted-foreground">May 28, 2026</time>
             <h1 className="font-heading text-2xl md:text-3xl font-extrabold mt-3 mb-4">Social Media Packages in Sri Lanka: What to Look For</h1>
           </header>
+          <p className="mb-6 rounded-lg border border-primary/20 bg-primary/5 p-4 text-sm text-foreground">Looking for our main page? See <Link to="/social-media-marketing-packages-sri-lanka" className="font-semibold text-primary hover:underline">social media marketing packages in Sri Lanka</Link> for current services, prices and how to get started.</p>
           <div className="prose prose-sm max-w-none text-muted-foreground leading-relaxed space-y-5 [&>h2]:text-foreground [&>h2]:font-heading [&>h2]:text-xl [&>h2]:font-bold [&>h2]:mt-8 [&>h2]:mb-3 [&>h3]:text-foreground [&>h3]:font-semibold [&>h3]:text-lg [&>h3]:mt-6 [&>h3]:mb-2 [&>ul]:list-disc [&>ul]:pl-6 [&>ul]:space-y-1 [&>ol]:list-decimal [&>ol]:pl-6 [&>p>strong]:text-foreground [&_a]:text-primary [&_a:hover]:underline" dangerouslySetInnerHTML={{ __html: `<p><em>If you are researching social media packages in Sri Lanka, you
 have probably already discovered a wide range of offerings at very
 different price points. From basic posting services to comprehensive

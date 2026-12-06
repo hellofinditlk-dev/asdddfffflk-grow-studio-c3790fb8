@@ -371,7 +371,7 @@ const DigitalMarketingFaq = () => {
                         <tr>
                           <th scope="row">Reels &amp; video</th>
                           <td>25,000 – 250,000+ per video</td>
-                          <td>Reels from 18,000 · brand videos from 45,000</td>
+                          <td>Reels from 30,000 · brand videos from 45,000</td>
                         </tr>
                         <tr>
                           <th scope="row">Graphic design</th>
