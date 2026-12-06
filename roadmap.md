@@ -7,5 +7,5 @@
 - [ ] 3. SEO Services "how we work" + price guide; Social Media case studies — need real case studies
 - [x] 4. Main-page links on duplicate package and "best agency" posts
 - [x] 6. Mobile speed: logo and homepage mascots shrunk, below-fold images lazy-loaded
-- [ ] 5. Spot-check remaining pages for raw HTML
+- [x] 5. Raw HTML check: Google/Bing get full text; AI bots got blank pages on ~40 URLs via hosting prerender — fallback added; recheck after publish
 - [ ] 7. Directory listings and team bios — owner details

@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect } from "react";
+import { RouteFallback } from "@/components/InitialHtmlFallback";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -329,7 +330,7 @@ const AppContent = () => {
         <CtaClickTracker />
         <Navbar />
         <SiteShell>
-          <Suspense fallback={<PageLoader />}>
+          <Suspense fallback={<RouteFallback loader={<PageLoader />} />}>
             <Routes>
               <Route path="/" element={<Index />} />
               <Route path="/social-media-management-sri-lanka" element={<SocialMediaManagement />} />

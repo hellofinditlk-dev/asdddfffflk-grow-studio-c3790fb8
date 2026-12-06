@@ -39,3 +39,4 @@
 - Include shared owner-supplied video highlights by default in existing service portfolio sections, with explicit article opt-outs, so updates stay consistent without altering older samples or article presentation.
 - Keep the ten growth pages in `src/data/growth/` with their own capped prerender and shared content source. Reuse the build-pack layout unchanged except for the AI marketing page's dedicated goal/service navigator; each page targets a distinct keyword to avoid cannibalisation.
 - SEO/AI-search page relationships (main page vs subpages) live in src/data/searchServicesHub.ts; the navigator is mounted once in App.tsx by route so page templates stay untouched.
+- Keep the page's initial server HTML as the route Suspense fallback for automated renderers and as an error-boundary fallback, so the hosting prerender for AI bots never snapshots an empty root.
