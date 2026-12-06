@@ -4,7 +4,8 @@
 - [x] 1. Street address — owner chose not to show it (2026-12-06)
 - [ ] 2. Google Business Profile — owner manages; no address on site
 - [x] 3. Homepage heading includes "Digital Marketing Agency in Sri Lanka"
-- [ ] 3. SEO Services "how we work" + price guide; Social Media case studies — need real case studies
+- [x] 3. SEO Services "how we work" — added customer-focused guidance within the existing process section; metadata, URLs and existing copy unchanged
+- [ ] 3. SEO Services price guide — needs owner-confirmed scope and pricing; Social Media case studies — need real client results
 - [x] 4. Main-page links on duplicate package and "best agency" posts
 - [x] 6. Mobile speed: logo and homepage mascots shrunk, below-fold images lazy-loaded
 - [x] 5. Raw HTML check: Google/Bing get full text; AI bots got blank pages on ~40 URLs via hosting prerender — fallback added; recheck after publish

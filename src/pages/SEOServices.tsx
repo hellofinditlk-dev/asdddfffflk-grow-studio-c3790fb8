@@ -364,6 +364,53 @@ const SEOServices = () => {
                 </div>
               ))}
             </div>
+            <div className="mt-12 border-t border-border pt-10" aria-labelledby="how-we-work">
+              <h3 id="how-we-work" className="font-heading text-xl md:text-2xl font-bold text-foreground mb-4 scroll-mt-20">How we work: from your first inquiry to ongoing SEO</h3>
+              <p className="text-muted-foreground leading-relaxed mb-8">
+                You do not need to know SEO terminology to get started. Tell us what your business sells, who you want to reach and which inquiries matter most. The aim is to connect your website with relevant customers in Sri Lanka, not simply collect rankings for words that never bring business.
+              </p>
+              <ol className="divide-y divide-border">
+                {[
+                  {
+                    title: "Start with your business goals",
+                    description: "Share your website link, main services or products, target locations and the action you want visitors to take, such as requesting a quote or making a booking. If you have tried SEO before, share what was done and any concerns. This gives the review a clear business purpose rather than treating every website the same.",
+                    takeaway: "A clear starting brief: your audience, priority services and desired inquiries.",
+                  },
+                  {
+                    title: "Review what is helping or holding you back",
+                    description: "We review whether search engines can discover your important pages, how those pages answer customer questions and where competing websites meet search intent more effectively. Where access is available, Google Search Console and Analytics help establish a baseline. Share access through the tools' user permissions rather than sending passwords.",
+                    takeaway: "A picture of the current issues and opportunities before changes are proposed.",
+                  },
+                  {
+                    title: "Agree on priorities and the scope of work",
+                    description: "Keyword research connects customer searches to the right service pages. We separate searches from people ready to buy from searches that need an educational answer, and look for existing pages to improve before recommending new ones. Discuss the proposed tasks, responsibilities and quote before work begins; the scope depends on your website and competition.",
+                    takeaway: "An agreed direction, with priority pages and a defined scope rather than a ranking promise.",
+                  },
+                  {
+                    title: "Improve the website in a practical order",
+                    description: "Work follows the agreed priorities: resolving discovery or usability problems, improving relevant page content and connecting supporting articles to main services. Clear headings, useful answers and straightforward contact options help visitors as well as search engines. Existing URLs and pages that already perform well should be reviewed carefully before any change is recommended.",
+                    takeaway: "Website improvements focused on helping customers find, understand and contact your business.",
+                  },
+                  {
+                    title: "Review progress and decide what comes next",
+                    description: "Monthly reporting looks at search visibility, relevant organic visits and recorded inquiries where tracking is available. Rankings alone do not show whether a customer bought or booked, so your feedback on lead quality matters too. Use the findings to decide which pages need more work and which opportunities deserve attention next. Results vary with competition, website condition and search-engine changes; no position or growth percentage is guaranteed.",
+                    takeaway: "A review of progress against the starting point and priorities for the next stage.",
+                  },
+                ].map((step, i) => (
+                  <li key={step.title} className="flex items-start gap-4 py-6 first:pt-0">
+                    <span aria-hidden="true" className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary text-sm font-bold">{i + 1}</span>
+                    <div className="min-w-0">
+                      <h4 className="font-heading text-base font-bold text-foreground mb-2">{step.title}</h4>
+                      <p className="text-sm text-muted-foreground leading-relaxed">{step.description}</p>
+                      <p className="text-sm text-foreground leading-relaxed mt-3"><strong>What this gives you:</strong> {step.takeaway}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+              <p className="text-sm text-muted-foreground leading-relaxed mt-4">
+                <strong className="text-foreground">Ready to discuss your website?</strong> Use the existing free SEO audit inquiry below and include your website link, main service and target area so the conversation starts with your needs.
+              </p>
+            </div>
           </div>
         </div>
       </section>
