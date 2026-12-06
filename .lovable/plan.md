@@ -12,6 +12,11 @@ Google currently sees only about 350 words on each of these pages. Visitors see 
 
 Next in line, if you want more later: AI Video Production (376), Logo Design (343), Influencer Marketing (360), Newspaper Advertising (355), TV Advertising (364), AI Visibility (358).
 
+## Event pages: already done
+- /event-management-sri-lanka: Google already sees about 2,638 words.
+- /event-planning-sri-lanka: Google already sees about 2,262 words.
+- Both already have their full text in the HTML, so they need no work in this step.
+
 ## What I'll do
 - Use the same method as the nine pages already fixed: build each page's full text into its HTML, so Google reads everything on the first load.
 - Visitors see no change. Text, URLs, titles, descriptions and prices stay the same.
