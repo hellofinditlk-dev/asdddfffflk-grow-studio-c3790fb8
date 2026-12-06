@@ -1,12 +1,19 @@
 // Single source for how SEO / AI-search pages relate: main page per group, subpages, and who each page is for.
-export type HubGroupId = "seo" | "ai-search" | "ai-marketing";
+export type HubGroupId = "seo" | "ai-search" | "ai-marketing" | "web-design" | "web-dev" | "graphic-design" | "social" | "video";
+/** Groups in the same family are shown together in the navigator. */
+export type HubFamily = "search" | "web" | "design" | "social" | "video";
 
 export interface HubPage { path: string; label: string; forWho: string; group: HubGroupId; kind: "main" | "sub" | "guide" }
 
-export const HUB_GROUPS: Record<HubGroupId, { title: string; mainPath: string }> = {
-  seo: { title: "SEO (Google search)", mainPath: "/seo-services-sri-lanka" },
-  "ai-search": { title: "AI Search (ChatGPT, Gemini, Google AI)", mainPath: "/ai-visibility-sri-lanka" },
-  "ai-marketing": { title: "AI Marketing", mainPath: "/ai-marketing-services-sri-lanka" },
+export const HUB_GROUPS: Record<HubGroupId, { title: string; mainPath: string; family: HubFamily }> = {
+  seo: { title: "SEO (Google search)", mainPath: "/seo-services-sri-lanka", family: "search" },
+  "ai-search": { title: "AI Search (ChatGPT, Gemini, Google AI)", mainPath: "/ai-visibility-sri-lanka", family: "search" },
+  "ai-marketing": { title: "AI Marketing", mainPath: "/ai-marketing-services-sri-lanka", family: "search" },
+  "web-design": { title: "Website design", mainPath: "/web-design-sri-lanka", family: "web" },
+  "web-dev": { title: "Website development", mainPath: "/web-development-sri-lanka", family: "web" },
+  "graphic-design": { title: "Graphic design", mainPath: "/graphic-design-sri-lanka", family: "design" },
+  social: { title: "Social media marketing", mainPath: "/social-media-management-sri-lanka", family: "social" },
+  video: { title: "Video", mainPath: "/video-production-sri-lanka", family: "video" },
 };
 
 export const HUB_PAGES: HubPage[] = [
@@ -29,6 +36,45 @@ export const HUB_PAGES: HubPage[] = [
   { path: "/ai-marketing-services-sri-lanka", label: "AI Marketing Services", forWho: "I want AI to grow my marketing", group: "ai-marketing", kind: "main" },
   { path: "/ai-chatbot-whatsapp-automation-sri-lanka", label: "AI Chatbot & WhatsApp", forWho: "I want automatic replies to customers", group: "ai-marketing", kind: "sub" },
   { path: "/ai-video-production-sri-lanka", label: "AI Video Production", forWho: "I want AI-made videos and ads", group: "ai-marketing", kind: "sub" },
+  { path: "/web-design-sri-lanka", label: "Web Design Company in Sri Lanka", forWho: "I want a new or redesigned business website", group: "web-design", kind: "main" },
+  { path: "/landing-page-design-sri-lanka", label: "Landing Page Design", forWho: "I want one page that turns ad clicks into leads", group: "web-design", kind: "sub" },
+  { path: "/ui-ux-design-sri-lanka", label: "UI/UX Design", forWho: "I want an app or site that is easy to use", group: "web-design", kind: "sub" },
+  { path: "/website-ui-design-sri-lanka", label: "Website UI Design", forWho: "I want my website screens designed", group: "web-design", kind: "sub" },
+  { path: "/blog/web-design-sri-lanka", label: "Web design guide", forWho: "", group: "web-design", kind: "guide" },
+  { path: "/blog/web-design-price-sri-lanka", label: "Web design price guide", forWho: "", group: "web-design", kind: "guide" },
+  { path: "/blog/landing-page-design-tips-convert-sri-lanka", label: "Landing page tips", forWho: "", group: "web-design", kind: "guide" },
+  { path: "/blog/ui-ux-design-best-practices-sri-lankan-websites", label: "UI/UX best practices", forWho: "", group: "web-design", kind: "guide" },
+  { path: "/web-development-sri-lanka", label: "Web Development Company in Sri Lanka", forWho: "I need a custom website, booking or system built", group: "web-dev", kind: "main" },
+  { path: "/ecommerce-website-sri-lanka", label: "Ecommerce Website", forWho: "I want to sell products online", group: "web-dev", kind: "sub" },
+  { path: "/blog/ecommerce-development-sri-lanka", label: "Ecommerce development guide", forWho: "", group: "web-dev", kind: "guide" },
+  { path: "/graphic-design-sri-lanka", label: "Graphic Design Services", forWho: "I need designs for my brand and marketing", group: "graphic-design", kind: "main" },
+  { path: "/logo-design-sri-lanka", label: "Logo Design", forWho: "I need a new logo", group: "graphic-design", kind: "sub" },
+  { path: "/brand-identity-design-sri-lanka", label: "Brand Identity", forWho: "I need a full brand look", group: "graphic-design", kind: "sub" },
+  { path: "/social-media-design-sri-lanka", label: "Social Media Design", forWho: "I need post and ad designs", group: "graphic-design", kind: "sub" },
+  { path: "/packaging-design-sri-lanka", label: "Packaging Design", forWho: "I need product packaging", group: "graphic-design", kind: "sub" },
+  { path: "/flyer-design-sri-lanka", label: "Flyer Design", forWho: "I need flyers or leaflets", group: "graphic-design", kind: "sub" },
+  { path: "/company-profile-design-sri-lanka", label: "Company Profile Design", forWho: "I need a company profile", group: "graphic-design", kind: "sub" },
+  { path: "/blog/why-strong-logo-foundation-brand", label: "Why a strong logo matters", forWho: "", group: "graphic-design", kind: "guide" },
+  { path: "/blog/how-to-build-brand-identity-sri-lankan-business", label: "Brand identity guide", forWho: "", group: "graphic-design", kind: "guide" },
+  { path: "/blog/graphic-design-mistakes-damage-brand", label: "Graphic design mistakes", forWho: "", group: "graphic-design", kind: "guide" },
+  { path: "/blog/packaging-design-sri-lanka-increase-sales", label: "Packaging design guide", forWho: "", group: "graphic-design", kind: "guide" },
+  { path: "/social-media-management-sri-lanka", label: "Social Media Marketing", forWho: "I want my social pages managed and growing", group: "social", kind: "main" },
+  { path: "/social-media-campaigns-sri-lanka", label: "Social Media Campaigns", forWho: "I want a campaign for a launch or offer", group: "social", kind: "sub" },
+  { path: "/social-media-advertising-sri-lanka", label: "Social Media Advertising", forWho: "I want paid ads on Facebook, Instagram, TikTok", group: "social", kind: "sub" },
+  { path: "/social-media-strategy-sri-lanka", label: "Social Media Strategy", forWho: "I want a clear plan first", group: "social", kind: "sub" },
+  { path: "/social-media-content-creation-sri-lanka", label: "Content Creation", forWho: "I need posts, reels and videos", group: "social", kind: "sub" },
+  { path: "/social-media-marketing-packages-sri-lanka", label: "Packages & Pricing", forWho: "I want to compare monthly packages", group: "social", kind: "sub" },
+  { path: "/blog/facebook-campaign-strategy-guide-sri-lankan-brands", label: "Facebook campaign guide", forWho: "", group: "social", kind: "guide" },
+  { path: "/blog/facebook-instagram-management-guide-sri-lankan-brands", label: "Facebook & Instagram guide", forWho: "", group: "social", kind: "guide" },
+  { path: "/blog/sinhala-social-media-content-sri-lankan-brands", label: "Sinhala content guide", forWho: "", group: "social", kind: "guide" },
+  { path: "/blog/how-consistent-social-media-posting-builds-brand-trust", label: "Why consistent posting matters", forWho: "", group: "social", kind: "guide" },
+  { path: "/video-production-sri-lanka", label: "Video Production", forWho: "I need ads, reels or a company video filmed", group: "video", kind: "main" },
+  { path: "/video-editing-services-sri-lanka", label: "Video Editing", forWho: "I have footage and need it edited", group: "video", kind: "sub" },
+  { path: "/motion-graphics-sri-lanka", label: "Motion Graphics", forWho: "I need animated explainers or ads", group: "video", kind: "sub" },
+  { path: "/video-ad-design-sri-lanka", label: "Video Ad Design", forWho: "I need short video ads", group: "video", kind: "sub" },
+  { path: "/blog/video-production-cost-sri-lanka", label: "Video production cost guide", forWho: "", group: "video", kind: "guide" },
+  { path: "/blog/motion-graphics-vs-video-production-sri-lanka", label: "Motion graphics vs video", forWho: "", group: "video", kind: "guide" },
+  { path: "/blog/video-marketing-strategy-guide-sri-lankan-businesses", label: "Video marketing guide", forWho: "", group: "video", kind: "guide" },
 ];
 
 export const findHubPage = (pathname: string) =>

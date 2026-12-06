@@ -1005,7 +1005,7 @@ const Index = () => (
             Digital Marketing Agency in Colombo — serving all of Sri Lanka
           </h2>
           <p className="text-muted-foreground leading-relaxed max-w-2xl mb-10">
-            Based in Colombo, we are a full-service <Link to="/" className="text-primary font-semibold hover:underline">digital marketing agency in Sri Lanka</Link> serving businesses from Colombo to Kandy, Galle to Jaffna. Our clients include restaurants, clinics, fashion brands, real estate developers, education institutes, and service businesses across all industries.
+            Based in Colombo, we are a full-service <Link to="/" className="text-primary font-semibold hover:underline">digital marketing agency in Sri Lanka</Link> serving businesses from Colombo to Kandy, Galle to Jaffna. As a digital marketing company in Sri Lanka, we work with restaurants, clinics, fashion brands, real estate developers, education institutes, and service businesses across all industries.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
             {[

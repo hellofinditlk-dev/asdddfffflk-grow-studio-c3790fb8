@@ -23,3 +23,17 @@ describe("SEO / AI search hub structure", () => {
     }
   });
 });
+
+describe("service families", () => {
+  it("web design, web development, graphic design, social media and video each have their stated main page", () => {
+    expect(HUB_GROUPS["web-design"].mainPath).toBe("/web-design-sri-lanka");
+    expect(HUB_GROUPS["web-dev"].mainPath).toBe("/web-development-sri-lanka");
+    expect(HUB_GROUPS["graphic-design"].mainPath).toBe("/graphic-design-sri-lanka");
+    expect(HUB_GROUPS.social.mainPath).toBe("/social-media-management-sri-lanka");
+    expect(HUB_GROUPS.video.mainPath).toBe("/video-production-sri-lanka");
+  });
+  it("no page belongs to two groups", () => {
+    const paths = HUB_PAGES.map((p) => p.path);
+    expect(new Set(paths).size).toBe(paths.length);
+  });
+});

@@ -23,3 +23,8 @@
 - [x] Product shoot setup and five-working-day delivery wording (owner confirmed)
 - [ ] Real product-shoot gallery (blocked: owner has no permitted product-shoot photos yet)
 - [ ] Twelve incoming links from the brief (after the new page is live)
+
+## Money-page plan (2026-12-06)
+- [ ] "Websites we built" block on web design/development pages — waiting on real website links from owner
+- [ ] Logo packages section — waiting on owner logo package details/prices
+- [ ] "Why choose us as a web design company" section — waiting on owner facts (years, number of sites, tools)
