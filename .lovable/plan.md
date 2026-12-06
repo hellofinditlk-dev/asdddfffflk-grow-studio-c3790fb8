@@ -11,11 +11,13 @@
 - Visitors see the same page. URLs, titles and descriptions stay the same.
 - Check every page with "view source" word counts before and after.
 
-## 2. Merge duplicates and 301 redirects: I CAN DO, with your OK
-- Send the 4 package/price posts to /social-media-marketing-packages-sri-lanka with permanent 301 redirects. Remove them from the sitemap. Update internal links that point to them.
-- Real 301 redirects from slash URLs to clean URLs on the server, for all pages.
-- Risk: those posts may have their own traffic. I'll check Semrush/Search Console for each one first and keep any post that ranks for something different.
-- I'll check the other service groups (SEO, web design, reels) for the same problem and list them before merging.
+## 2. Duplicate posts: NO REDIRECTS (your choice)
+- Keep all 4 package and price posts live. Their URLs and text stay as they are.
+- Near the top of each post, add a short line with a link to /social-media-marketing-packages-sri-lanka. The link text is the keyword "social media marketing packages Sri Lanka". Add a second link in the conclusion.
+- Rework each post's focus so it stops competing with the main page. Example: the cost post covers "what affects the cost" and the packages posts cover "how to choose a package". The full price list stays on the main page only.
+- Optional: point the posts' canonical tag at the main page. This tells Google which page to rank without removing anything. It is softer than a redirect. I'll only do it if you say yes.
+- What to expect: this works but is slower and less certain than a redirect. If the posts still outrank the main page in 4-6 weeks, we can look at it again.
+- Slash URLs (/page/ -> /page) still get a server 301. This doesn't remove any page.
 
 ## 3. Best answer per money page: PARTLY
 - Can do: real LKR starting prices you confirmed (SEO LKR 25,000/month, reel creation LKR 18,000, reels LKR 30,000, social packages LKR 85,000-250,000), "how we work" steps and FAQs on pages that don't have them yet.
@@ -31,7 +33,7 @@
 
 ## Suggested order
 1. Fix 1 (text in HTML) plus the slash 301 redirects
-2. Fix 2 (merge duplicates, after a traffic check)
+2. Fix 2 (links from duplicate posts, no redirects)
 3. Fix 5 (internal links)
 4. Fixes 3 and 4 (prices, FAQs, schema)
 5. Republish, then request indexing in Search Console
@@ -47,4 +49,4 @@ After a Google update, pages that duplicate each other and pages with little tex
 
 ## Technical details
 - Extend the existing route-only prerender generator (the allowlist approach) to the money pages listed above. The React app replaces the initial article when it loads.
-- Add `301!` rules to the Netlify `_redirects` file for the merged posts and for `/:path/` -> `/:path`. Keep the existing 200 rewrites for generated HTML. Add tests to cover the sitemap and redirects.
+- Add `301!` rules to the Netlify `_redirects` file only for `/:path/` -> `/:path`. Keep the existing 200 rewrites for generated HTML. Add tests to cover the sitemap and redirects.
