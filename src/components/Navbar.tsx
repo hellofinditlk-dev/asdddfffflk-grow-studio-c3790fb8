@@ -24,11 +24,20 @@ const socialItems = [
   { label: "Product Photography", path: "/product-photography-sri-lanka" },
 ];
 
-const navLinks = [
-  { label: "Google Ads", path: "/google-ads-sri-lanka" },
-  { label: "AI Visibility", path: "/ai-visibility-sri-lanka" },
-  { label: "AI Video", path: "/ai-video-production-sri-lanka" },
-  { label: "Launches & Events", path: "/launch-campaigns-sri-lanka" },
+const navLinksBefore = [{ label: "Google Ads", path: "/google-ads-sri-lanka" }];
+const navLinksAfter = [{ label: "Launches & Events", path: "/launch-campaigns-sri-lanka" }];
+
+const aiItems = [
+  { label: "AI Visibility (ChatGPT, Gemini, Google AI)", path: "/ai-visibility-sri-lanka" },
+  { label: "AEO Services", path: "/aeo-services-sri-lanka" },
+  { label: "Generative Engine Optimization", path: "/generative-engine-optimization-sri-lanka" },
+  { label: "AI Marketing Services", path: "/ai-marketing-services-sri-lanka" },
+  { label: "AI Chatbot & WhatsApp Automation", path: "/ai-chatbot-whatsapp-automation-sri-lanka" },
+  { label: "ChatGPT Ads", path: "/chatgpt-ads-sri-lanka" },
+  { label: "AI Video Production", path: "/ai-video-production-sri-lanka" },
+  { label: "SEO Consultant", path: "/seo-consultant-sri-lanka" },
+  { label: "SEO Audit", path: "/seo-audit-sri-lanka" },
+  { label: "Local SEO", path: "/local-seo-services-sri-lanka" },
 ];
 
 const industryItems = industries.map((i) => ({
@@ -42,6 +51,9 @@ const Navbar = () => {
   const [industriesOpen, setIndustriesOpen] = useState(false);
   const [mobileSocialOpen, setMobileSocialOpen] = useState(false);
   const [mobileIndustriesOpen, setMobileIndustriesOpen] = useState(false);
+  const [aiOpen, setAiOpen] = useState(false);
+  const [mobileAiOpen, setMobileAiOpen] = useState(false);
+  const aiRef = useRef<HTMLDivElement>(null);
   const socialRef = useRef<HTMLDivElement>(null);
   const dropdownRef = useRef<HTMLDivElement>(null);
   const location = useLocation();
@@ -54,6 +66,9 @@ const Navbar = () => {
       if (socialRef.current && !socialRef.current.contains(e.target as Node)) {
         setSocialOpen(false);
       }
+      if (aiRef.current && !aiRef.current.contains(e.target as Node)) {
+        setAiOpen(false);
+      }
     };
     document.addEventListener("mousedown", handleClick);
     return () => document.removeEventListener("mousedown", handleClick);
@@ -65,6 +80,8 @@ const Navbar = () => {
     setIndustriesOpen(false);
     setMobileSocialOpen(false);
     setMobileIndustriesOpen(false);
+    setAiOpen(false);
+    setMobileAiOpen(false);
   }, [location.pathname]);
 
   const itemClass = (active: boolean) =>
@@ -109,7 +126,42 @@ const Navbar = () => {
             )}
           </div>
 
-          {navLinks.map((link) => (
+          {navLinksBefore.map((link) => (
+            <Link key={link.path} to={link.path} className={itemClass(location.pathname === link.path)}>
+              {link.label}
+            </Link>
+          ))}
+
+          {/* AI & SEO Dropdown */}
+          <div className="relative" ref={aiRef}>
+            <button
+              onClick={() => setAiOpen(!aiOpen)}
+              aria-expanded={aiOpen}
+              className={`${itemClass(aiItems.some((i) => location.pathname === i.path))} flex items-center gap-1`}
+            >
+              AI &amp; SEO
+              <ChevronDown className={`w-3.5 h-3.5 transition-transform ${aiOpen ? "rotate-180" : ""}`} />
+            </button>
+            {aiOpen && (
+              <div className="absolute top-full left-0 mt-1 w-72 bg-card border border-border rounded-xl shadow-lg py-2 z-50">
+                {aiItems.map((item) => (
+                  <Link
+                    key={item.path}
+                    to={item.path}
+                    className={`block px-4 py-2.5 text-sm transition-colors ${
+                      location.pathname === item.path
+                        ? "text-primary bg-primary/5"
+                        : "text-muted-foreground hover:text-foreground hover:bg-secondary"
+                    }`}
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+              </div>
+            )}
+          </div>
+
+          {navLinksAfter.map((link) => (
             <Link key={link.path} to={link.path} className={itemClass(location.pathname === link.path)}>
               {link.label}
             </Link>
@@ -201,7 +253,46 @@ const Navbar = () => {
               </div>
             )}
 
-            {navLinks.map((link) => (
+            {[...navLinksBefore].map((link) => (
+              <Link
+                key={link.path}
+                to={link.path}
+                onClick={() => setOpen(false)}
+                className={itemClass(location.pathname === link.path)}
+              >
+                {link.label}
+              </Link>
+            ))}
+
+            {/* Mobile AI & SEO */}
+            <button
+              onClick={() => setMobileAiOpen(!mobileAiOpen)}
+              aria-expanded={mobileAiOpen}
+              className={`${itemClass(aiItems.some((i) => location.pathname === i.path))} flex items-center justify-between`}
+            >
+              AI &amp; SEO
+              <ChevronDown className={`w-3.5 h-3.5 transition-transform ${mobileAiOpen ? "rotate-180" : ""}`} />
+            </button>
+            {mobileAiOpen && (
+              <div className="pl-4 flex flex-col gap-0.5">
+                {aiItems.map((item) => (
+                  <Link
+                    key={item.path}
+                    to={item.path}
+                    onClick={() => setOpen(false)}
+                    className={`text-sm py-2 px-3 rounded-lg transition-colors ${
+                      location.pathname === item.path
+                        ? "text-primary bg-primary/5"
+                        : "text-muted-foreground hover:text-foreground hover:bg-secondary"
+                    }`}
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+              </div>
+            )}
+
+            {navLinksAfter.map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
