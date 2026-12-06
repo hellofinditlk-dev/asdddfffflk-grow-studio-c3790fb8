@@ -88,8 +88,10 @@ const faqs = [
   { q: "What social media marketing packages do you offer in Sri Lanka?", a: "Cypher Digital offers four social media marketing packages in Sri Lanka. Basic (LKR 85,000/month) covers Facebook and Instagram with 12 posts and 3 stock-footage reels. Silver (LKR 100,000/month) — our most popular package — includes 15 posts and 3 reels filmed on a 4-hour location shoot, plus one email campaign to a 350,000 corporate database. Gold (LKR 150,000/month) adds LinkedIn cross-posting, 20 posts and two email campaigns. Platinum (LKR 250,000/month) covers Facebook, Instagram, LinkedIn and TikTok with unlimited posts, 8 reels from an 8-hour shoot and four email campaigns. Every package includes special day posts, Facebook cover design, TikTok cross-posting, web ads publishing on Findit.lk and StudyWay.lk, story sharing and monthly reports. All social media marketing packages come with no annual contracts and no hidden fees." },
   { q: "What does social media marketing in Sri Lanka include?", a: "Professional social media marketing in Sri Lanka covers content strategy, custom graphic design, caption writing in Sinhala and English, post scheduling, Reels production, community management, paid advertising on Facebook, Instagram and TikTok, and detailed monthly performance reports. At Cypher Digital, our social media marketing Sri Lanka services are fully managed so you can focus on running your business while we grow your online presence." },
   { q: "What is the best social media marketing strategy for Sri Lankan businesses?", a: "The most effective social media marketing strategy for Sri Lankan businesses combines consistent organic content including Reels, active community management with fast response times, and targeted paid advertising on Facebook and Instagram. Facebook leads with 8.75 million Sri Lankan users while Instagram Reels and TikTok deliver the highest organic reach for audiences under 40. Packages start at LKR 85,000/month (Basic) and scale to LKR 250,000/month (Platinum). Cypher Digital builds custom social media marketing strategies tailored to each client's industry, audience, and budget." },
-  { q: "Why choose Cypher Digital as your social media marketing company in Sri Lanka?", a: "Cypher Digital is one of Sri Lanka's most results-focused social media marketing companies, managing 50+ business pages across Colombo, Kandy, Galle, Negombo, Maharagama, and beyond. Unlike freelancers, we operate as a full team of strategists, designers, copywriters, and ad specialists. We offer flexible month-to-month pricing with no lock-in contracts and focus on real results — leads from your inbox, real follower growth, and real revenue." },
-  { q: "What is the best social media marketing Sri Lanka agency?", a: "Cypher Digital is widely rated as the best social media marketing Sri Lanka agency — combining strategy, design, copywriting, paid ads and analytics under one roof. Our social media marketing Sri Lanka team has delivered measurable ROI for 100+ SMEs across Colombo, Kandy, Galle, Negombo and Jaffna with no lock-in contracts and transparent monthly reporting." },
+  { q: "Why choose Cypher Digital as your social media marketing company in Sri Lanka?", a: "Cypher Digital is a social media marketing company in Sri Lanka that has worked with 100+ businesses across Colombo, Kandy, Galle, Negombo, Maharagama, and beyond. Unlike freelancers, we operate as a full team of strategists, designers, copywriters, and ad specialists. We offer flexible month-to-month pricing with no lock-in contracts and focus on what matters to your business — inquiries, engaged followers and sales conversations." },
+  { q: "What is the best social media marketing Sri Lanka agency?", a: "The best social media marketing Sri Lanka agency for you is one that combines strategy, design, copywriting, paid ads and analytics under one roof. Cypher Digital offers all of this for 100+ Sri Lankan businesses, with no lock-in contracts and monthly reporting, so you can judge the work yourself." },
+  { q: "Do you also handle Facebook boosting and social media ads?", a: "Yes. Alongside social media management we plan and run Facebook, Instagram and TikTok ads and boosts. Your ad spend is paid separately to Meta or TikTok, so you always see exactly what goes to the platform and what goes to the management fee." },
+  { q: "What is the difference between social media management and social media marketing?", a: "Social media management keeps your pages active — posting, designs, replies and inbox handling. Social media marketing adds the growth side — campaigns, paid ads, targeting and lead generation. Our packages combine both, and you can add paid ad management when you want faster growth." },
   { q: "How much does social media marketing Sri Lanka cost?", a: "Social media marketing Sri Lanka pricing at Cypher Digital is LKR 85,000/month (Basic), LKR 100,000/month (Silver), LKR 150,000/month (Gold) and LKR 250,000/month (Platinum). All social media marketing Sri Lanka packages include content creation, scheduling, community management and monthly reporting — with optional paid ad management for businesses that want faster growth." },
   { q: "Why choose Cypher Digital for social media marketing Sri Lanka?", a: "Choose Cypher Digital for social media marketing Sri Lanka because we deliver real business outcomes — not vanity metrics. You get a dedicated account manager, full-stack creative team, Sinhala + Tamil + English content, paid ad expertise on Facebook, Instagram & TikTok, transparent reporting, and flexible month-to-month plans designed specifically for Sri Lankan SMEs." },
 ];
@@ -283,7 +285,62 @@ const SocialMediaManagement = () => {
               Social media marketing in Sri Lanka has transformed from occasional posting into the most powerful tool Sri Lankan businesses have for building brand awareness, generating qualified leads, and converting followers into paying customers. With over 8.4 million active social media users in Sri Lanka spending an average of 2 hours 45 minutes daily on Facebook, Instagram, and TikTok, businesses that invest in professional social media marketing Sri Lanka consistently outperform those that don't.
             </p>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              At Cypher Digital, our social media marketing services in Sri Lanka go far beyond posting content. We develop data-driven strategies, create platform-native content, manage your community, and run targeted paid campaigns — giving your business a complete social media marketing Sri Lanka solution that drives measurable results every month.
+              At Cypher Digital, our social media marketing services in Sri Lanka go far beyond posting content. We develop data-driven strategies, create platform-native content, manage your community, and run targeted paid campaigns — giving your business a complete social media marketing Sri Lanka solution with clear monthly reporting.
+            </p>
+          </div>
+        </div>
+      </section>
+
+
+      {/* Social media marketing in Sri Lanka overview */}
+      <section className="py-16 lg:py-20 bg-muted/40" id="social-media-marketing-sri-lanka">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="font-heading text-2xl md:text-3xl font-extrabold mb-6">Social Media Marketing in Sri Lanka: Management and Growth in One Plan</h2>
+            <p className="text-sm text-muted-foreground leading-relaxed mb-4">
+              Many Sri Lankan businesses look for "social media management" when they really need social media marketing, or the other way round. Management keeps your Facebook, Instagram, TikTok and LinkedIn pages active with planned posts, designs, reels, replies and inbox handling. Marketing adds growth: campaigns, boosting, paid ads, audience targeting and WhatsApp inquiries. Cypher Digital handles both under one monthly plan, so your content and your ads work together.
+            </p>
+            <div className="grid sm:grid-cols-2 gap-5 my-8">
+              <div className="bg-card border border-border rounded-xl p-6">
+                <h3 className="font-heading text-base font-bold mb-3">Social media management</h3>
+                <ul className="space-y-2 text-sm text-muted-foreground">
+                  <li>Monthly content calendar and post designs</li>
+                  <li>Captions, scheduling and posting</li>
+                  <li>Comment and inbox replies</li>
+                  <li>Monthly report on page activity</li>
+                </ul>
+              </div>
+              <div className="bg-card border border-border rounded-xl p-6">
+                <h3 className="font-heading text-base font-bold mb-3">Social media marketing</h3>
+                <ul className="space-y-2 text-sm text-muted-foreground">
+                  <li>Campaign planning for launches and offers</li>
+                  <li>Facebook, Instagram and TikTok ads and boosting</li>
+                  <li>Audience targeting and retargeting</li>
+                  <li>Leads sent to WhatsApp, Messenger or forms</li>
+                </ul>
+              </div>
+            </div>
+            <h3 className="font-heading text-lg font-bold mb-3">Why businesses choose us as their social media marketing company</h3>
+            <ul className="space-y-2 text-sm text-muted-foreground mb-8">
+              <li><strong className="text-foreground">100+ Sri Lankan businesses</strong> have worked with Cypher Digital.</li>
+              <li><strong className="text-foreground">Built for Sri Lanka:</strong> content and campaigns planned around local customers, seasons and festivals.</li>
+              <li><strong className="text-foreground">Monthly plans, no lock-in contract:</strong> stay because the work is useful, not because you signed for a year.</li>
+              <li><strong className="text-foreground">Clear pricing:</strong> packages start from LKR 85,000 per month, and filmed reels from LKR 30,000. Ad spend is paid separately to the platform.</li>
+            </ul>
+            <div className="bg-card border border-border rounded-xl p-6 mb-8">
+              <h3 className="font-heading text-base font-bold mb-3">Monthly packages at a glance</h3>
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm mb-5">
+                <div><p className="font-bold">Basic</p><p className="text-muted-foreground">LKR 85,000</p></div>
+                <div><p className="font-bold">Silver</p><p className="text-muted-foreground">LKR 100,000</p></div>
+                <div><p className="font-bold">Gold</p><p className="text-muted-foreground">LKR 150,000</p></div>
+                <div><p className="font-bold">Platinum</p><p className="text-muted-foreground">LKR 250,000</p></div>
+              </div>
+              <Button asChild className="bg-[hsl(25,95%,53%)] hover:bg-[hsl(25,95%,48%)] text-white border-0">
+                <a href="https://wa.me/94760317477?text=Hi%2C%20I%20want%20to%20know%20which%20social%20media%20marketing%20package%20suits%20my%20business" target="_blank" rel="noopener noreferrer">Ask which package suits me →</a>
+              </Button>
+            </div>
+            <p className="text-sm text-muted-foreground leading-relaxed">
+              Need one part only? See our <Link to="/social-media-marketing-packages-sri-lanka" className="text-primary font-semibold hover:underline">social media packages</Link>, plan a <Link to="/social-media-campaigns-sri-lanka" className="text-primary font-semibold hover:underline">social media campaign</Link>, run <Link to="/facebook-ads-sri-lanka" className="text-primary font-semibold hover:underline">Facebook ads</Link>, <Link to="/instagram-ads-sri-lanka" className="text-primary font-semibold hover:underline">Instagram ads</Link> or <Link to="/tiktok-ads-sri-lanka" className="text-primary font-semibold hover:underline">TikTok ads</Link>, order <Link to="/reel-creation-sri-lanka" className="text-primary font-semibold hover:underline">reel creation</Link>, or estimate your budget with the <Link to="/social-media-cost-calculator" className="text-primary font-semibold hover:underline">social media cost calculator</Link>.
             </p>
           </div>
         </div>
@@ -543,7 +600,7 @@ const SocialMediaManagement = () => {
           <div className="max-w-4xl mx-auto">
             <h2 className="font-heading text-2xl md:text-3xl font-extrabold mb-6">Social Media Advertising Strategy</h2>
             <p className="text-sm text-muted-foreground leading-relaxed mb-8">
-              Organic reach alone is not enough. A paid social media advertising strategy amplifies your content and delivers measurable results. We use a full-funnel approach to maximize ROI:
+              Organic reach alone is not enough. A paid social media advertising strategy amplifies your content and lets you track what each campaign brings in. We use a full-funnel approach to maximize ROI:
             </p>
             <div className="grid sm:grid-cols-3 gap-5">
               {[

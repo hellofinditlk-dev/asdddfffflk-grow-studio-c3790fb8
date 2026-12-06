@@ -12,3 +12,7 @@
 - [x] 5. Raw HTML check: Google/Bing get full text; AI bots got blank pages on ~40 URLs via hosting prerender — fallback added; recheck after publish
 - [ ] 7. Directory listings — owner-side sign-ups (Yellow Pages, LankaBizz, Clutch, Bing Places)
 - [x] 7. Team bios on About — skipped by owner (2026-12-06)
+
+## Social Media Management optimisation
+- [x] Fix 50+/unproven claims, add marketing overview, package summary, links and two FAQs
+- [ ] Request indexing after publish (owner)
