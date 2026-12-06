@@ -6,6 +6,6 @@
 - [x] 3. Homepage heading includes "Digital Marketing Agency in Sri Lanka"
 - [ ] 3. SEO Services "how we work" + price guide; Social Media case studies — need real case studies
 - [x] 4. Main-page links on duplicate package and "best agency" posts
-- [ ] 6. Mobile speed
+- [x] 6. Mobile speed: logo and homepage mascots shrunk, below-fold images lazy-loaded
 - [ ] 5. Spot-check remaining pages for raw HTML
 - [ ] 7. Directory listings and team bios — owner details

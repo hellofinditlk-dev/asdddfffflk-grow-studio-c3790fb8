@@ -482,7 +482,7 @@ const Index = () => (
           </div>
           <div className="hidden lg:block relative">
             <div className="absolute -inset-4 bg-gradient-to-br from-primary/10 to-transparent rounded-3xl blur-xl" />
-            <img src={mascotGlasses} alt="Cypher Digital mascot with glasses" className="relative w-48 h-48 rounded-2xl object-cover shadow-card-hover" />
+            <img src={mascotGlasses} loading="lazy" decoding="async" alt="Cypher Digital mascot with glasses" className="relative w-48 h-48 rounded-2xl object-cover shadow-card-hover" />
           </div>
           <div className="text-center lg:text-left">
             <p className="text-muted-foreground text-sm">
@@ -1115,7 +1115,7 @@ const Index = () => (
               Generate consistent leads with Facebook ads, Google Ads, and professional social media management in Sri Lanka.
             </p>
             <div className="flex items-center gap-5 mb-6 bg-white/5 border border-white/10 rounded-2xl p-5 backdrop-blur-sm">
-              <img src={mascotHeadset} alt="Cypher Digital support mascot" className="w-16 h-16 rounded-xl object-cover hidden sm:block" />
+              <img src={mascotHeadset} loading="lazy" decoding="async" alt="Cypher Digital support mascot" className="w-16 h-16 rounded-xl object-cover hidden sm:block" />
               <div>
                 <p className="text-white/80 text-sm font-medium mb-2">💬 Ready to grow? Drop us a message — we reply fast!</p>
                 <div className="flex items-center gap-3 text-white/70">
