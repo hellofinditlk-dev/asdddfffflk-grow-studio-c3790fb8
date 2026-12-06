@@ -26,5 +26,5 @@
 
 ## Money-page plan (2026-12-06)
 - [x] "Websites we built" block — dropped: owner has no built websites to show yet (2026-12-06)
-- [ ] Logo packages section — waiting on owner logo package details/prices
+- [x] Logo packages section — dropped: owner does not want packages shown (2026-12-06)
 - [ ] "Why choose us as a web design company" section — waiting on owner facts (years, number of sites, tools)
