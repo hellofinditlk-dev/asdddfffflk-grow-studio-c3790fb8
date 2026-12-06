@@ -19,7 +19,7 @@ const BlogPost101 = () => (
           </header>
           <div className="prose prose-sm max-w-none text-muted-foreground leading-relaxed space-y-5">
             <p>Search engine optimisation (SEO) is the process of improving a website so it appears higher in Google search results without paying for each click. When someone in Sri Lanka searches for your product or service, SEO determines whether they find your business or your competitor's.</p>
-            <p>Unlike paid advertising, SEO compounds. A page that ranks today keeps generating traffic for months or years — making it one of the highest-ROI marketing channels for Sri Lankan businesses. This guide walks through realistic <strong className="text-foreground">SEO package pricing in Sri Lanka</strong> and exactly what should be included at each level.</p>
+            <p>Unlike paid advertising, SEO compounds. A page that ranks today keeps generating traffic for months or years — making it one of the highest-ROI marketing channels for Sri Lankan businesses. This guide walks through realistic <strong className="text-foreground">SEO package pricing in Sri Lanka</strong> and exactly what should be included at each level. If you want a quote now, our <Link to="/seo-services-sri-lanka" className="text-primary font-semibold hover:underline">SEO services in Sri Lanka</Link> start from LKR 25,000 per month.</p>
 
             <h2 className="text-foreground font-heading text-xl font-bold mt-8 mb-3">The four pillars every SEO package should cover</h2>
             <ul className="list-disc pl-6 space-y-2">
