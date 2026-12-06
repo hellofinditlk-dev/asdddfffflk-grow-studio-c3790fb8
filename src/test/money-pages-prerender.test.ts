@@ -11,6 +11,10 @@ describe("money page prerender", () => {
     expect(out).toContain('<div id="root" data-money-page-initial><h1>SEO</h1></div>');
     expect(out).not.toContain("<noscript>");
   });
+  it("serves the generated homepage at the root and keeps clean web design URLs", () => {
+    expect(redirects).toMatch(/^\/\s+\/home\/index\.html\s+200!$/m);
+    expect(redirects).toContain("/web-design-sri-lanka /web-design-sri-lanka/index.html 200!");
+  });
   it.each(routes)("serves generated HTML for %s with and without a trailing slash", route => {
     expect(redirects).toContain(`${route} ${route}/index.html 200!`);
     expect(redirects).toContain(`${route}/ ${route}/index.html 200!`);

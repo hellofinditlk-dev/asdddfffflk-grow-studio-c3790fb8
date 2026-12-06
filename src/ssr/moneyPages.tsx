@@ -11,9 +11,11 @@ import FacebookAds from "@/pages/FacebookAds";
 import GraphicDesign from "@/pages/GraphicDesign";
 import VideoProduction from "@/pages/VideoProduction";
 import ReelCreation from "@/pages/ReelCreation";
+import Index from "@/pages/Index";
 
 /** Build-time only: renders existing money pages unchanged so their text is in the initial HTML. */
 export const moneyPageRoutes: Record<string, React.ComponentType> = {
+  "/": Index,
   "/seo-services-sri-lanka": SEOServices,
   "/social-media-management-sri-lanka": SocialMediaManagement,
   "/social-media-marketing-packages-sri-lanka": SocialMediaPackages,
