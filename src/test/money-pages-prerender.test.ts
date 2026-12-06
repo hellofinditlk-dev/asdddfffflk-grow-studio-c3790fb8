@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import { moneyPageHtml } from "../../scripts/money-pages-html";
 
-const routes = ["/seo-services-sri-lanka", "/social-media-management-sri-lanka", "/social-media-marketing-packages-sri-lanka", "/social-media-campaigns-sri-lanka", "/google-ads-sri-lanka", "/facebook-ads-sri-lanka", "/graphic-design-sri-lanka", "/video-production-sri-lanka", "/reel-creation-sri-lanka"];
+const routes = ["/seo-services-sri-lanka", "/social-media-management-sri-lanka", "/social-media-marketing-packages-sri-lanka", "/social-media-campaigns-sri-lanka", "/google-ads-sri-lanka", "/facebook-ads-sri-lanka", "/graphic-design-sri-lanka", "/video-production-sri-lanka", "/reel-creation-sri-lanka", "/linkedin-marketing-sri-lanka", "/ecommerce-digital-marketing-sri-lanka", "/instagram-marketing-sri-lanka", "/tiktok-marketing-sri-lanka", "/social-media-advertising-sri-lanka"];
 const redirects = fs.readFileSync("public/_redirects", "utf8");
 
 describe("money page prerender", () => {

@@ -23,3 +23,5 @@
 - [x] Each money page has 5+ blog links with keyword text (added 14 for campaigns, reels, web design)
 - [ ] Optional canonical on duplicate posts — waiting for owner yes/no
 - [ ] Google reviews, directories, publish + request indexing — owner
+- [x] Google-readable text for LinkedIn, Ecommerce, Instagram, TikTok, Social Media Advertising pages
+- [x] Event management/planning pages checked — already readable
