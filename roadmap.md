@@ -6,7 +6,7 @@
 - [x] 3. Homepage heading includes "Digital Marketing Agency in Sri Lanka"
 - [x] 3. SEO Services "how we work" — added customer-focused guidance within the existing process section; metadata, URLs and existing copy unchanged
 - [x] 3. SEO Services price guide — confirmed LKR 25,000/month starting rate, scope factors and quote checklist added without invented tiers
-- [ ] 3. Social Media case studies — need real client results
+- [x] 3. Social Media case studies — owner declined to supply client results (2026-12-06); section stays out
 - [x] 4. Main-page links on duplicate package and "best agency" posts
 - [x] 6. Mobile speed: logo and homepage mascots shrunk, below-fold images lazy-loaded
 - [x] 5. Raw HTML check: Google/Bing get full text; AI bots got blank pages on ~40 URLs via hosting prerender — fallback added; recheck after publish
