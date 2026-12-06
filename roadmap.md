@@ -26,3 +26,7 @@
 - [x] Google-readable text for LinkedIn, Ecommerce, Instagram, TikTok, Social Media Advertising pages
 - [x] Event management/planning pages checked — already readable
 - [x] Google-readable text for AI Video, Logo Design, Influencer, Newspaper, TV, AI Visibility pages
+
+## Ranking tracking (2026-12-06)
+- [ ] Owner: publish, request indexing for 21 fixed pages over 2–3 days
+- [ ] Recheck live word counts, Search Console and Semrush positions 2–4 weeks after publish (when owner asks)
