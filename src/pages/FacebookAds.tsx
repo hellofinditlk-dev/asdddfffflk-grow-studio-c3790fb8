@@ -2,6 +2,7 @@ import OurWorkSection from "@/components/OurWorkSection";
 import { Link } from "react-router-dom";
 import SEOHead from "@/components/SEOHead";
 import InquiryForm from "@/components/InquiryForm";
+import { useWhatsappNumber } from "@/lib/whatsapp";
 import RelatedPosts from "@/components/RelatedPosts";
 import AIVisibilityHighlightCard from "@/components/AIVisibilityHighlightCard";
 import { useEffect } from "react";
@@ -107,6 +108,7 @@ const tocItems = [
 ];
 
 const FacebookAds = () => {
+  const whatsappNumber = useWhatsappNumber();
   useEffect(() => {
     const scripts: HTMLScriptElement[] = [];
     const addSchema = (data: object) => {
@@ -808,7 +810,7 @@ const FacebookAds = () => {
               <img src={mascotGlasses} alt="Cypher Digital Facebook Marketing Sri Lanka" className="w-40 h-40 rounded-2xl object-cover mx-auto lg:mx-0 border-2 border-white/10" loading="lazy" />
             </div>
             <div>
-              <InquiryForm service="Facebook advertising" />
+              <InquiryForm service="Facebook advertising" whatsappNumber={whatsappNumber} />
             </div>
           </div>
         </div>

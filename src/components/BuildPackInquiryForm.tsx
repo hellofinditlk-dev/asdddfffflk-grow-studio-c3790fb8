@@ -9,6 +9,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import type { BuildPackPage } from "@/data/buildPackPages";
 import { buildPackDetails, buildPackInquiryMessage, type BuildPackInquiry } from "@/lib/buildPackInquiry";
 import { openWhatsappAfterSavedForm } from "@/lib/contactNavigation";
+import { useWhatsappNumber } from "@/lib/whatsapp";
 import { supabase } from "@/integrations/supabase/client";
 
 const emptyForm = (): BuildPackInquiry => ({ name: "", company: "", email: "", phone: "", message: "", details: {} });
@@ -16,6 +17,7 @@ const emptyForm = (): BuildPackInquiry => ({ name: "", company: "", email: "", p
 export default function BuildPackInquiryForm({ page }: { page: BuildPackPage }) {
   const [form, setForm] = useState(emptyForm);
   const [busy, setBusy] = useState(false);
+  const whatsappNumber = useWhatsappNumber();
   const setBasic = (key: "name" | "company" | "email" | "phone" | "message", value: string) => setForm(current => ({ ...current, [key]: value }));
   const setDetail = (key: string, value: string | string[]) => setForm(current => ({ ...current, details: { ...current.details, [key]: value } }));
   const prefix = `pack-${page.id}`;
@@ -34,7 +36,7 @@ export default function BuildPackInquiryForm({ page }: { page: BuildPackPage }) 
       if (error) throw error;
     } catch { toast.error("Could not save your inquiry. Please try again."); setBusy(false); return; }
     try {
-      const opened = await openWhatsappAfterSavedForm(`https://wa.me/94701772626?text=${encodeURIComponent(message)}`, page.submit, `${page.service} form`);
+      const opened = await openWhatsappAfterSavedForm(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`, page.submit, `${page.service} form`);
       if (opened) { setForm(emptyForm()); toast.success("Opening WhatsApp…"); }
     } finally { setBusy(false); }
   };

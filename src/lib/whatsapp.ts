@@ -33,6 +33,9 @@ const SOCIAL_MEDIA_PREFIXES = [
   "/tiktok-",
   "/linkedin-",
   "/whatsapp-",
+  "/influencer-",
+  "/reel-",
+  "/ugc-",
 ];
 
 const SOCIAL_MEDIA_WHATSAPP = "94760317477";

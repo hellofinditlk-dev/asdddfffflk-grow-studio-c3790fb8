@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { buildPackCanonical, buildPackLinkedRoutes, buildPackSchema, type BuildPackPage } from "@/data/buildPackPages";
 import { buildPackSectionId } from "@/lib/buildPackMarkdown";
+import { useWhatsappNumber } from "@/lib/whatsapp";
 
 function Inline({ text }: { text: string }) {
   const nodes: ReactNode[] = [];
@@ -60,6 +61,7 @@ function BuildPackHead({ page }: { page: BuildPackPage }) {
 }
 
 export default function BuildPackPageLayout({ page }: { page: BuildPackPage }) {
+  const WA = useWhatsappNumber();
   const hero = page.hero.body.split(/\n\n+/);
   return <main className="tracking-normal">
     <SEOHead title={page.title} description={page.description} canonical={buildPackCanonical(page)} />
@@ -71,7 +73,7 @@ export default function BuildPackPageLayout({ page }: { page: BuildPackPage }) {
       {hero.slice(1).map((paragraph, index) => <p key={index} className="max-w-3xl text-sm md:text-lg leading-relaxed opacity-80 mb-6"><Inline text={paragraph} /></p>)}
       <div className="flex flex-col sm:flex-row gap-3 max-sm:mr-16">
         <Button asChild size="lg" className="h-auto min-h-11 whitespace-normal bg-cta text-cta-foreground hover:bg-cta/90 border-none font-semibold px-3 text-xs sm:text-sm"><a href="#quote-form">{page.cta}<ArrowRight aria-hidden="true" /></a></Button>
-        <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 border-none font-semibold"><a href={`https://wa.me/94701772626?text=${encodeURIComponent(`Hi, I'm interested in ${page.service}.`)}`} target="_blank" rel="noopener noreferrer"><MessageCircle aria-hidden="true" />WhatsApp us</a></Button>
+        <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 border-none font-semibold"><a href={`https://wa.me/${WA}?text=${encodeURIComponent(`Hi, I'm interested in ${page.service}.`)}`} target="_blank" rel="noopener noreferrer"><MessageCircle aria-hidden="true" />WhatsApp us</a></Button>
       </div>
     </div></section>
     {page.sections.map((section, index) => <section key={section.title} id={buildPackSectionId(section.title)} className={`py-10 md:py-14 border-b border-border scroll-mt-24 ${index % 2 === 0 ? "bg-background" : "bg-secondary"}`}><div className="container mx-auto px-6 max-w-5xl grid md:grid-cols-[1fr_1.5fr] gap-6 md:gap-12"><h2 className="self-start font-heading text-2xl font-bold tracking-normal leading-snug text-foreground">{section.title}</h2><Body text={section.body} /></div></section>)}

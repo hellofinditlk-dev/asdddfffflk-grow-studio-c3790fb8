@@ -21,6 +21,9 @@ describe("social media page WhatsApp and call routing", () => {
     "/linkedin-advertising-sri-lanka",
     "/whatsapp-marketing-sri-lanka",
     "/social-media-management-sri-lanka",
+    "/influencer-marketing-sri-lanka",
+    "/reel-creation-sri-lanka",
+    "/ugc-content-creation-sri-lanka",
   ])("routes %s to the social media line 94760317477", (path) => {
     expect(getWhatsappNumber(path)).toBe("94760317477");
   });
@@ -31,6 +34,13 @@ describe("social media page WhatsApp and call routing", () => {
 
   it.each(["/", "/blog/newspaper-advertising-rates-sri-lanka", "/web-design-sri-lanka"])(
     "routes %s to the main line 94701772626",
+    (path) => {
+      expect(getWhatsappNumber(path)).toBe("94701772626");
+    },
+  );
+
+  it.each(["/email-marketing-sri-lanka", "/web-development-sri-lanka", "/advertising-agency-sri-lanka"])(
+    "keeps the %s build-pack page on the main line 94701772626",
     (path) => {
       expect(getWhatsappNumber(path)).toBe("94701772626");
     },

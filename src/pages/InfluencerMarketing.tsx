@@ -1,6 +1,7 @@
 import OurWorkSection from "@/components/OurWorkSection";
 import { Link } from "react-router-dom";
 import { trackCallClick } from "@/lib/trackCallClick";
+import { useWhatsappNumber, formatWhatsappDisplay } from "@/lib/whatsapp";
 import SEOHead from "@/components/SEOHead";
 import InquiryForm from "@/components/InquiryForm";
 import { useEffect } from "react";
@@ -103,6 +104,8 @@ const tocItems = [
 ];
 
 const InfluencerMarketing = () => {
+  const whatsappNumber = useWhatsappNumber();
+  const whatsappDisplay = formatWhatsappDisplay(whatsappNumber);
   useEffect(() => {
     const scripts: HTMLScriptElement[] = [];
     const addSchema = (data: object) => {
@@ -189,7 +192,7 @@ const InfluencerMarketing = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Button asChild size="lg" className="bg-primary text-primary-foreground font-semibold hover:bg-primary/90 transition-colors text-sm px-7 h-12 rounded-xl">
-                <a href="https://wa.me/94701772626?text=Hi%2C%20I%20want%20a%20free%20influencer%20marketing%20consultation" target="_blank" rel="noopener noreferrer">
+                <a href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent("Hi, I want a free influencer marketing consultation")}`} target="_blank" rel="noopener noreferrer">
                   Get a Free Consultation
                 </a>
               </Button>
@@ -601,7 +604,7 @@ const InfluencerMarketing = () => {
               <img src={mascotGlasses} alt="Cypher Digital Influencer Marketing Sri Lanka" className="w-40 h-40 rounded-2xl object-cover mx-auto lg:mx-0 border-2 border-white/10" loading="lazy" />
             </div>
             <div>
-              <InquiryForm service="influencer marketing" />
+              <InquiryForm service="influencer marketing" whatsappNumber={whatsappNumber} />
             </div>
           </div>
         </div>
@@ -620,7 +623,7 @@ const InfluencerMarketing = () => {
             <li>Campaign Execution & Management</li>
             <li>Performance Tracking & Reporting</li>
           </ul>
-          <p>Contact us: <a href="tel:+94701772626" onClick={() => trackCallClick()}>+94 70 177 2626</a></p>
+          <p>Contact us: <a href={`tel:+${whatsappNumber}`} onClick={() => trackCallClick(`+${whatsappNumber}`)}>{whatsappDisplay}</a></p>
         </div>
       </noscript>
     </div>

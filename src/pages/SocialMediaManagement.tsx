@@ -5,6 +5,7 @@ import PaybackCard from "@/components/PaybackCard";
 import { Link } from "react-router-dom";
 import SEOHead from "@/components/SEOHead";
 import InquiryForm from "@/components/InquiryForm";
+import { useWhatsappNumber, formatWhatsappDisplay } from "@/lib/whatsapp";
 import RelatedPosts from "@/components/RelatedPosts";
 import AIVisibilityHighlightCard from "@/components/AIVisibilityHighlightCard";
 import { useEffect } from "react";
@@ -122,6 +123,8 @@ const tocItems = [
 ];
 
 const SocialMediaManagement = () => {
+  const whatsappNumber = useWhatsappNumber();
+  const whatsappDisplay = formatWhatsappDisplay(whatsappNumber);
   useEffect(() => {
     const scripts: HTMLScriptElement[] = [];
     const addSchema = (data: object) => {
@@ -538,7 +541,7 @@ const SocialMediaManagement = () => {
                 <p className="text-sm text-muted-foreground mb-6">
                   Tell us about your business and we'll create a custom social media marketing strategy.
                 </p>
-                <InquiryForm service="social media management" />
+                <InquiryForm service="social media management" whatsappNumber={whatsappNumber} />
               </div>
             </div>
           </div>
@@ -1014,12 +1017,12 @@ const SocialMediaManagement = () => {
                   </div>
                 </div>
               </div>
-              <p className="text-xs text-white/40">📍 Colombo, Sri Lanka &nbsp;|&nbsp; 📞 +94 70 177 2626 &nbsp;|&nbsp; No contracts. No fluff. Just results.</p>
+              <p className="text-xs text-white/40">📍 Colombo, Sri Lanka &nbsp;|&nbsp; 📞 {whatsappDisplay} &nbsp;|&nbsp; No contracts. No fluff. Just results.</p>
             </div>
             <div className="bg-white/5 border border-white/10 rounded-2xl p-7 md:p-8">
               <h3 className="font-heading text-lg font-bold text-white mb-1.5">Send Us Your Details</h3>
               <p className="text-sm text-white/40 mb-6">We'll reach out to you on WhatsApp.</p>
-              <InquiryForm service="social media management" />
+              <InquiryForm service="social media management" whatsappNumber={whatsappNumber} />
             </div>
           </div>
         </div>

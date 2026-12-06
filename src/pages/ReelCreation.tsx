@@ -4,8 +4,9 @@ import PageBreadcrumb from "@/components/PageBreadcrumb";
 import OurWorkSection from "@/components/OurWorkSection";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, ArrowDown, CheckCircle2, MapPin } from "lucide-react";
+import { getWhatsappNumber } from "@/lib/whatsapp";
 
-const wa = (msg: string) => `https://wa.me/94701772626?text=${encodeURIComponent(msg)}`;
+const wa = (msg: string) => `https://wa.me/${getWhatsappNumber("/reel-creation-sri-lanka")}?text=${encodeURIComponent(msg)}`;
 
 const reelTypes = [
   { icon: "🛍️", title: "Product reels", desc: "Show your product in action with crisp, scroll-stopping close-ups and demos." },
