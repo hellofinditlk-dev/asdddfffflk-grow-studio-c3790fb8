@@ -1,3 +1,4 @@
+import { getAiSearchFaqs } from "@/data/aiSearchFaqs";
 import { Link } from "react-router-dom";
 import "@/styles/homepage.css";
 import { trackCallClick } from "@/lib/trackCallClick";
@@ -300,7 +301,7 @@ const websiteSchema = {
   },
 };
 
-const faqs = [
+const baseFaqs = [
   {
     q: "What does a digital marketing agency do?",
     a: "A digital marketing agency helps businesses grow online through services like social media management, Facebook & Google Ads, SEO, content marketing, video production and graphic design. At Cypher Digital, we focus on generating real leads and sales for Sri Lankan SMEs — not just likes and followers.",
@@ -334,6 +335,7 @@ const faqs = [
     a: "Getting started is simple — message us on WhatsApp at +94 70 177 2626 or fill in our inquiry form. We'll schedule a free 30-minute consultation to understand your business, recommend the right services and share a custom proposal within 24 hours.",
   },
 ];
+const faqs = [...baseFaqs, ...getAiSearchFaqs("/")];
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -1060,7 +1062,7 @@ const Index = () => (
                 <AccordionTrigger className="text-sm md:text-base font-semibold text-foreground hover:no-underline py-4 text-left">
                   {faq.q}
                 </AccordionTrigger>
-                <AccordionContent className="text-sm text-muted-foreground leading-relaxed pb-4">
+                <AccordionContent forceMount className="text-sm text-muted-foreground leading-relaxed pb-4">
                   {faq.a}
                 </AccordionContent>
               </AccordionItem>

@@ -1,6 +1,14 @@
+import { getAiSearchFaqs } from "@/data/aiSearchFaqs";
 import { Link } from "react-router-dom";
 import SEOHead from "@/components/SEOHead";
 import PageBreadcrumb from "@/components/PageBreadcrumb";
+
+const baseFaqs = [
+  { q: "How much does SEO cost in Sri Lanka?", a: "Most packages range from LKR 25,000 to LKR 90,000 per month. The Standard package at LKR 50,000/month suits most growing businesses." },
+  { q: "How long does SEO take?", a: "3 to 6 months for competitive keywords; 4 to 8 weeks for low-competition local terms." },
+  { q: "Do I need local SEO?", a: "Yes, if your customers search by city — Colombo, Kandy, Galle and others. Local SEO is what gets you into Google Maps and the local pack." },
+];
+const seoPackagesFaqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [...baseFaqs, ...getAiSearchFaqs("/blog/seo-packages-sri-lanka")].map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
 
 const BlogPost101 = () => (
   <>
@@ -9,6 +17,7 @@ const BlogPost101 = () => (
       description="SEO packages in Sri Lanka from LKR 25,000/month. On-page, technical, off-page and local SEO with monthly reporting. Compare basic, standard and premium plans."
       canonical="https://cypherdigital.lk/blog/seo-packages-sri-lanka"
     />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(seoPackagesFaqSchema) }} />
     <PageBreadcrumb items={[{ label: "Blog", href: "/blog" }, { label: "Article" }]} />
     <article className="pt-24 pb-20">
       <div className="container mx-auto px-4">
@@ -57,6 +66,7 @@ const BlogPost101 = () => (
             <p><strong className="text-foreground">How much does SEO cost in Sri Lanka?</strong> Most packages range from LKR 25,000 to LKR 90,000 per month. The Standard package at LKR 50,000/month suits most growing businesses.</p>
             <p><strong className="text-foreground">How long does SEO take?</strong> 3 to 6 months for competitive keywords; 4 to 8 weeks for low-competition local terms.</p>
             <p><strong className="text-foreground">Do I need local SEO?</strong> Yes, if your customers search by city — Colombo, Kandy, Galle and others. Local SEO is what gets you into Google Maps and the local pack.</p>
+            {getAiSearchFaqs("/blog/seo-packages-sri-lanka").map((faq) => <p key={faq.q}><strong className="text-foreground">{faq.q}</strong> {faq.a}</p>)}
 
             <p>For a deeper dive into <Link to="/seo-services-sri-lanka" className="text-primary hover:underline">SEO services in Sri Lanka</Link>, see our service page. For pricing comparison across all channels, read our guide on <Link to="/blog/digital-marketing-cost-sri-lanka-pricing" className="text-primary hover:underline">digital marketing cost in Sri Lanka</Link>. Or explore the full picture on <Link to="/advertising-in-sri-lanka" className="text-primary hover:underline">advertising in Sri Lanka</Link>.</p>
             <p>Choosing the right <Link to="/" className="text-primary font-semibold hover:underline">digital marketing agency in Sri Lanka</Link> matters as much as the package itself. Pair SEO with strong <Link to="/social-media-management-sri-lanka" className="text-primary font-semibold hover:underline">social media management in Sri Lanka</Link>, and apply the playbook in our guide on <Link to="/blog/lead-generation-strategies-sri-lanka-2026" className="text-primary hover:underline">lead generation in Sri Lanka</Link>.</p>

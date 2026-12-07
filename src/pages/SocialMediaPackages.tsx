@@ -1,3 +1,4 @@
+import { getAiSearchFaqs } from "@/data/aiSearchFaqs";
 import SocialClusterLayout, { ClusterSection } from "@/components/SocialClusterLayout";
 import { Link } from "react-router-dom";
 import { CheckCircle } from "lucide-react";
@@ -480,7 +481,7 @@ const sections: ClusterSection[] = [
   },
 ];
 
-const faqs = [
+const baseFaqs = [
   {
     q: "How much do social media marketing packages cost in Sri Lanka?",
     a: "Our packages are LKR 85,000 per month for Basic, LKR 100,000 for Silver, LKR 150,000 for Gold and LKR 250,000 for Platinum. These are management and production fees; advertising spend is separate and paid to the platforms.",
@@ -534,6 +535,7 @@ const faqs = [
     a: "Yes. Google Ads, SEO, graphic design and video production are quoted as separate services and often run alongside a social media package.",
   },
 ];
+const faqs = [...baseFaqs, ...getAiSearchFaqs("/social-media-marketing-packages-sri-lanka")];
 
 const relatedLinks = [
   { label: "Social Media Marketing", path: "/social-media-management-sri-lanka", desc: "The full service: strategy, content, management and paid social." },
@@ -546,7 +548,11 @@ const relatedLinks = [
   { label: "Our Work", path: "/our-work", desc: "Creatives, reels and campaign work we have produced." },
 ];
 
+const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
+
 const SocialMediaPackages = () => (
+  <>
+  <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
   <SocialClusterLayout
     metaTitle="Social Media Marketing Packages Sri Lanka | Prices from LKR 85,000 | Cypher Digital"
     metaDescription="Social media marketing packages in Sri Lanka from LKR 85,000/month. Posts, reels, location shoots, community management, ad management and reporting — with ad spend quoted separately."
@@ -571,6 +577,7 @@ const SocialMediaPackages = () => (
     finalCtaLead="Send us your business type, the platforms you care about and your monthly budget. We will recommend a package, tell you honestly if a smaller one is enough, and suggest a realistic ad spend to go with it."
     formService="Social Media Marketing Packages"
   />
+  </>
 );
 
 export default SocialMediaPackages;

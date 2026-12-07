@@ -48,7 +48,12 @@ export const buildPackPages: BuildPackPage[] = [
       {
         "question": "How much budget do I need?",
         "answer": "It depends on your channels and goals. Send your brief and we'll recommend a plan that fits."
-      }
+      },
+      {"question": "Which advertising channels can Cypher Digital plan and buy in Sri Lanka?", "answer": "Cypher Digital plans and runs advertising across TV, radio, newspapers, outdoor billboards, Facebook and Instagram, Google, TikTok, LinkedIn, programmatic display, influencers and events. You can run one channel or a combined campaign, and digital tracking sits alongside your traditional media so you can see what each channel delivers."},
+      {"question": "How do advertising agencies in Sri Lanka work and charge?", "answer": "An advertising agency plans your campaign, creates the ads, books the media and reports on results. Most charge a fee for their work, and media costs (airtime, ad space or ad spend) are paid on top. Cypher Digital quotes its fee after a free 30-minute strategy call, keeps media spend separate and visible, and reports every month."},
+      {"question": "What is the difference between an advertising agency and a digital marketing agency?", "answer": "A traditional advertising agency focuses on campaigns in TV, radio, print and outdoor. A digital marketing agency focuses on social media, Google, SEO and websites. Cypher Digital does both, so one team can run a TV or radio launch and the Facebook, Google and TikTok ads that follow it."},
+      {"question": "Is TV or digital advertising better for a business in Sri Lanka?", "answer": "Neither wins every time. TV and radio build broad awareness quickly, especially outside Colombo, while digital ads on Facebook, Google and TikTok can target specific customers on smaller budgets and show results by the day. Many Sri Lankan brands get the best results using TV or radio for reach and digital ads for leads and sales."},
+      {"question": "Are there free advertising websites in Sri Lanka?", "answer": "Yes. Sites such as Findit.lk and StudyWay.lk let Sri Lankan businesses get listed and seen online. Every Cypher Digital social media package includes web ad publishing on Findit.lk and StudyWay.lk at no extra cost."}
     ],
     "formTitle": "Request a media plan",
     "submit": "Get my media plan",
@@ -358,7 +363,12 @@ export const buildPackPages: BuildPackPage[] = [
       {
         "question": "Can you redesign or rebuild my current website?",
         "answer": "Yes. We can rebuild it while keeping your existing URLs and SEO rankings safe."
-      }
+      },
+      {"question": "How much does website development cost in Sri Lanka?", "answer": "Website development cost depends on the number of pages, features such as online payments or bookings, and integrations with tools like WhatsApp or a CRM. Cypher Digital gives a fixed written quote after a free 30-minute strategy call, so you know the full price before work starts."},
+      {"question": "Do you build e-commerce websites with local payment gateways and delivery?", "answer": "Yes. Cypher Digital builds e-commerce websites in Sri Lanka that connect to local payment gateways and delivery options, with product tracking, WhatsApp ordering and Meta Pixel set up so you can run ads from day one."},
+      {"question": "Will my new website be ready for SEO and online ads?", "answer": "Yes. Every Cypher Digital website is ready for SEO, Google Ads and Meta ads from launch, with Google Analytics, Meta Pixel, schema markup and Google Search submission set up. That means you can start marketing as soon as the site goes live."},
+      {"question": "Do you provide support after the website launches?", "answer": "Yes. Cypher Digital provides local support in Sri Lanka after launch for updates, fixes and new features, so you're not left on your own once the site is live."},
+      {"question": "Is my website fast and secure?", "answer": "Yes. Cypher Digital builds fast-loading websites on HTTPS, with Core Web Vitals targets of under 2.5 seconds for main content to load on mobile. A fast, secure site ranks better on Google and loses fewer visitors."}
     ],
     "formTitle": "Get a website quote",
     "submit": "Get my quote",

@@ -112,6 +112,21 @@ Discuss domain registration, hosting and support when requesting your quote. Con
 ### Can you redesign my existing website?
 Yes. We review your current website, keep what works, and rebuild it to be faster, clearer and better at generating enquiries.
 
+### What web design packages does Cypher Digital offer in Sri Lanka?
+Cypher Digital offers four website scopes: a Starter business site, a Growing business site, an E-commerce site and a Custom build. Each one is priced from your page count, features and content, and you get a fixed written quote with no hidden costs before work starts. Ask for a quote and we reply within one business hour.
+
+### Can you build an e-commerce website that accepts payments in Sri Lanka?
+Yes. Cypher Digital builds online stores that connect to local payment gateways and delivery options, with WhatsApp ordering buttons and conversion tracking. The site is mobile-first, because most Sri Lankan shoppers browse and buy on their phones.
+
+### Can my website be in Sinhala, Tamil and English?
+Yes. Cypher Digital builds websites in Sinhala, Tamil, English or a mix, so customers can read about your business in the language they're most comfortable with.
+
+### Do you design websites for businesses outside Colombo?
+Yes. Cypher Digital is based in Colombo and builds websites for businesses across Sri Lanka, including Kandy, Galle, Negombo and Jaffna. The whole process, from brief to approvals to launch, can be done online and over WhatsApp.
+
+### What should a good business website in Sri Lanka include?
+A good business website in Sri Lanka should load fast on mobile, show your phone number and a WhatsApp button, link to your Google Business Profile, use HTTPS, and be set up with Google Analytics and Search Console. It should also track calls, forms and WhatsApp clicks so you know which pages bring enquiries. Cypher Digital includes all of these on every site.
+
 ## Get a Free Website Quote
 
 Tell us about your business and what you need your website to do. We'll recommend the right package and give you a clear quote, with no obligation. [Talk to our team](/contact) and we'll reply within one hour.

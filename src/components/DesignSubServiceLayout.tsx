@@ -159,7 +159,7 @@ const DesignSubServiceLayout = ({ data, introContent }: Props) => {
                 <AccordionTrigger className="text-left font-medium py-4 hover:no-underline">
                   {faq.q}
                 </AccordionTrigger>
-                <AccordionContent className="text-muted-foreground leading-relaxed pb-4">
+                <AccordionContent forceMount className="text-muted-foreground leading-relaxed pb-4">
                   {faq.a}
                 </AccordionContent>
               </AccordionItem>

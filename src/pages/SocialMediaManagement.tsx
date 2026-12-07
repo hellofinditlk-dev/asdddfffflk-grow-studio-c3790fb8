@@ -1,3 +1,4 @@
+import { getAiSearchFaqs } from "@/data/aiSearchFaqs";
 import ExtraReachBadge, { WebAdsFeatureLine, webAdsFeatureText } from "@/components/ExtraReachBadge";
 import OurWorkSection from "@/components/OurWorkSection";
 import PayOnlyForBoostBanner from "@/components/PayOnlyForBoostBanner";
@@ -69,7 +70,7 @@ const trustPoints = [
   { icon: <Users className="w-5 h-5" />, title: "Dedicated Manager", desc: "A single point of contact for all your marketing needs." },
 ];
 
-const faqs = [
+const baseFaqs = [
   { q: "What is social media marketing?", a: "Social media marketing involves promoting businesses through platforms like Facebook, Instagram, TikTok, and LinkedIn to increase brand awareness, generate leads, and drive sales." },
   { q: "Why is social media marketing important in Sri Lanka?", a: "Because millions of Sri Lankans are active daily on social media platforms. It's the most cost-effective way for businesses to reach, engage, and convert their target audience." },
   { q: "Which social media platform is best for my business?", a: "It depends on your business type. B2C brands typically do best on Instagram and Facebook, while B2B companies benefit from LinkedIn. TikTok is ideal for reaching younger audiences with viral content." },
@@ -96,6 +97,7 @@ const faqs = [
   { q: "How much does social media marketing Sri Lanka cost?", a: "Social media marketing Sri Lanka pricing at Cypher Digital is LKR 85,000/month (Basic), LKR 100,000/month (Silver), LKR 150,000/month (Gold) and LKR 250,000/month (Platinum). All social media marketing Sri Lanka packages include content creation, scheduling, community management and monthly reporting — with optional paid ad management for businesses that want faster growth." },
   { q: "Why choose Cypher Digital for social media marketing Sri Lanka?", a: "Choose Cypher Digital for social media marketing Sri Lanka because we deliver real business outcomes — not vanity metrics. You get a dedicated account manager, full-stack creative team, Sinhala + Tamil + English content, paid ad expertise on Facebook, Instagram & TikTok, transparent reporting, and flexible month-to-month plans designed specifically for Sri Lankan SMEs." },
 ];
+const faqs = [...baseFaqs, ...getAiSearchFaqs("/social-media-management-sri-lanka")];
 
 const allServices = [
   { name: "Facebook Advertising", path: "/facebook-ads-sri-lanka", keyword: "Facebook Ads Sri Lanka", desc: "High-performing Facebook & Instagram ad campaigns for lead generation and brand awareness in Sri Lanka." },

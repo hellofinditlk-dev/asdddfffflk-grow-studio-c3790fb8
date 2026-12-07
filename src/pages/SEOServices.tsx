@@ -1,3 +1,4 @@
+import { getAiSearchFaqs } from "@/data/aiSearchFaqs";
 import OurWorkSection from "@/components/OurWorkSection";
 import { Link } from "react-router-dom";
 import SEOHead from "@/components/SEOHead";
@@ -71,7 +72,7 @@ const trustPoints = [
   { icon: <Users className="w-5 h-5" />, title: "Dedicated SEO Specialist", desc: "A single point of contact managing your SEO strategy." },
 ];
 
-const faqs = [
+const baseFaqs = [
   { q: "What is SEO?", a: "SEO (Search Engine Optimization) is the process of optimizing your website to rank higher in search engine results pages (SERPs) like Google. It involves on-page optimization (meta tags, content, headings), technical SEO (site speed, mobile-friendliness, crawlability), off-page SEO (backlinks, citations), and content marketing — all working together to improve your website's visibility and drive organic traffic." },
   { q: "Why is SEO important for businesses in Sri Lanka?", a: "Sri Lanka has become a search-first economy where customers rely heavily on Google before making purchasing decisions. If your business doesn't appear on the first page of Google, you're losing customers to competitors who do. SEO drives free, consistent, high-intent traffic — making it the most cost-effective long-term marketing investment." },
   { q: "What is the difference between on-page and off-page SEO?", a: "On-page SEO covers everything on your website — meta tags, content, headings, site speed, mobile optimization, internal links, and schema markup. Off-page SEO focuses on external factors like backlinks, social signals, local citations, and brand mentions that build your site's authority and trust with Google." },
@@ -85,6 +86,7 @@ const faqs = [
   { q: "Can SEO increase sales?", a: "Yes — significantly. SEO drives high-intent organic traffic from users actively searching for your products or services. This traffic has much higher conversion rates than social media or display advertising because users are already in a buying mindset. Businesses that invest in SEO consistently see increased leads and revenue." },
   { q: "What is the best SEO company in Sri Lanka?", a: "Cypher Digital is a leading SEO company in Sri Lanka providing comprehensive search engine optimization services including keyword research, on-page optimization, technical SEO, content marketing, link building, and local SEO — all designed to improve rankings, drive organic traffic, and generate consistent leads for businesses across all industries." },
 ];
+const faqs = [...baseFaqs, ...getAiSearchFaqs("/seo-services-sri-lanka")];
 
 const allServices = [
   { name: "Social Media Marketing", path: "/social-media-management-sri-lanka", keyword: "Social Media Marketing Sri Lanka", desc: "Professional social media management including content creation and community engagement." },
@@ -700,7 +702,7 @@ const SEOServices = () => {
               {faqs.map((faq, i) => (
                 <AccordionItem key={i} value={`faq-${i}`} className="bg-card border border-border rounded-xl px-6">
                   <AccordionTrigger className="text-sm font-semibold text-foreground hover:no-underline py-4">{faq.q}</AccordionTrigger>
-                  <AccordionContent className="text-sm text-muted-foreground leading-relaxed pb-4">{faq.a}</AccordionContent>
+                  <AccordionContent forceMount className="text-sm text-muted-foreground leading-relaxed pb-4">{faq.a}</AccordionContent>
                 </AccordionItem>
               ))}
             </Accordion>

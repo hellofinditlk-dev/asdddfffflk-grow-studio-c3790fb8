@@ -1,3 +1,4 @@
+import { getAiSearchFaqs } from "@/data/aiSearchFaqs";
 import OurWorkSection from "@/components/OurWorkSection";
 import { Link } from "react-router-dom";
 import SEOHead from "@/components/SEOHead";
@@ -67,7 +68,7 @@ const trustPoints = [
   { icon: <Users className="w-5 h-5" />, title: "Dedicated Manager", desc: "A single point of contact for all your campaign needs." },
 ];
 
-const faqs = [
+const baseFaqs = [
   { q: "What is Google Ads?", a: "Google Ads is a pay-per-click (PPC) advertising platform where businesses bid on keywords to display ads on Google search results, YouTube, Gmail, and partner websites. You only pay when someone clicks on your ad, making it one of the most cost-effective digital advertising methods available." },
   { q: "How much does Google Ads cost in Sri Lanka?", a: "Google Ads works on a pay-per-click model. We recommend a minimum ad spend of LKR 50,000/month depending on your industry competition. Cost per click varies by keyword competitiveness — some industries may cost LKR 20–50 per click while competitive keywords can cost more. Our management fee is separate from the ad spend." },
   { q: "Is Google Ads effective in Sri Lanka?", a: "Yes — Google Ads is one of the most effective digital marketing channels in Sri Lanka because it targets users who are actively searching for your products or services. This high-intent targeting means better conversion rates compared to most other advertising methods." },
@@ -81,6 +82,7 @@ const faqs = [
   { q: "Can Google Ads increase sales?", a: "Yes — significantly. Google Ads targets users with high purchase intent, meaning they're actively looking for what you offer. With proper keyword targeting, compelling ad copy, and optimized landing pages, Google Ads consistently delivers strong sales results for businesses across all industries in Sri Lanka." },
   { q: "What is the best Google Ads agency in Sri Lanka?", a: "Cypher Digital is a leading Google Ads agency in Sri Lanka providing data-driven PPC strategies, comprehensive keyword research, conversion tracking, and continuous campaign optimization that delivers measurable leads and sales for businesses across all industries." },
 ];
+const faqs = [...baseFaqs, ...getAiSearchFaqs("/google-ads-sri-lanka")];
 
 const allServices = [
   { name: "Facebook Marketing", path: "/facebook-ads-sri-lanka", keyword: "Facebook Ads Sri Lanka", desc: "Facebook & Instagram advertising to reach targeted audiences and generate leads." },
@@ -182,20 +184,6 @@ const GoogleAds = () => {
         title="Google Ads Sri Lanka (2026) | PPC Advertising & Google Marketing | Cypher Digital"
         description="Expert Google Ads management in Sri Lanka. Search, Display, YouTube & Shopping Ads with proven 5x ROAS. Data-driven PPC campaigns from LKR 50,000/month. Free audit — results in 24 hrs."
         canonical="https://cypherdigital.lk/google-ads-sri-lanka"
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: faqs.map((faq) => ({
-              "@type": "Question",
-              name: faq.q,
-              acceptedAnswer: { "@type": "Answer", text: faq.a },
-            })),
-          }),
-        }}
       />
 
       {/* Breadcrumb */}
@@ -991,7 +979,7 @@ const GoogleAds = () => {
               {faqs.map((faq, i) => (
                 <AccordionItem key={i} value={`faq-${i}`} className="border border-border rounded-xl px-5 bg-card">
                   <AccordionTrigger className="text-sm font-semibold text-foreground text-left">{faq.q}</AccordionTrigger>
-                  <AccordionContent className="text-sm text-muted-foreground leading-relaxed">{faq.a}</AccordionContent>
+                  <AccordionContent forceMount className="text-sm text-muted-foreground leading-relaxed">{faq.a}</AccordionContent>
                 </AccordionItem>
               ))}
             </Accordion>
