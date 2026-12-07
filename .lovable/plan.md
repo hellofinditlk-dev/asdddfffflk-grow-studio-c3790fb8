@@ -1,25 +1,32 @@
-# Five money keywords to build backlinks for
+# Add AI-style FAQs to 10 pages
 
-Sources: Semrush searches per month in Sri Lanka, and Google Search Console positions for 6 September to 4 December 2026. This plan changes nothing on the website. Backlinks are links from other websites, so this is work you do outside the site.
+## What you'll get
+New questions people actually type into ChatGPT, Gemini and Google ("Should I hire an agency or a freelancer?", "What's in an SEO package?") added to the bottom of the FAQ section on 10 pages. URLs, titles, Google descriptions, existing text, prices and layouts stay the same.
 
-| # | Keyword | Searches / month (Semrush) | Difficulty | URL to target | Where it ranks now |
-|---|---|---|---|---|---|
-| 1 | seo services sri lanka | 720 | Low (20) | https://cypherdigital.lk/seo-services-sri-lanka | Not in the top results yet; the SEO packages post ranks instead |
-| 2 | advertising agencies in sri lanka | 590 | Low (21) | https://cypherdigital.lk/advertising-in-sri-lanka | Position 44; the "best advertising agencies" post is at 5.5 |
-| 3 | digital marketing agency sri lanka | 260 | Moderate (49) | https://cypherdigital.lk/ (homepage) | Position 17 |
-| 4 | social media marketing sri lanka | 110 | Low (0) | https://cypherdigital.lk/social-media-management-sri-lanka | Position 19 |
-| 5 | web design sri lanka | 3,600 | High (56) | https://cypherdigital.lk/web-design-sri-lanka | Main page almost unseen; the blog post is at 11.5 |
+Pages (54 new Q&As from your file):
+1. Homepage — 6
+2. SEO Services — 6
+3. Web Design — 5
+4. Advertising Agency — 6
+5. Google Ads — 5
+6. SEO Packages blog post — 6
+7. Social Media Packages — 5
+8. Social Media Management — 5
+9. Logo Design — 5
+10. Web Development — 5
 
-## Why these URLs
-- Each link should point to the **money page**, not the blog post, so Google learns which page is the main one for that keyword.
-- The first two have low difficulty and solid demand, so they are the quickest likely wins. Start there.
-- Web design has the most searches but is the hardest, and the site has no website portfolio yet. Treat it as a longer-term target.
+## Steps
+1. **Semrush check first.** Look up the question-style searches for each page's main keyword in Sri Lanka. Reword a question only where the searched wording is clearly better, keeping the answer unchanged. Report anything Semrush suggests that is missing.
+2. **No duplicates.** Compare each new question with the FAQs already on that page and on the other 9 pages. Skip any that repeat an existing question; list skipped ones.
+3. **Fact check against the site.** Every price and promise in the answers is checked against what the site already says (for example SEO from LKR 25,000, social packages LKR 85,000–250,000, month-to-month). An answer with a figure the site doesn't already show (e.g. SEO Standard LKR 50,000 / Premium LKR 90,000, freelancer price ranges, cost-per-click ranges) is held back and listed for your yes/no, not published.
+4. **Add the Q&As** to each page's existing FAQ list in the same style. Answers stay in the page text even when collapsed.
+5. **One FAQ schema per page** with old + new questions merged, so AI tools and Google read them.
+6. **Existing questions with no answers** (homepage, SEO Services, Advertising Agency, Google Ads, Logo Design, Web Development): fix only if the answer exists in the code but is hidden; otherwise list them for you.
+7. **Check**: full page text in "view source" includes the new answers, one H1, one FAQ schema per page, open several pages in the browser, run site checks.
 
-## How to build them safely
-- Use real, relevant sites: Sri Lankan business directories, local news or PR features, partner and supplier sites, guest articles on marketing blogs, and your cypherevents.lk site.
-- Mix the link wording. Use the exact keyword for about 1 link in 5. For the rest, use the brand name ("Cypher Digital") or natural wording ("SEO services by Cypher Digital").
-- Avoid paid link packages, link farms, and many links at once. Google's spam updates target these.
-- Aim for 2–4 good links per page per month, starting with pages 1 and 2.
+## Held-back file (5 Q&As)
+Hotel websites with booking engines, owning your Google Ads account, Sinhala/Tamil posts at no extra cost, logo copyright, custom booking systems/portals. **Not added** unless you confirm each one is true.
 
-## What I can do on the site (optional, after your approval)
-Nothing is required. If you want, I can make a simple list of these 5 URLs and suggested link wording to share with partners.
+## Technical notes
+- FAQ data lives per page component; prerendered pages (money-pages SSR, build-pack, SEO page generators) regenerate automatically, so new answers appear in initial HTML.
+- Merge into existing FAQPage JSON-LD; never add a second block.
