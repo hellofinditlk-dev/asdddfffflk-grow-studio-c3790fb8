@@ -6,6 +6,7 @@ import InquiryForm from "@/components/InquiryForm";
 import RelatedPosts from "@/components/RelatedPosts";
 import AIVisibilityHighlightCard from "@/components/AIVisibilityHighlightCard";
 import { seoServicesStartingRate } from "@/data/seoServicesPricing";
+import SeoAeoPackages from "@/components/SeoAeoPackages";
 import { useEffect } from "react";
 import {
   Search, CheckCircle, BarChart3, Users, TrendingUp, Zap, Shield, Clock,
@@ -672,6 +673,7 @@ const SEOServices = () => {
                 <a href="#inquiry-form">Discuss my SEO budget <ArrowRight className="w-4 h-4 ml-2" aria-hidden="true" /></a>
               </Button>
             </div>
+            <SeoAeoPackages />
           </div>
         </div>
       </section>

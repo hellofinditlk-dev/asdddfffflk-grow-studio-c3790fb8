@@ -1,4 +1,5 @@
 import type { BuildPackPage } from "../buildPackPages";
+import { seoAeoPackages, seoAeoSixMonthPlan, seoAeoSixMonthStartingTotal, formatSeoPackagePrice } from "../seoServicesPricing";
 
 export const aeoServicesPage: BuildPackPage = {
   id: "seo-03",
@@ -99,6 +100,18 @@ For businesses that want to go beyond answers and influence how AI tools describ
 We cannot control what any AI tool says, and we will not claim that we can. What we can do is make sure the best, clearest and most accurate information about your business is available for them to use.
 
 [Button: Get an AEO review]`,
+    },
+    {
+      title: "SEO & AEO starting packages",
+      body: `Prepare for Google and AI answers with a monthly plan matched to your needs.
+
+- **SEO & AEO consultation:** from ${formatSeoPackagePrice(seoAeoPackages[0].amount)}/month. This is a monthly consultation service, not a one-time fee.
+- **Link building:** from ${formatSeoPackagePrice(seoAeoPackages[1].amount)}/month as a standalone service.
+- **Consultation + link building:** from ${formatSeoPackagePrice(seoAeoSixMonthPlan.amount)}/month for ${seoAeoSixMonthPlan.months} months, starting from ${formatSeoPackagePrice(seoAeoSixMonthStartingTotal)} over six months. Both services share that monthly price, with no additional consultation fee.
+
+These options sit alongside our existing SEO services from LKR 25,000/month. Broader AEO implementation is quoted according to the pages and questions that need work; it is not automatically included in these starting prices. Agree the deliverables in your quote. Rankings and inclusion in AI answers cannot be guaranteed.
+
+[Compare SEO & AEO starting packages](/seo-services-sri-lanka#pricing).`,
     },
   ],
   faqs: [

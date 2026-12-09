@@ -34,3 +34,8 @@
 ## Email signature logo repair
 - [x] Restore the supplied `/assets/logo-DJLYsmc6.png` path with the original high-resolution logo, without changing the header or page content
 - [ ] Owner: publish; then recheck the live image response and Gmail signature recovery (image caching may delay it)
+
+## SEO & AEO starting packages
+- [x] Add confirmed monthly consultation, link-building and combined six-month options while keeping LKR 25,000 SEO pricing
+- [x] Add desktop/mobile menu access, AEO summary and five benefit lines without invented scarcity
+- [x] Verify pricing, package contact drafts, section navigation and Google-readable content

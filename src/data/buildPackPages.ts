@@ -629,6 +629,7 @@ export const buildPackPages: BuildPackPage[] = [
   }
 ];
 export const buildPackLinkedRoutes: string[] = [
+  "/seo-services-sri-lanka#pricing",
   "*",
   "/",
   "/:slug",

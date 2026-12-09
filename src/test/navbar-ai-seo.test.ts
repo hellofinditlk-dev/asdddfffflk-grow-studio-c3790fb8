@@ -17,7 +17,8 @@ describe("AI & SEO header dropdown", () => {
   });
 
   it("keeps SEO Services out of the dropdown twice", () => {
-    const matches = aiItemsBlock.match(/\/seo-services-sri-lanka/g) ?? [];
+    // The separate package deep link is intentionally allowed; the main destination stays unique.
+    const matches = aiItemsBlock.match(/path:\s*"\/seo-services-sri-lanka"/g) ?? [];
     expect(matches.length).toBe(1);
   });
 

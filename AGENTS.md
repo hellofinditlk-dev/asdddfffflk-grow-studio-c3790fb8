@@ -41,5 +41,6 @@
 - SEO/AI-search page relationships (main page vs subpages) live in src/data/searchServicesHub.ts; the navigator is mounted once in App.tsx by route so page templates stay untouched.
 - Keep the page's initial server HTML as the route Suspense fallback for automated renderers and as an error-boundary fallback, so the hosting prerender for AI bots never snapshots an empty root.
 - Keep the additive SEO price guide's confirmed starting rate in a tested pricing dataset; leave existing metadata and package copy untouched to protect other page content.
+- Share additive SEO/AEO package rates through the tested SEO pricing dataset, render comparisons only on SEO Services and summaries through AEO's dataset, and handle the pricing hash locally so shared layouts and unrelated navigation stay unchanged.
 - Prerender existing money pages by rendering their unchanged React components at build time (scripts/money-pages-prerender.ts, src/ssr/moneyPages.tsx); add routes there plus a 200! rewrite pair, so crawlers read full text without new page templates.
 - Preserve the legacy signature logo path through a dedicated asset-pointer-backed Vite compatibility plugin that emits a static PNG; sent emails must not depend on changing header image hashes.

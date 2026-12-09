@@ -29,6 +29,7 @@ const navLinksAfter = [{ label: "Launches & Events", path: "/launch-campaigns-sr
 
 const aiItems: { label: string; path: string; group: string; main?: boolean }[] = [
   { label: "SEO Services — start here", path: "/seo-services-sri-lanka", group: "SEO", main: true },
+  { label: "SEO & AEO Starting Packages", path: "/seo-services-sri-lanka#pricing", group: "SEO", main: true },
   { label: "SEO Company", path: "/seo-company-sri-lanka", group: "SEO" },
   { label: "SEO Consultant", path: "/seo-consultant-sri-lanka", group: "SEO" },
   { label: "SEO Audit", path: "/seo-audit-sri-lanka", group: "SEO" },
@@ -84,7 +85,7 @@ const Navbar = () => {
     setMobileIndustriesOpen(false);
     setAiOpen(false);
     setMobileAiOpen(false);
-  }, [location.pathname]);
+  }, [location.pathname, location.hash]);
 
   const itemClass = (active: boolean) =>
     `text-sm font-medium px-3 py-2 rounded-lg transition-colors ${
