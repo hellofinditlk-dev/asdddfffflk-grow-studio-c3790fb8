@@ -12,7 +12,7 @@ export const localSeoPage: BuildPackPage = {
     title: "Local SEO Services in Sri Lanka: Get Found on Google Maps",
     body: `**Appear when nearby customers search for what you offer, in Google Maps, the local pack and AI answers.**
 
-When someone searches "dentist near me", "salon in Nugegoda" or "hardware shop Kandy", Google shows a map with three businesses before the normal results. Those three businesses receive a large share of calls, direction requests and visits. Cypher Digital's local SEO services help Sri Lankan businesses earn a place there, with a properly optimised Google Business Profile, strong location pages and consistent business information across the web.`,
+When someone searches "dentist near me", "salon in Nugegoda" or "hardware shop Kandy", Google shows a map with three businesses before the normal results. Those three businesses receive a large share of calls, direction requests and visits. Cypher Digital's local SEO services help Sri Lankan businesses earn a place there, with a properly optimised Google Business Profile, strong location pages and consistent business information across the web. Local work is one part of our wider [SEO services in Sri Lanka](/seo-services-sri-lanka).`,
   },
   cta: "Get a local SEO check",
   sections: [

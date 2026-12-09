@@ -12,7 +12,7 @@ export const seoCompanyPage: BuildPackPage = {
     title: "SEO Company in Sri Lanka for Google and AI Search Visibility",
     body: `**A full-service SEO team that researches, fixes, writes and reports every month, so you can focus on running your business.**
 
-Cypher Digital is an SEO company in Sri Lanka working with small and growing businesses that want more customers from search. We take care of the whole job: technical health, service pages, articles, local listings and the new work needed to appear in AI answers from Google, ChatGPT and other assistants. You get one team, one plan and one clear monthly report.`,
+Cypher Digital is an SEO company in Sri Lanka working with small and growing businesses that want more customers from search. We take care of the whole job: technical health, service pages, articles, local listings and the new work needed to appear in AI answers from Google, ChatGPT and other assistants. You get one team, one plan and one clear monthly report. For the full scope and starting prices, see our main [SEO services in Sri Lanka](/seo-services-sri-lanka) page.`,
   },
   cta: "Get an SEO proposal",
   sections: [

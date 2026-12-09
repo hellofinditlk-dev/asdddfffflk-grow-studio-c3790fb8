@@ -24,7 +24,7 @@ const BlogPost77 = () => (
 <h2 className="font-heading text-xl font-bold text-foreground mt-8">1. Social Media Management</h2>
 <p>Facebook and Instagram are the starting point. Post 3–5 times per week with a mix of promotional, educational, and behind-the-scenes content. Consistency matters more than creativity. Start immediately. Budget: LKR 25,000–50,000/month for professional management.</p>
 <h2 className="font-heading text-xl font-bold text-foreground mt-8">2. Facebook and Instagram Advertising</h2>
-<p>Organic posts only reach a fraction of followers. Facebook Ads use precise targeting — location, age, interests, behaviours — so your budget reaches the right people. A simple lead generation campaign is the best starting point. Budget: LKR 20,000–50,000/month ad spend plus LKR 15,000–30,000 management.</p>
+<p>Organic posts only reach a fraction of followers. <Link to="/facebook-ads-sri-lanka" className="text-primary font-semibold hover:underline">Facebook Ads</Link> use precise targeting — location, age, interests, behaviours — so your budget reaches the right people. A simple lead generation campaign is the best starting point. Budget: LKR 20,000–50,000/month ad spend plus LKR 15,000–30,000 management.</p>
 <h2 className="font-heading text-xl font-bold text-foreground mt-8">3. Google Ads</h2>
 <p>Reach people actively searching for what you offer. Particularly powerful for legal services, healthcare, education, home services, automotive repairs, and food delivery. Make sure your website has a clear landing page and contact options before launching. Budget: LKR 30,000–80,000/month ad spend plus LKR 20,000–40,000 management.</p>
 <h2 className="font-heading text-xl font-bold text-foreground mt-8">4. SEO and Google Business Profile</h2>

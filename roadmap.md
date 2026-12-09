@@ -40,3 +40,8 @@
 - [x] Add desktop/mobile menu access, AEO summary and five benefit lines without invented scarcity
 - [x] Verify pricing, package contact drafts, section navigation and Google-readable content
 - [x] Add the same confirmed packages to the SEO Packages in Sri Lanka article without changing existing copy or metadata
+
+## Rank the right page (2026-12-09)
+- [x] SEO Company, SEO Consultant and Local SEO link to the main SEO Services page near the top with "SEO services in Sri Lanka"; all pages stay live
+- [x] Add blog keyword links to Reel Creation, Video Production, Graphic Design and Facebook Ads
+- [ ] Owner: publish, request indexing, then send a 28-day Search Console export in 2–4 weeks

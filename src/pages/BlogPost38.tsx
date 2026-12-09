@@ -57,7 +57,7 @@ const BlogPost38 = () => (
             <p>Check reach, impressions, engagement rate, profile visits, link clicks, and follower growth weekly. Healthy engagement for SL business accounts is 3–7%.</p>
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Common Mistakes</h2>
-            <p>Posting only promotional content. Ignoring Reels. Using low-quality images (professional <Link to="/social-media-design-sri-lanka" className="text-primary font-semibold hover:underline">social media design</Link> makes a measurable difference). No clear CTA. Inconsistent posting. Buying fake followers. Posting only in English.</p>
+            <p>Posting only promotional content. Ignoring Reels (our <Link to="/reel-creation-sri-lanka" className="text-primary font-semibold hover:underline">reel creation service in Sri Lanka</Link> can help). Using low-quality images (professional <Link to="/social-media-design-sri-lanka" className="text-primary font-semibold hover:underline">social media design</Link> makes a measurable difference). No clear CTA. Inconsistent posting. Buying fake followers. Posting only in English.</p>
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Need Professional Help?</h2>
             <p>Cypher Digital offers full <Link to="/social-media-management-sri-lanka" className="text-primary font-semibold hover:underline">social media management</Link> for Instagram and Facebook, plus <Link to="/facebook-ads-sri-lanka" className="text-primary font-semibold hover:underline">Instagram and Facebook advertising</Link> campaigns that generate consistent leads. <Link to="/contact" className="text-primary font-semibold hover:underline">Get a free Instagram strategy consultation</Link>.</p>

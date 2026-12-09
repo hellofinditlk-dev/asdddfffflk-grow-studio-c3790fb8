@@ -42,7 +42,7 @@ const BlogPost47 = () => (
             <p><strong>Tip:</strong> Create a <strong>Lookalike Audience</strong> from your customer list or website visitors — often outperforms interest-based targeting.</p>
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Step 6: Choose Placements</h2>
-            <p>Select Instagram — Feed, Stories, Reels, or Explore. Start with Automatic Placements for 2–3 weeks, then narrow to best-performing.</p>
+            <p>Select Instagram — Feed, Stories, Reels, or Explore. Start with Automatic Placements for 2–3 weeks, then narrow to best-performing. For Reels placements, our <Link to="/reel-creation-sri-lanka" className="text-primary font-semibold hover:underline">reel creation Sri Lanka</Link> team produces vertical videos.</p>
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Step 7: Create Your Ad Creative</h2>
             <p><strong>Image ads:</strong> 1080×1080 (square) or 1080×1350 (portrait). Avoid text-heavy images. Use professional visuals — our <Link to="/graphic-design-sri-lanka" className="text-primary font-semibold hover:underline">graphic design team</Link> creates high-performing Instagram designs.</p>

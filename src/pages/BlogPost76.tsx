@@ -24,7 +24,7 @@ const BlogPost76 = () => (
 <h2 className="font-heading text-xl font-bold text-foreground mt-8">Social Media Management</h2>
 <p>Covers Facebook, Instagram, TikTok and LinkedIn — content calendar, original graphics and video, scheduling, inbox management, and monthly analytics. Good social media management is not just generic content — it's a strategy built around your audience and commercial goals.</p>
 <h2 className="font-heading text-xl font-bold text-foreground mt-8">Paid Social Media Advertising</h2>
-<p>Audience research, campaign strategy, creative testing, budget optimisation, conversion tracking, and retargeting. In Sri Lanka, Facebook Ads remain one of the most cost-effective lead generation channels.</p>
+<p>Audience research, campaign strategy, creative testing, budget optimisation, conversion tracking, and retargeting. In Sri Lanka, <Link to="/facebook-ads-sri-lanka" className="text-primary font-semibold hover:underline">Facebook Ads</Link> remain one of the most cost-effective lead generation channels.</p>
 <h2 className="font-heading text-xl font-bold text-foreground mt-8">Google Ads Management</h2>
 <p>Keyword research, ad copy creation, bid management, negative keywords, conversion tracking, and ROAS reporting. Google Ads target people actively searching right now — particularly powerful for plumbers, clinics, law firms, education, and real estate.</p>
 <h2 className="font-heading text-xl font-bold text-foreground mt-8">Search Engine Optimisation (SEO)</h2>

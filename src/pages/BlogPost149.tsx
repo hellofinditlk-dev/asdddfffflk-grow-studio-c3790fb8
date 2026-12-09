@@ -48,7 +48,7 @@ const BlogPost149 = () => (
             <p>The power isn't in any single tool — it's the pipeline. Script with Claude/ChatGPT → visuals with Runway/Pika → voiceover with ElevenLabs → edit in Descript/CapCut → polish with Adobe Firefly. This is exactly how Cypher Digital's <Link to="/ai-video-production-sri-lanka" className="text-primary font-semibold hover:underline">AI video production Sri Lanka</Link> team delivers broadcast-quality videos in 48 hours at SME-friendly prices.</p>
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">In-House vs Agency?</h2>
-            <p>Learning all seven tools takes months. Hiring a digital agency that has already mastered the pipeline is faster, cheaper per output and more consistent. Learn more about Cypher Digital's <Link to="/ai-video-production-sri-lanka" className="text-primary font-semibold hover:underline">AI video production services</Link> and see how we can produce your first video this week.</p>
+            <p>Learning all seven tools takes months. Hiring a digital agency that has already mastered the pipeline is faster, cheaper per output and more consistent. Learn more about Cypher Digital's <Link to="/ai-video-production-sri-lanka" className="text-primary font-semibold hover:underline">AI video production services</Link> and see how we can produce your first video this week. For filmed shoots, see <Link to="/video-production-sri-lanka" className="text-primary font-semibold hover:underline">video production Sri Lanka</Link>.</p>
 
             <div className="bg-card border border-border rounded-xl p-6 mt-10">
               <h3 className="font-heading text-lg font-bold text-foreground mb-2">Get a Free Quote</h3>

@@ -25,7 +25,7 @@ const BlogPost68 = () => (
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Best Days to Post on Facebook in Sri Lanka</h2>
             <p>Best days: Tuesday, Wednesday, Thursday. Good days: Monday and Friday. Lower engagement: Saturday afternoon, Sunday morning (Sunday evening 7–9 PM performs well). Worst time: Saturday 1–4 PM — people are out, offline.</p>
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Best Days to Post on Instagram in Sri Lanka</h2>
-            <p>Best days for Reels: Tuesday, Thursday, Saturday evening. Best days for Stories: every day. Best days for carousels: Monday and Wednesday — educational content performs early in the week. Worst time: Sunday mornings.</p>
+            <p>Best days for Reels: Tuesday, Thursday, Saturday evening. Best days for Stories: every day. Best days for carousels: Monday and Wednesday — educational content performs early in the week. Worst time: Sunday mornings. Need Reels ready for those slots? See our <Link to="/reel-creation-sri-lanka" className="text-primary font-semibold hover:underline">reel creation in Sri Lanka</Link> service.</p>
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Best Posting Times by Industry in Sri Lanka</h2>
             <p>Restaurant/Food: 12 PM and 6–7 PM. Fashion/Retail: 7–9 PM weekdays. Real Estate: 10 AM–12 PM weekdays. Hotel/Tourism: 8–10 PM and weekends. Education: 6–8 PM weekdays. Beauty/Wellness: 8–10 AM and 7–9 PM. B2B/Corporate: 9–11 AM Tuesday–Thursday.</p>
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">How Often Should You Post in Sri Lanka?</h2>

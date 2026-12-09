@@ -29,7 +29,7 @@ const BlogPost89 = () => (
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">What Affordable Social Media Marketing in Sri Lanka Actually Includes</h2>
             <p><strong className="text-foreground">1. Content Strategy and Planning.</strong> A monthly content calendar aligned with your business goals, promotions, and seasonal moments in the Sri Lankan market.</p>
-            <p><strong className="text-foreground">2. Graphic Design and Creative.</strong> Professional, branded graphics for every post — promotional, informational, product, and testimonial content in your brand colours and style.</p>
+            <p><strong className="text-foreground">2. Graphic Design and Creative.</strong> Professional, branded graphics for every post — promotional, informational, product, and testimonial content in your brand colours and style. See our <Link to="/graphic-design-sri-lanka" className="text-primary font-semibold hover:underline">graphic design in Sri Lanka</Link> service.</p>
             <p><strong className="text-foreground">3. Caption Writing and Copywriting.</strong> Engaging captions in the right tone, often including Sinhala or Tamil alongside English to boost reach.</p>
             <p><strong className="text-foreground">4. Post Scheduling and Publishing.</strong> Content published at optimal times based on when <em>your</em> audience is most active.</p>
             <p><strong className="text-foreground">5. Community Management.</strong> Responding to comments, messages, and reviews to build trust — especially critical on Facebook.</p>

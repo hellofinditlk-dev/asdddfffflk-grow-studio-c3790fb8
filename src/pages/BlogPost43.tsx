@@ -19,7 +19,7 @@ const BlogPost43 = () => (
           </header>
           <div className="prose prose-sm max-w-none text-muted-foreground leading-relaxed space-y-5">
             <p>Looking for a results-driven <Link to="/" className="text-primary font-semibold hover:underline">digital marketing agency</Link> in Sri Lanka? Cypher Digital helps local businesses turn online attention into measurable revenue.</p>
-            <p>YouTube is the second largest search engine in the world — and in Sri Lanka, millions of people watch YouTube every single day. Yet most Sri Lankan businesses focus exclusively on Facebook Ads and Google Search Ads, completely overlooking YouTube as an advertising platform.</p>
+            <p>YouTube is the second largest search engine in the world — and in Sri Lanka, millions of people watch YouTube every single day. Yet most Sri Lankan businesses focus exclusively on <Link to="/facebook-ads-sri-lanka" className="text-primary font-semibold hover:underline">Facebook Ads</Link> and Google Search Ads, completely overlooking YouTube as an advertising platform.</p>
             <p>YouTube Ads offer some of the lowest cost-per-view rates available in Sri Lanka, with powerful targeting options and the ability to tell your brand story through video.</p>
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Why YouTube Advertising Works in Sri Lanka</h2>

@@ -22,7 +22,7 @@ const BlogPost107 = () => (
 
             <h2 className="text-foreground font-heading text-xl font-bold mt-8 mb-3">Every Instagram format your brand needs</h2>
             <ul className="list-disc pl-6 space-y-2">
-              <li><strong className="text-foreground">Reels:</strong> short video — the highest-reach format on Instagram right now</li>
+              <li><strong className="text-foreground">Reels:</strong> short video — the highest-reach format on Instagram right now (see our <Link to="/reel-creation-sri-lanka" className="text-primary font-semibold hover:underline">reel creation in Sri Lanka</Link> service)</li>
               <li><strong className="text-foreground">Feed posts:</strong> graphics and photography that build your visual identity</li>
               <li><strong className="text-foreground">Stories:</strong> daily content that drives DMs and link clicks</li>
               <li><strong className="text-foreground">Instagram Shopping:</strong> product tagging in posts and Stories</li>

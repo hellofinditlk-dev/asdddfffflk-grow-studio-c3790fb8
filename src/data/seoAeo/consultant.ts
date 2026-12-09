@@ -12,7 +12,7 @@ export const seoConsultantPage: BuildPackPage = {
     title: "SEO Consultant in Sri Lanka for Businesses That Want Real Search Growth",
     body: `**Expert SEO advice, a clear plan and hands-on help, so your website shows up when Sri Lankan customers search on Google and AI tools.**
 
-Cypher Digital offers SEO consulting for business owners, marketing teams and website developers in Sri Lanka. We look at your website, your competitors and what your customers actually search for, then give you a step-by-step plan you can act on. You can follow the plan with your own team, or ask us to carry it out through our [SEO services](/seo-services-sri-lanka).`,
+Cypher Digital offers SEO consulting for business owners, marketing teams and website developers in Sri Lanka. We look at your website, your competitors and what your customers actually search for, then give you a step-by-step plan you can act on. You can follow the plan with your own team, or ask us to carry it out through our [SEO services in Sri Lanka](/seo-services-sri-lanka).`,
   },
   cta: "Book an SEO consultation",
   sections: [

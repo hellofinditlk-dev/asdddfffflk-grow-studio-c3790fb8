@@ -29,7 +29,7 @@ const BlogPost152 = () => (
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Why This Is a Big Deal for Sri Lankan Businesses</h2>
             <p><strong>Language flexibility.</strong> The same video in Sinhala, Tamil and English with accurate lip-sync for each language — perfect for localising marketing.</p>
             <p><strong>Consistency at scale.</strong> A new video in under an hour — just update the script and render.</p>
-            <p><strong>Cost efficiency.</strong> Presenter-led video traditionally costs LKR 50,000–150,000+ in Sri Lanka. AI avatar versions cost a fraction.</p>
+            <p><strong>Cost efficiency.</strong> Presenter-led video traditionally costs LKR 50,000–150,000+ in Sri Lanka. AI avatar versions cost a fraction. When you need a real presenter on camera, see our <Link to="/video-production-sri-lanka" className="text-primary font-semibold hover:underline">video production Sri Lanka</Link> service.</p>
             <p><strong>Professional appearance.</strong> Polished, professional face for your brand without on-camera awkwardness.</p>
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Use Cases in Sri Lanka</h2>

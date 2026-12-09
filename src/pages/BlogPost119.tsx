@@ -28,7 +28,7 @@ media management — and why it is working.</em></p>
 Attention</h2>
 <p>In 2026, effective social media management is not a 30-minute daily
 task. It involves content planning, professional photography and
-videography, graphic design, copywriting in multiple languages,
+videography, <Link to="/graphic-design-sri-lanka">graphic design</Link>, copywriting in multiple languages,
 community management, advertising, analytics, and strategy. Most SME
 owners and their staff simply do not have the time or expertise to do
 this properly while running their core business.</p>

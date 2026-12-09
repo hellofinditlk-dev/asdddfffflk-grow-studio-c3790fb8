@@ -46,7 +46,7 @@ audience is actively seeking the service. Average conversion rates of
 competitive Sri Lankan categories.</p>
 <h2>Facebook Ads</h2>
 <p>For product-based businesses, e-commerce, events, and brand awareness
-campaigns, Facebook Ads often deliver better reach-to-cost ratios.
+campaigns, <Link to="/facebook-ads-sri-lanka">Facebook Ads</Link> often deliver better reach-to-cost ratios.
 Conversion rates are typically lower (1–3%) but the ability to reach a
 much larger audience at lower cost per impression compensates.
 Facebook’s retargeting is especially powerful for bringing back website

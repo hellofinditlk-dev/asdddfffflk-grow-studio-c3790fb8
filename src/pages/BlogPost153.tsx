@@ -24,7 +24,7 @@ const BlogPost153 = () => (
 
           <div className="prose prose-sm max-w-none text-muted-foreground leading-relaxed space-y-5">
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">What actually drives the price of a video</h2>
-            <p>Three things move the cost of any video project more than anything else: how much is filmed on location, how many people are involved, and how long post-production takes.</p>
+            <p>Three things move the cost of any video project more than anything else: how much is filmed on location, how many people are involved, and how long post-production takes. Our <Link to="/video-production-sri-lanka" className="text-primary font-semibold hover:underline">video production in Sri Lanka</Link> page explains how filmed projects are planned.</p>
             <p>A shoot with a camera crew, a location, lighting and on-screen talent carries fixed costs before a single second is edited. Add a scriptwriter, a director and a colourist, and you're paying several day rates. This is why a "simple" 60-second brand film from a traditional studio can land anywhere between LKR 80,000 and several hundred thousand rupees.</p>
 
             <h2 className="font-heading text-xl font-bold text-foreground mt-8">Typical 2026 price ranges in Sri Lanka</h2>
