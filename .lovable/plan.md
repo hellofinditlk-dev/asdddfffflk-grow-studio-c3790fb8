@@ -1,67 +1,57 @@
-# Main money pages per service, and whether they rank properly
+# Next step: help Google rank the right page (no page removed or redirected)
 
-## Short answer
+## What I found
 
-No, most service pages are not ranked properly yet. Job pages bring most of your Google visits, and for several services the wrong page (a blog post or a side page) is the one Google shows.
+From your one-day Search Console file and Semrush (Sri Lanka, estimates):
 
-Note: your file covers only one day (8 December, last 24 hours), so the numbers are small. Positions are a snapshot, not a trend. Semrush figures are estimates for the Sri Lanka market.
+- Job pages bring most Google visits (47 of 74 clicks). Service pages and the homepage brought 17.
+- **SEO is the clearest problem.** Google shows three side pages far more often than the main one:
 
-## Where your Google visits come from (your file, one day)
+| Page | Times shown | Position |
+|---|---|---|
+| SEO Company | 98 | 54 |
+| SEO Consultant | 87 | 61 |
+| Local SEO | 51 | 49 |
+| **SEO Services (main page)** | 19 | 31 |
 
-| Group | Pages | Clicks | Times shown |
-|---|---|---|---|
-| Job / careers pages | 17 | 47 | 1,043 |
-| Blog posts | 101 | 10 | 762 |
-| Service pages + homepage | 88 | 17 | 670 |
+- I checked those three side pages. Each one links to the main SEO page, but only far down the page (Company and Local SEO near the end). Google gives more weight to links near the top.
+- Web design: the blog post (position 23) is ahead of the service page (62). It already links to the service page near the top, so this one needs backlinks more than edits.
+- Digital marketing agency: the Colombo agency blog post links to the homepage only at the very end.
+- Close to page 1 (positions 11 to 16): Reels, Video Production, AI Video, Graphic Design, Facebook Ads.
+- Already good: Advertising Agency (3.5), AEO (4.6), AI Marketing (2.8), Newspaper (6.2), LinkedIn (7), Influencer (6).
 
-Semrush agrees: 8 of your top 10 pages by estimated traffic are careers pages. Mobile average position is 8.6, desktop is 28.
+## What I will do (in this order)
 
-## Main money page for each service
+1. **SEO: make the main page the clear main page.**
+   - Add one natural sentence near the top of SEO Company, SEO Consultant and Local SEO that links to the main page with the words "SEO services in Sri Lanka".
+   - Each side page keeps its own topic (company, advice, Google Maps), so they stop competing for the same search.
+   - All four pages stay live.
 
-| Service | Main money page | Position in your file | Verdict |
-|---|---|---|---|
-| Digital marketing agency | `/` (homepage) | 29.8 | Weak. "digital marketing agency sri lanka" sits around 57 |
-| SEO | `/seo-services-sri-lanka` | 31.4 | Weak, and split across 4 pages (see below) |
-| Social media | `/social-media-management-sri-lanka` | 34.5 | Weak. The blog post on packages sits at 13 |
-| Social media packages | `/social-media-marketing-packages-sri-lanka` | 4.5 (shown only twice) | Good position, very little visibility |
-| Google Ads | `/google-ads-sri-lanka` | 25.0 | Page 3. "google adwords sri lanka" at 42 |
-| Facebook / Meta Ads | `/facebook-ads-sri-lanka` | 15.8 | Page 2. Close |
-| Web design | `/web-design-sri-lanka` | 62.1 | Poor. The blog post ranks at 22.7 instead |
-| Advertising agency | `/advertising-agency-sri-lanka` | 3.5 | Good |
-| Advertising (main guide) | `/advertising-in-sri-lanka` | 73.0 | Poor |
-| Newspaper ads | `/newspaper-advertising-sri-lanka` | 6.2 | Good |
-| TV ads | `/tv-advertising-sri-lanka` | 10.0 | Good, edge of page 1 |
-| LinkedIn | `/linkedin-marketing-sri-lanka` | 7.0 | Good (Semrush: position 5 for "linkedin sri lanka") |
-| Influencer | `/influencer-marketing-sri-lanka` | 6.0 | Good |
-| Reels | `/reel-creation-sri-lanka` | 11.4 | Top of page 2. Close |
-| Video production | `/video-production-sri-lanka` | 11.3 | Top of page 2. Close |
-| AI video | `/ai-video-production-sri-lanka` | 11.1 | Top of page 2. Close |
-| Graphic design | `/graphic-design-sri-lanka` | 11.7 | Top of page 2. Close |
-| Logo design | `/logo-design-sri-lanka` | 53.0 | Poor |
-| AEO | `/aeo-services-sri-lanka` | 4.6 | Good, already getting clicks |
-| AI marketing | `/ai-marketing-services-sri-lanka` | 2.8 | Good, already getting clicks |
-| Events | `/event-planning-sri-lanka`, `/corporate-event-management-sri-lanka` | about 6 | Good position, very few searches seen |
+2. **Digital marketing agency: move the homepage link up.**
+   - In the Colombo agency blog post, add an early sentence linking to the homepage with "digital marketing agency in Sri Lanka".
 
-## The three real problems
+3. **Push the five "close" pages onto page 1.**
+   - Add 3 to 5 keyword links to each of Reels, Video Production, AI Video, Graphic Design and Facebook Ads from related blog posts that do not link to them yet.
 
-1. **SEO is split across four pages.** Google showed `/seo-company-sri-lanka` 98 times (position 54), `/seo-consultant-sri-lanka` 87 times (61), `/local-seo-services-sri-lanka` 51 times (49), but the main page `/seo-services-sri-lanka` only 19 times (31). Google has not picked the main page as the answer.
-2. **Blog posts stand in front of money pages.** Web design: blog post at 22.7, service page at 62. Social media: packages blog post at 13, main page at 34.5. Digital marketing agency: two blog posts at 20 to 30, near the homepage.
-3. **Your biggest keywords are still on pages 3 to 6.** SEO services, web design, digital marketing agency and social media agency all sit between position 30 and 60. These need backlinks and reviews more than site edits.
+4. **Check.** Count the links before and after, confirm they appear in the text Google reads, and run the site checks.
 
-## Suggested next steps (nothing is changed until you approve)
+## What stays the same
 
-Safe now, no URL, title or description changes:
+- No page removed, no redirects, no canonical changes.
+- No URL, title or Google description changes.
+- No existing wording removed; only short link sentences added.
+- No case studies, team, address or invented results.
 
-1. **Point the SEO side pages at the main page.** Add a clear "SEO services in Sri Lanka" link near the top of the SEO Company, SEO Consultant and Local SEO pages, so Google sees one main page. All pages stay live.
-2. **Do the same for web design.** Make sure the web design blog post links to the service page early, with "web design Sri Lanka" as the link words. I will check what is already there first.
-3. **Push the "close" pages onto page 1.** Reels, Video Production, AI Video, Graphic Design and Facebook Ads sit at positions 11 to 16. Add 3 to 5 keyword links to each from related blog posts.
+## Your side (bigger effect than site edits)
 
-Wait until the December Google update finishes: canonicals, redirects, deletions or large rewrites.
+- Publish after the changes, then request indexing for the main SEO page, homepage and Web Design page.
+- Backlinks to the five target pages I gave you earlier. Positions 30 to 60 rarely move from site edits alone.
+- Google reviews and directory listings.
+- Export "Last 28 days" from Search Console in 2 to 4 weeks so I can compare. One day of data is too thin to judge.
 
-Your side (bigger effect than any site edit): backlinks to the five target pages I listed earlier, Google reviews, directory listings.
+## Technical details
 
-## Not included
-
-- No new pages, no URL changes, no title or description changes.
-- No case studies, team sections, address or invented results.
-- I will re-check positions with a 28-day Search Console export, because one day of data is too thin to judge progress. Please export "Last 28 days" when you can.
+- SEO side pages: `src/data/seoAeo/company.ts`, `consultant.ts`, `local.ts` (Markdown bodies; the main-page link currently sits at lines 109, 15 and 94).
+- Blog: `src/pages/BlogPost91.tsx` (homepage link only at line 76).
+- Step 3: pick posts by counting existing `<Link to="...">` anchors per target, as done in the earlier linking rounds.
+- Record this task in `roadmap.md` when building starts.
