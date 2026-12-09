@@ -30,3 +30,7 @@
 ## Ranking tracking (2026-12-06)
 - [ ] Owner: publish, request indexing for 21 fixed pages over 2–3 days
 - [ ] Recheck live word counts, Search Console and Semrush positions 2–4 weeks after publish (when owner asks)
+
+## Email signature logo repair
+- [x] Restore the supplied `/assets/logo-DJLYsmc6.png` path with the original high-resolution logo, without changing the header or page content
+- [ ] Owner: publish; then recheck the live image response and Gmail signature recovery (image caching may delay it)
