@@ -32,7 +32,7 @@ const BlogPost103 = () => (
 
             <h2 className="text-foreground font-heading text-xl font-bold mt-8 mb-3">Transparent web design pricing</h2>
             <p><strong className="text-foreground">Starter — LKR 50,000 (one-time).</strong> Up to 5 pages, mobile-responsive, contact form and WhatsApp button, basic SEO, Google Maps integration. Ideal for a first professional presence.</p>
-            <p><strong className="text-foreground">Business — LKR 150,000 (one-time).</strong> Up to 12 pages, premium responsive design, CRM-integrated lead forms, full SEO, blog section, custom animations and Google Analytics. Most popular package.</p>
+            <p><strong className="text-foreground">Business — LKR 75,000 (one-time).</strong> All 8 core pages, everything in Starter, a blog section, an FAQ page with Google FAQ schema, Google Analytics and Search Console setup, and Google Business Profile setup. Most popular package.</p>
             <p><strong className="text-foreground">E-commerce — LKR 250,000+ (one-time).</strong> Unlimited products, payment gateway integration, order management, inventory tracking, customer accounts and full product schema.</p>
 
             <h2 className="text-foreground font-heading text-xl font-bold mt-8 mb-3">Our 5-step process</h2>
