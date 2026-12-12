@@ -983,7 +983,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "web-design-sri-lanka",
     title: "Web Design in Sri Lanka — Pricing, Process & What's Included (2026)",
-    excerpt: "Professional web design in Sri Lanka. Business websites, e-commerce stores and landing pages from LKR 75,000. Mobile-first, SEO-ready and conversion-focused.",
+    excerpt: "Professional web design in Sri Lanka. Business websites, e-commerce stores and landing pages from LKR 50,000. Mobile-first, SEO-ready and conversion-focused.",
     date: "2026-05-23",
     keyword: "web design sri lanka",
   },

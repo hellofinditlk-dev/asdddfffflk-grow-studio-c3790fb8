@@ -6,7 +6,7 @@ const BlogPost103 = () => (
   <>
     <SEOHead
       title="Web Design in Sri Lanka — Pricing, Process & What's Included (2026)"
-      description="Professional web design in Sri Lanka. Business websites, e-commerce stores and landing pages from LKR 75,000. Mobile-first, SEO-ready and conversion-focused."
+      description="Professional web design in Sri Lanka. Business websites, e-commerce stores and landing pages from LKR 50,000. Mobile-first, SEO-ready and conversion-focused."
       canonical="https://cypherdigital.lk/blog/web-design-sri-lanka"
     />
     <PageBreadcrumb items={[{ label: "Blog", href: "/blog" }, { label: "Article" }]} />

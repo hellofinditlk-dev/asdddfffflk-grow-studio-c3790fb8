@@ -49,4 +49,4 @@
 ## Website Design Packages page (2026-12-12)
 - [x] New page /web-design-packages-sri-lanka with owner's three packages, custom option, add-ons and FAQs, readable by Google
 - [x] Keyword interlinking: links into the page from web design, web development, e-commerce, UI design, two articles, four blog posts and the footer; links out to matching main pages
-- [x] Starting price on /blog/web-design-sri-lanka aligned to LKR 50,000 (meta description left unchanged)
+- [x] Starting and Business prices on /blog/web-design-sri-lanka aligned to the packages page, including its description (owner approved)
