@@ -19,7 +19,7 @@ const BlogPost103 = () => (
           </header>
           <div className="prose prose-sm max-w-none text-muted-foreground leading-relaxed space-y-5">
             <p>Your website is your most important digital marketing asset. Over 75% of web browsing in Sri Lanka happens on mobile, and visitors abandon sites that take longer than three seconds to load. This guide breaks down realistic <strong className="text-foreground">web design pricing in Sri Lanka</strong>, what should be included, and how the process works from brief to launch.</p>
-            <p>Ready to start? See our <Link to="/web-design-sri-lanka" className="text-primary font-semibold hover:underline">web design Sri Lanka</Link> service for packages and a free quote.</p>
+            <p>Ready to start? See our <Link to="/web-design-sri-lanka" className="text-primary font-semibold hover:underline">web design Sri Lanka</Link> service for packages and a free quote, or compare our fixed-price <Link to="/web-design-packages-sri-lanka" className="text-primary font-semibold hover:underline">website design packages</Link>.</p>
 
             <h2 className="text-foreground font-heading text-xl font-bold mt-8 mb-3">What type of website does your business need?</h2>
             <ul className="list-disc pl-6 space-y-2">
@@ -31,7 +31,7 @@ const BlogPost103 = () => (
             </ul>
 
             <h2 className="text-foreground font-heading text-xl font-bold mt-8 mb-3">Transparent web design pricing</h2>
-            <p><strong className="text-foreground">Starter — LKR 75,000 (one-time).</strong> Up to 5 pages, mobile-responsive, contact form and WhatsApp button, basic SEO, Google Maps integration. Ideal for a first professional presence.</p>
+            <p><strong className="text-foreground">Starter — LKR 50,000 (one-time).</strong> Up to 5 pages, mobile-responsive, contact form and WhatsApp button, basic SEO, Google Maps integration. Ideal for a first professional presence.</p>
             <p><strong className="text-foreground">Business — LKR 150,000 (one-time).</strong> Up to 12 pages, premium responsive design, CRM-integrated lead forms, full SEO, blog section, custom animations and Google Analytics. Most popular package.</p>
             <p><strong className="text-foreground">E-commerce — LKR 250,000+ (one-time).</strong> Unlimited products, payment gateway integration, order management, inventory tracking, customer accounts and full product schema.</p>
 
@@ -52,7 +52,7 @@ const BlogPost103 = () => (
             </ul>
 
             <h2 className="text-foreground font-heading text-xl font-bold mt-8 mb-3">FAQs</h2>
-            <p><strong className="text-foreground">How much does web design cost in Sri Lanka?</strong> LKR 75,000 for a basic business website to LKR 250,000+ for full e-commerce. Pages, complexity and functionality drive the price.</p>
+            <p><strong className="text-foreground">How much does web design cost in Sri Lanka?</strong> LKR 50,000 for a basic business website to LKR 250,000+ for full e-commerce. Pages, complexity and functionality drive the price.</p>
             <p><strong className="text-foreground">How long does it take?</strong> 3–5 weeks for a standard business website; 6–10 weeks for e-commerce.</p>
             <p><strong className="text-foreground">Will my site be SEO-friendly?</strong> Yes — proper heading structure, meta titles, fast loading, mobile optimisation and schema markup are built in.</p>
 

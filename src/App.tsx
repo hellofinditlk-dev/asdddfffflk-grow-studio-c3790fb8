@@ -275,6 +275,7 @@ const LaunchCampaignsSriLanka = lazy(() => import("./pages/LaunchCampaignsSriLan
 const SocialMediaAdvertising = lazy(() => import("./pages/SocialMediaAdvertising"));
 const SocialMediaCampaigns = lazy(() => import("./pages/SocialMediaCampaigns"));
 const SocialMediaPackages = lazy(() => import("./pages/SocialMediaPackages"));
+const WebDesignPackages = lazy(() => import("./pages/WebDesignPackages"));
 const SocialMediaStrategy = lazy(() => import("./pages/SocialMediaStrategy"));
 const SocialMediaContentCreation = lazy(() => import("./pages/SocialMediaContentCreation"));
 const SocialMediaLeadGeneration = lazy(() => import("./pages/SocialMediaLeadGeneration"));
@@ -351,6 +352,7 @@ const AppContent = () => {
               <Route path="/social-media-marketing-small-business-sri-lanka" element={<SocialOpportunityPage />} />
               <Route path="/social-media-cost-calculator" element={<SocialOpportunityPage />} />
               <Route path="/web-design-sri-lanka" element={<NewSeoPage11 />} />
+              <Route path="/web-design-packages-sri-lanka" element={<WebDesignPackages />} />
               <Route path="/blog/newspaper-advertising-rates-sri-lanka" element={<BatchTwoArticle12 />} />
               <Route path="/blog/ads-support-sri-lanka" element={<BatchTwoArticle13 />} />
               <Route path="/blog/meta-ads-payment-sri-lanka" element={<BatchTwoArticle14 />} />

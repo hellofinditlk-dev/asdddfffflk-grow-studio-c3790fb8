@@ -109,6 +109,11 @@ const META_MAP: Record<string, { title: string; description: string; h1: string 
     description: "Social media campaigns in Sri Lanka — launches, promotions, seasonal and lead generation campaigns planned, produced and run end to end with clear objectives and honest reporting.",
     h1: "Social Media Campaigns in Sri Lanka",
   },
+  "/web-design-packages-sri-lanka": {
+    title: "Website Design Packages in Sri Lanka from LKR 50,000 | Cypher Digital",
+    description: "Affordable business website design packages in Sri Lanka from LKR 50,000. 5 to 12 page corporate websites, mobile-ready, SEO-ready, free hosting and .lk domain help. By Cypher Digital, Colombo.",
+    h1: "Website Design Packages in Sri Lanka",
+  },
   "/social-media-marketing-packages-sri-lanka": {
     title: "Social Media Marketing Packages Sri Lanka | Prices from LKR 85,000 | Cypher Digital",
     description: "Social media marketing packages in Sri Lanka from LKR 85,000/month. Posts, reels, location shoots, community management, ad management and reporting — with ad spend quoted separately.",

@@ -41,6 +41,7 @@ import FacebookPhaseTwo from "@/pages/FacebookPhaseTwo";
 import LeadGenerationCampaigns from "@/pages/LeadGenerationCampaigns";
 import EventMarketing from "@/pages/EventMarketing";
 import ProductLaunchEvents from "@/pages/ProductLaunchEvents";
+import WebDesignPackages from "@/pages/WebDesignPackages";
 
 /** Build-time only: renders existing money pages unchanged so their text is in the initial HTML. */
 export const moneyPageRoutes: Record<string, React.ComponentType> = {
@@ -103,6 +104,7 @@ export const moneyPageRoutes: Record<string, React.ComponentType> = {
   "/wedding-planning-sri-lanka": WeddingPlanning,
   "/call-center-outsourcing-sri-lanka": CallCenterOutsourcing,
   "/lead-follow-up-services-sri-lanka": LeadFollowUpServices,
+  "/web-design-packages-sri-lanka": WebDesignPackages,
 };
 
 export function renderMoneyPage(path: string) {

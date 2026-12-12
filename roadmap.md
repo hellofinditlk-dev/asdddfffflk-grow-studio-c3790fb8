@@ -45,3 +45,8 @@
 - [x] SEO Company, SEO Consultant and Local SEO link to the main SEO Services page near the top with "SEO services in Sri Lanka"; all pages stay live
 - [x] Add blog keyword links to Reel Creation, Video Production, Graphic Design and Facebook Ads
 - [ ] Owner: publish, request indexing, then send a 28-day Search Console export in 2–4 weeks
+
+## Website Design Packages page (2026-12-12)
+- [x] New page /web-design-packages-sri-lanka with owner's three packages, custom option, add-ons and FAQs, readable by Google
+- [x] Keyword interlinking: links into the page from web design, web development, e-commerce, UI design, two articles, four blog posts and the footer; links out to matching main pages
+- [x] Starting price on /blog/web-design-sri-lanka aligned to LKR 50,000 (meta description left unchanged)

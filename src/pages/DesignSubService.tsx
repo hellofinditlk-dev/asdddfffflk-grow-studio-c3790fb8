@@ -21,6 +21,7 @@ const DesignSubService = () => {
       {service.intro.slice(0, index)}
       <Link to="/web-design-sri-lanka" className="text-inherit no-underline hover:no-underline">{anchor}</Link>
       {service.intro.slice(index + anchor.length)}
+      {slug === "website-ui-design-sri-lanka" && <> Need the full site built too? See our <Link to="/web-design-packages-sri-lanka" className="text-primary font-semibold hover:underline">web design packages in Sri Lanka</Link>.</>}
     </>
   ) : undefined;
 

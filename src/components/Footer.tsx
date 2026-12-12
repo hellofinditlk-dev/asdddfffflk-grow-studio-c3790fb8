@@ -82,6 +82,7 @@ const Footer = () => (
             <Link to="/outdoor-advertising-sri-lanka" className="hover:text-foreground transition-colors">Outdoor Advertising</Link>
             <Link to="/email-marketing-sri-lanka" className="hover:text-foreground transition-colors">Email Marketing</Link>
             <Link to="/web-development-sri-lanka" className="hover:text-foreground transition-colors">Web Development</Link>
+            <Link to="/web-design-packages-sri-lanka" className="hover:text-foreground transition-colors">Website Packages</Link>
             <Link to="/ecommerce-website-sri-lanka" className="hover:text-foreground transition-colors">Ecommerce Websites</Link>
             <Link to="/photoshoot-sri-lanka" className="hover:text-foreground transition-colors">Photoshoot Services</Link>
             <Link to="/corporate-photography-colombo" className="hover:text-foreground transition-colors">Corporate Photography</Link>

@@ -15,7 +15,7 @@ const BlogPost22 = () => (
           </header>
           <div className="prose prose-sm max-w-none text-muted-foreground leading-relaxed space-y-5">
             <p>Looking for a results-driven <Link to="/" className="text-primary font-semibold hover:underline">digital marketing agency</Link>? This guide explains the strategy that actually moves the needle for Sri Lankan businesses.</p>
-            <p>Technical SEO ensures search engines can crawl, understand, and index a website properly. Without strong technical foundations, even high-quality content may struggle to rank. If you are planning a new site, see our guide to <Link to="/web-design-sri-lanka" className="text-primary font-semibold hover:underline">web design in Sri Lanka</Link>.</p>
+            <p>Technical SEO ensures search engines can crawl, understand, and index a website properly. Without strong technical foundations, even high-quality content may struggle to rank. If you are planning a new site, see our guide to <Link to="/web-design-sri-lanka" className="text-primary font-semibold hover:underline">web design in Sri Lanka</Link> and our <Link to="/web-design-packages-sri-lanka" className="text-primary font-semibold hover:underline">web design packages in Sri Lanka</Link>.</p>
             <p>Key technical SEO factors include website speed, mobile responsiveness, secure HTTPS setup, and proper site structure. These elements improve user experience and search engine performance.</p>
             <p>Another important aspect is crawlability. XML sitemaps, internal linking, and clean URL structures help search engines navigate the website efficiently.</p>
             <p>Fixing broken links, duplicate content, and indexing issues also improves SEO performance.</p>

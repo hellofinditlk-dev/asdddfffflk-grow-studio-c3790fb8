@@ -92,7 +92,7 @@ For Cypher Digital, ask for an itemised quote covering the build fee, recurring 
 
 Yes. Social media brings attention, but your website builds trust, ranks on Google and makes your ads work harder. Many Sri Lankan customers check a business's website before calling, even after finding it on Facebook. If you plan to run ads, a fast landing page usually lowers your cost per lead. See [Google Ads Sri Lanka](/google-ads-sri-lanka) for how websites and ads work together.
 
-For more on planning a website, read our [web design guide](/blog/web-design-sri-lanka).
+For more on planning a website, read our [web design guide](/blog/web-design-sri-lanka). For our own fixed prices, see Cypher Digital's [web design packages in Sri Lanka](/web-design-packages-sri-lanka).
 
 ## Frequently Asked Questions
 

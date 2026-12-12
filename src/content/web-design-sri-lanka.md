@@ -113,7 +113,7 @@ Discuss domain registration, hosting and support when requesting your quote. Con
 Yes. We review your current website, keep what works, and rebuild it to be faster, clearer and better at generating enquiries.
 
 ### What web design packages does Cypher Digital offer in Sri Lanka?
-Cypher Digital offers four website scopes: a Starter business site, a Growing business site, an E-commerce site and a Custom build. Each one is priced from your page count, features and content, and you get a fixed written quote with no hidden costs before work starts. Ask for a quote and we reply within one business hour.
+Cypher Digital offers four website scopes: a Starter business site, a Growing business site, an E-commerce site and a Custom build. Each one is priced from your page count, features and content, and you get a fixed written quote with no hidden costs before work starts. Ask for a quote and we reply within one business hour. For fixed prices on corporate sites, see our [web design packages in Sri Lanka](/web-design-packages-sri-lanka), from LKR 50,000.
 
 ### Can you build an e-commerce website that accepts payments in Sri Lanka?
 Yes. Cypher Digital builds online stores that connect to local payment gateways and delivery options, with WhatsApp ordering buttons and conversion tracking. The site is mobile-first, because most Sri Lankan shoppers browse and buy on their phones.

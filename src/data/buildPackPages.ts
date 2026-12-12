@@ -332,7 +332,7 @@ export const buildPackPages: BuildPackPage[] = [
     "sections": [
       {
         "title": "Web development services",
-        "body": "**Custom website development**\nBusiness websites built around your content and goals, mobile-first and fast-loading. Need the design side too? See our [web design](/web-design-sri-lanka) service.\n\n**Ecommerce development**\nOnline stores with local payment gateways and delivery options. See [ecommerce website development](/ecommerce-website-sri-lanka).\n\n**Integrations**\nWhatsApp, CRM, payment gateways, Google Analytics, Meta Pixel and email tools, connected so every lead is tracked.\n\n**Landing pages**\nHigh-converting pages for ad campaigns. See [landing page design](/landing-page-design-sri-lanka)."
+        "body": "**Custom website development**\nBusiness websites built around your content and goals, mobile-first and fast-loading. Need the design side too? See our [web design](/web-design-sri-lanka) service. For a fixed-price company site, compare our [website design packages](/web-design-packages-sri-lanka).\n\n**Ecommerce development**\nOnline stores with local payment gateways and delivery options. See [ecommerce website development](/ecommerce-website-sri-lanka).\n\n**Integrations**\nWhatsApp, CRM, payment gateways, Google Analytics, Meta Pixel and email tools, connected so every lead is tracked.\n\n**Landing pages**\nHigh-converting pages for ad campaigns. See [landing page design](/landing-page-design-sri-lanka)."
       },
       {
         "title": "Built for marketing from day one",
@@ -415,7 +415,7 @@ export const buildPackPages: BuildPackPage[] = [
       },
       {
         "title": "Launch packages",
-        "body": "- **Growth store.** More products, WhatsApp ordering, email capture and tracking.\n- **Store + Marketing.** Your store plus product photography, Meta and Google Shopping ads, and [email marketing](/email-marketing-sri-lanka) for launch.\n\nEvery package is quoted to your product range and features."
+        "body": "- **Growth store.** More products, WhatsApp ordering, email capture and tracking.\n- **Store + Marketing.** Your store plus product photography, Meta and Google Shopping ads, and [email marketing](/email-marketing-sri-lanka) for launch.\n\nEvery package is quoted to your product range and features. Need a company website without an online store? See our [website design packages](/web-design-packages-sri-lanka)."
       },
       {
         "title": "How we build your store",
@@ -630,6 +630,7 @@ export const buildPackPages: BuildPackPage[] = [
 ];
 export const buildPackLinkedRoutes: string[] = [
   "/seo-services-sri-lanka#pricing",
+  "/web-design-packages-sri-lanka",
   "*",
   "/",
   "/:slug",
