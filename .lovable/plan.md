@@ -27,25 +27,45 @@ These are Semrush estimates, not exact counts. The package keywords are small bu
 3. **Readable by Google and AI tools:** full text, prices and FAQ details are in the page source from first load, like your other money pages.
 4. **Added to the sitemap** so Google can find it.
 
-## Internal links
+## Interlinking map (which page links where, with which keyword)
 
-**From the new page out (keyword as link text):**
-- "web design in Sri Lanka" to the Web Design page
-- "web development in Sri Lanka" to the Web Development page (in the Custom Website part)
-- "e-commerce website" to the E-commerce Website page (online payments mention)
-- "logo design" to the Logo Design page (add-ons)
-- "SEO services in Sri Lanka" to the SEO Services page
-- "web design price in Sri Lanka" to the price guide article
+Rule: each keyword always points to one page only, so Google knows which page to rank.
 
-**Into the new page (one natural sentence each, link text "web design packages in Sri Lanka" or "website design packages"):**
-- Web Design page
-- Web Development page
-- E-commerce Website page
-- Website UI Design page
-- Price guide article (`/blog/web-design-price-sri-lanka`)
-- Web design blog article (`/blog/web-design-sri-lanka`)
-- 3 to 4 other related blog posts that already talk about websites
-- Footer: one "Website Packages" link beside "Web Development"
+| Keyword used as the link text | Always points to |
+|---|---|
+| web design packages in Sri Lanka / website design packages | New packages page |
+| web design in Sri Lanka / website design Sri Lanka | Web Design page |
+| web development in Sri Lanka | Web Development page |
+| e-commerce website in Sri Lanka | E-commerce Website page |
+| web design price in Sri Lanka | Price guide article |
+| logo design in Sri Lanka | Logo Design page |
+| SEO services in Sri Lanka | SEO Services page |
+
+**Links going into the new packages page** (one natural sentence each):
+
+| From this page | Link text |
+|---|---|
+| Web Design page | web design packages in Sri Lanka |
+| Web Development page | website design packages |
+| E-commerce Website page | website design packages |
+| Website UI Design page | web design packages in Sri Lanka |
+| Price guide article (`/blog/web-design-price-sri-lanka`) | web design packages in Sri Lanka |
+| Web design article (`/blog/web-design-sri-lanka`) | website design packages |
+| 3 to 4 related blog posts that already talk about websites | varied: website packages, web design packages |
+| Footer (every page) | Website Packages |
+
+**Links going out of the new packages page:**
+
+| Where on the new page | Link text | Goes to |
+|---|---|---|
+| Opening paragraph | web design in Sri Lanka | Web Design page |
+| Custom Website box | web development in Sri Lanka | Web Development page |
+| Custom Website box (online payments) | e-commerce website in Sri Lanka | E-commerce Website page |
+| Add-ons (logo) | logo design in Sri Lanka | Logo Design page |
+| SEO-ready line | SEO services in Sri Lanka | SEO Services page |
+| FAQ on cost | web design price in Sri Lanka | Price guide article |
+
+How it works for ranking: the big keyword pages (Web Design, Web Development) keep their own keywords and pass visitors ready to buy to the packages page; the packages page links back up to them. Link wording is varied slightly so it reads naturally and is not repeated word-for-word everywhere.
 
 Nothing else on those pages changes: same URLs, titles, Google descriptions, headings and layout.
 
