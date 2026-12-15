@@ -111,8 +111,48 @@ const META_MAP: Record<string, { title: string; description: string; h1: string 
   },
   "/case-studies": {
     title: "Digital Marketing Case Studies in Sri Lanka | Cypher Digital",
-    description: "Digital marketing case studies from Sri Lanka: two SEO growth stories and 10 social media campaigns across hotels, restaurants, retail, education, real estate, healthcare and more. SEO clients Studyway.lk and Findit.lk; campaign client names withheld.",
+    description: "Digital marketing case studies from Sri Lanka: two SEO growth stories and 18 campaign case studies across hotels, restaurants, retail, education, real estate, healthcare and more. SEO clients Studyway.lk and Findit.lk; campaign client names withheld.",
     h1: "Digital marketing case studies from Sri Lanka",
+  },
+  "/case-studies/insurance-lead-generation-campaign-sri-lanka": {
+    title: "An insurance team generates quality leads and nurtures them by email | Case Study",
+    description: "Insurance & finance case study from Sri Lanka: The team relied on personal networks and cold calls. Online enquiries were few, and the ones that came in... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+    h1: "An insurance team generates quality leads and nurtures them by email",
+  },
+  "/case-studies/travel-agency-social-media-email-campaign-sri-lanka": {
+    title: "A travel agency turns holiday dreamers into booked tours | Case Study",
+    description: "Travel agency case study from Sri Lanka: The agency's packages were good but hard to discover. Enquiries came in waves, and there was no way to stay... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+    h1: "A travel agency turns holiday dreamers into booked tours",
+  },
+  "/case-studies/gym-fitness-social-media-campaign-sri-lanka": {
+    title: "A gym fills new memberships and keeps members coming back | Case Study",
+    description: "Fitness & gyms case study from Sri Lanka: New sign-ups came in bursts, and many members stopped attending after a few months. The gym had no regular... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+    h1: "A gym fills new memberships and keeps members coming back",
+  },
+  "/case-studies/electronics-retail-social-email-campaign-sri-lanka": {
+    title: "An electronics retailer drives showroom visits and online orders | Case Study",
+    description: "Electronics retail case study from Sri Lanka: The retailer competed with many sellers on price alone. Promotions were posted on Facebook but reached few... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+    h1: "An electronics retailer drives showroom visits and online orders",
+  },
+  "/case-studies/construction-hardware-digital-campaign-sri-lanka": {
+    title: "A hardware and building supplies business wins more contractor and homeowner orders | Case Study",
+    description: "Construction & hardware case study from Sri Lanka: The business was well known locally but invisible online. Customers further away did not know about its range... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+    h1: "A hardware and building supplies business wins more contractor and homeowner orders",
+  },
+  "/case-studies/wedding-events-social-media-campaign-sri-lanka": {
+    title: "A wedding and events company books its peak seasons early | Case Study",
+    description: "Weddings & events case study from Sri Lanka: The company did beautiful work but relied on word of mouth. Peak dates filled late, and quieter months stayed... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+    h1: "A wedding and events company books its peak seasons early",
+  },
+  "/case-studies/nonprofit-awareness-email-campaign-sri-lanka": {
+    title: "A non-profit builds awareness and a loyal supporter base | Case Study",
+    description: "Non-profit case study from Sri Lanka: The organisation did important work but few people outside its circle knew about it. Supporters gave once and... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+    h1: "A non-profit builds awareness and a loyal supporter base",
+  },
+  "/case-studies/logistics-courier-b2b-campaign-sri-lanka": {
+    title: "A courier and logistics company wins more business customers | Case Study",
+    description: "Logistics & courier case study from Sri Lanka: The company had good island-wide coverage but was seen as just another courier. Online sellers did not... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+    h1: "A courier and logistics company wins more business customers",
   },
   "/case-studies/clinic-social-media-campaign-sri-lanka": {
     title: "A private clinic grows appointments while keeping its message responsible | Case Study",

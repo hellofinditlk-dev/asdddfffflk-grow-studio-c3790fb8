@@ -51,4 +51,5 @@
 - [x] Keyword interlinking: links into the page from web design, web development, e-commerce, UI design, two articles, four blog posts and the footer; links out to matching main pages
 - [x] Starting and Business prices on /blog/web-design-sri-lanka aligned to the packages page, including its description (owner approved)
 - [x] Case studies page at /case-studies from owner file (2026-12-15), footer link, links to money and industry pages; all 12 owner-supplied individual pages at /case-studies/<slug> linked from it.
+- [x] Eight more owner-supplied campaign case studies (2026-12-15): cards on /case-studies (now 18 campaigns) plus their own pages, prerendered and in the sitemap.
 - [x] Name Studyway.lk and Findit.lk on the two SEO case studies as Sri Lanka's number one in their category (owner 2026-12-15)

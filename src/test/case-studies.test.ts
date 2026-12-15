@@ -8,9 +8,9 @@ const app = fs.readFileSync("src/App.tsx", "utf8");
 const industries = fs.readFileSync("src/data/industries.ts", "utf8");
 
 describe("case studies page", () => {
-  it("holds the two SEO stories and ten industry campaigns the owner supplied", () => {
+  it("holds the two SEO stories and eighteen industry campaigns the owner supplied", () => {
     expect(featuredCaseStudies).toHaveLength(2);
-    expect(campaignCaseStudies).toHaveLength(10);
+    expect(campaignCaseStudies).toHaveLength(18);
   });
 
   it("names only the two SEO clients the owner supplied", () => {
@@ -20,7 +20,7 @@ describe("case studies page", () => {
   });
 
   it("gives each supplied case study its own page, linked from the main page", () => {
-    expect(caseStudyPages).toHaveLength(12);
+    expect(caseStudyPages).toHaveLength(20);
     const linked = caseStudies.map(study => study.pagePath).filter(Boolean);
     expect(linked.sort()).toEqual(caseStudyPages.map(page => `/case-studies/${page.slug}`).sort());
   });

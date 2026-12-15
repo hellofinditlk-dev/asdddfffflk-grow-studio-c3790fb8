@@ -42,7 +42,7 @@
    "text": "Keep your page active, trustworthy and ready for people who see your ads and check you out before they buy."
   }
  ],
- "campaignsHeading": "10 social media campaigns across 10 industries",
+ "campaignsHeading": "18 campaign case studies across 18 industries",
  "featuredHeading": "Featured: SEO and growth case studies",
  "campaignsSub": "Meta-led campaigns on Facebook and Instagram, supported by Google Ads and findit.lk category banners where they fit.",
  "faqs": [
@@ -1031,6 +1031,645 @@
    ],
    "takeaway": "The cheapest customer to win is the one who has already bought from you.",
    "industryPath": "/ecommerce-digital-marketing-sri-lanka"
+  },
+  {
+   "id": "case-11",
+   "tag": "Insurance & finance",
+   "no": "11",
+   "title": "An insurance team generates quality leads and nurtures them by email",
+   "featured": false,
+   "chips": [
+    "Meta ads (Facebook & Instagram)",
+    "Google Ads",
+    "Email marketing",
+    "Social media management"
+   ],
+   "paras": [
+    {
+     "heading": "Industry context",
+     "text": "Insurance and finance products in Sri Lanka are often sold through advisors and trust. People research for a long time, compare options and rarely buy on the first contact."
+    },
+    {
+     "heading": "The challenge",
+     "text": "The team relied on personal networks and cold calls. Online enquiries were few, and the ones that came in often went cold before an advisor could follow up."
+    },
+    {
+     "heading": "Our strategy",
+     "text": "We built a lead engine with a follow-up system: simple educational offers to capture interest, then a series of helpful emails that kept the brand in mind until people were ready to talk."
+    }
+   ],
+   "lists": [
+    {
+     "heading": "Channels we used",
+     "ordered": false,
+     "items": [
+      {
+       "label": "Meta ads (Facebook & Instagram)",
+       "text": "Lead-form campaigns offering free guides on life, health and education cover, aimed at young families and professionals."
+      },
+      {
+       "label": "Google Ads",
+       "text": "Search campaigns on insurance plan and policy comparison keywords."
+      },
+      {
+       "label": "Email marketing",
+       "text": "A welcome series explaining types of cover in plain language, followed by regular updates, so leads warmed up before an advisor called."
+      },
+      {
+       "label": "Social media management",
+       "text": "Regular explainer posts that answered common insurance questions."
+      }
+     ]
+    },
+    {
+     "heading": "How we ran it",
+     "ordered": true,
+     "items": [
+      {
+       "text": "Mapped the questions people ask before buying cover"
+      },
+      {
+       "text": "Created guides and lead forms"
+      },
+      {
+       "text": "Built the email welcome series with the advisors"
+      },
+      {
+       "text": "Reviewed lead quality with the team every week"
+      }
+     ]
+    }
+   ],
+   "kpis": [
+    "Leads by product",
+    "Email opens and replies",
+    "Advisor meetings booked"
+   ],
+   "changed": [
+    "Advisors received a steady flow of interested leads instead of relying only on cold calls",
+    "Leads arrived better informed, so conversations started further along",
+    "Email kept the brand in front of people who were not ready to buy straight away"
+   ],
+   "takeaway": "In finance, people buy when they are ready. Email keeps you there until they are.",
+   "industryPath": "/finance-digital-marketing-sri-lanka"
+  },
+  {
+   "id": "case-12",
+   "tag": "Travel agency",
+   "no": "12",
+   "title": "A travel agency turns holiday dreamers into booked tours",
+   "featured": false,
+   "chips": [
+    "Meta ads (Facebook & Instagram)",
+    "Google Ads",
+    "findit.lk banner ads",
+    "Email marketing"
+   ],
+   "paras": [
+    {
+     "heading": "Industry context",
+     "text": "Sri Lankans travel for holidays, pilgrimages and family visits abroad, often planning around school holidays and festive seasons. They compare packages carefully and ask many questions before paying."
+    },
+    {
+     "heading": "The challenge",
+     "text": "The agency's packages were good but hard to discover. Enquiries came in waves, and there was no way to stay in touch with people who asked once and then went quiet."
+    },
+    {
+     "heading": "Our strategy",
+     "text": "We promoted destinations and packages around the times people plan trips, and built an email list so every enquiry became a long-term relationship."
+    }
+   ],
+   "lists": [
+    {
+     "heading": "Channels we used",
+     "ordered": false,
+     "items": [
+      {
+       "label": "Meta ads (Facebook & Instagram)",
+       "text": "Destination reels and package carousels with WhatsApp enquiry buttons, timed to holiday planning seasons."
+      },
+      {
+       "label": "Google Ads",
+       "text": "Search campaigns on tour package and destination keywords."
+      },
+      {
+       "label": "findit.lk banner ads",
+       "text": "A category banner in the travel section plus a main home-page banner for seasonal tour launches."
+      },
+      {
+       "label": "Email marketing",
+       "text": "A monthly newsletter with new packages and early-bird offers sent to past enquirers and travellers."
+      }
+     ]
+    },
+    {
+     "heading": "How we ran it",
+     "ordered": true,
+     "items": [
+      {
+       "text": "Chose the destinations to lead with each season"
+      },
+      {
+       "text": "Built package creative and landing pages"
+      },
+      {
+       "text": "Set up the enquiry list and newsletter"
+      },
+      {
+       "text": "Reviewed bookings by source after each season"
+      }
+     ]
+    }
+   ],
+   "kpis": [
+    "Package enquiries",
+    "Newsletter sign-ups",
+    "Repeat bookings"
+   ],
+   "changed": [
+    "Tour enquiries became more steady across the year",
+    "Past travellers came back to book again after newsletter offers",
+    "The agency became known for specific destinations rather than as a general agent"
+   ],
+   "takeaway": "Travel is planned months ahead. Stay in touch until the moment they book.",
+   "industryPath": "/travel-agency-digital-marketing-sri-lanka"
+  },
+  {
+   "id": "case-13",
+   "tag": "Fitness & gyms",
+   "no": "13",
+   "title": "A gym fills new memberships and keeps members coming back",
+   "featured": false,
+   "chips": [
+    "Meta ads (Facebook & Instagram)",
+    "Google Ads",
+    "Email marketing",
+    "Social media management"
+   ],
+   "paras": [
+    {
+     "heading": "Industry context",
+     "text": "Fitness interest in Sri Lanka spikes in January and before weddings and holidays, then fades. Gyms compete on location, atmosphere and trainers, not just price."
+    },
+    {
+     "heading": "The challenge",
+     "text": "New sign-ups came in bursts, and many members stopped attending after a few months. The gym had no regular way to stay in touch with members or former members."
+    },
+    {
+     "heading": "Our strategy",
+     "text": "We ran membership campaigns around motivation peaks and added a member email programme to keep people engaged and to win back those who drifted away."
+    }
+   ],
+   "lists": [
+    {
+     "heading": "Channels we used",
+     "ordered": false,
+     "items": [
+      {
+       "label": "Meta ads (Facebook & Instagram)",
+       "text": "Transformation-style reels (with member permission), free trial offers and class schedules, aimed at people living and working nearby."
+      },
+      {
+       "label": "Google Ads",
+       "text": "Search campaigns for 'gym near me' and class-type keywords."
+      },
+      {
+       "label": "Email marketing",
+       "text": "Monthly member emails with class updates and tips, plus friendly win-back emails to lapsed members."
+      },
+      {
+       "label": "Social media management",
+       "text": "Daily stories from classes and trainers to show the real atmosphere."
+      }
+     ]
+    },
+    {
+     "heading": "How we ran it",
+     "ordered": true,
+     "items": [
+      {
+       "text": "Mapped yearly motivation peaks"
+      },
+      {
+       "text": "Created free-trial and class offers"
+      },
+      {
+       "text": "Built member and win-back email flows"
+      },
+      {
+       "text": "Reviewed sign-ups and attendance trends monthly"
+      }
+     ]
+    }
+   ],
+   "kpis": [
+    "Trial sign-ups",
+    "New memberships",
+    "Lapsed members who returned"
+   ],
+   "changed": [
+    "New memberships became steadier outside the January rush",
+    "More lapsed members returned after win-back emails",
+    "The gym's page showed a genuine community, which helped new people feel comfortable joining"
+   ],
+   "takeaway": "Getting members is marketing. Keeping them is communication."
+  },
+  {
+   "id": "case-14",
+   "tag": "Electronics retail",
+   "no": "14",
+   "title": "An electronics retailer drives showroom visits and online orders",
+   "featured": false,
+   "chips": [
+    "Meta ads (Facebook & Instagram)",
+    "Google Ads",
+    "findit.lk banner ads",
+    "Email marketing"
+   ],
+   "paras": [
+    {
+     "heading": "Industry context",
+     "text": "Electronics buyers in Sri Lanka compare prices across shops, Facebook pages and marketplaces. Warranty, instalment plans and credit card offers often decide the sale."
+    },
+    {
+     "heading": "The challenge",
+     "text": "The retailer competed with many sellers on price alone. Promotions were posted on Facebook but reached few people, and past customers were never contacted again."
+    },
+    {
+     "heading": "Our strategy",
+     "text": "We focused on trust and timing: highlighting warranty, genuine products and card offers, promoting around key sale periods, and using email to bring past buyers back."
+    }
+   ],
+   "lists": [
+    {
+     "heading": "Channels we used",
+     "ordered": false,
+     "items": [
+      {
+       "label": "Meta ads (Facebook & Instagram)",
+       "text": "Product carousels with prices and instalment details, plus retargeting for people who viewed products online."
+      },
+      {
+       "label": "Google Ads",
+       "text": "Search campaigns on product models and categories such as phones, TVs and appliances."
+      },
+      {
+       "label": "findit.lk banner ads",
+       "text": "A category banner in the electronics section plus a main home-page banner during big sale periods."
+      },
+      {
+       "label": "Email marketing",
+       "text": "Sale announcements and accessory offers sent to past customers who opted in."
+      }
+     ]
+    },
+    {
+     "heading": "How we ran it",
+     "ordered": true,
+     "items": [
+      {
+       "text": "Chose hero products and offers for each season"
+      },
+      {
+       "text": "Built product and offer creative"
+      },
+      {
+       "text": "Set up retargeting and the customer email list"
+      },
+      {
+       "text": "Reviewed results after every sale period"
+      }
+     ]
+    }
+   ],
+   "kpis": [
+    "Showroom visits from ads",
+    "Online orders and enquiries",
+    "Repeat customers from email"
+   ],
+   "changed": [
+    "More shoppers visited the showroom after seeing ads",
+    "Big sale periods drew stronger responses than before",
+    "Past customers began returning for upgrades and accessories"
+   ],
+   "takeaway": "In a price-driven market, trust and timing win the sale."
+  },
+  {
+   "id": "case-15",
+   "tag": "Construction & hardware",
+   "no": "15",
+   "title": "A hardware and building supplies business wins more contractor and homeowner orders",
+   "featured": false,
+   "chips": [
+    "Meta ads (Facebook & Instagram)",
+    "Google Ads",
+    "findit.lk banner ads",
+    "SEO & Google Business Profile"
+   ],
+   "paras": [
+    {
+     "heading": "Industry context",
+     "text": "Building a home is one of the biggest projects for a Sri Lankan family. Homeowners and contractors compare suppliers on price, stock and delivery, often asking for quotes by phone or WhatsApp."
+    },
+    {
+     "heading": "The challenge",
+     "text": "The business was well known locally but invisible online. Customers further away did not know about its range or delivery service."
+    },
+    {
+     "heading": "Our strategy",
+     "text": "We showed the range, stock and delivery reach clearly, and made it easy to request a quote, aiming at both homeowners and contractors."
+    }
+   ],
+   "lists": [
+    {
+     "heading": "Channels we used",
+     "ordered": false,
+     "items": [
+      {
+       "label": "Meta ads (Facebook & Instagram)",
+       "text": "Product range carousels and delivery videos with WhatsApp quote buttons, aimed at homeowners and contractors in the wider area."
+      },
+      {
+       "label": "Google Ads",
+       "text": "Search campaigns on building material and hardware keywords."
+      },
+      {
+       "label": "findit.lk banner ads",
+       "text": "A category banner in the construction and hardware section so people browsing for suppliers saw the business."
+      },
+      {
+       "label": "SEO & Google Business Profile",
+       "text": "An updated Maps profile and product pages for local searches."
+      }
+     ]
+    },
+    {
+     "heading": "How we ran it",
+     "ordered": true,
+     "items": [
+      {
+       "text": "Listed the product groups people search for most"
+      },
+      {
+       "text": "Built quote-focused ads"
+      },
+      {
+       "text": "Updated the Maps profile and product pages"
+      },
+      {
+       "text": "Reviewed quote sources every month"
+      }
+     ]
+    }
+   ],
+   "kpis": [
+    "Quote requests",
+    "Calls from Maps",
+    "New contractor customers"
+   ],
+   "changed": [
+    "Quote requests started coming from a wider area",
+    "Contractors began contacting the business directly online",
+    "More customers found the store on Google Maps"
+   ],
+   "takeaway": "Building customers want stock, price and delivery. Show all three clearly.",
+   "industryPath": "/home-services-construction-digital-marketing-sri-lanka"
+  },
+  {
+   "id": "case-16",
+   "tag": "Weddings & events",
+   "no": "16",
+   "title": "A wedding and events company books its peak seasons early",
+   "featured": false,
+   "chips": [
+    "Meta ads (Facebook & Instagram)",
+    "Google Ads",
+    "findit.lk banner ads",
+    "Social media management"
+   ],
+   "paras": [
+    {
+     "heading": "Industry context",
+     "text": "Weddings in Sri Lanka are planned around auspicious dates and peak seasons. Couples and families find decorators, planners and venues mainly through Facebook, Instagram and recommendations."
+    },
+    {
+     "heading": "The challenge",
+     "text": "The company did beautiful work but relied on word of mouth. Peak dates filled late, and quieter months stayed empty."
+    },
+    {
+     "heading": "Our strategy",
+     "text": "We turned their real event photos and videos into a portfolio-led campaign, reaching engaged couples early in their planning."
+    }
+   ],
+   "lists": [
+    {
+     "heading": "Channels we used",
+     "ordered": false,
+     "items": [
+      {
+       "label": "Meta ads (Facebook & Instagram)",
+       "text": "Event reels and portfolio carousels aimed at engaged couples and families, with Messenger and WhatsApp enquiries."
+      },
+      {
+       "label": "Google Ads",
+       "text": "Search campaigns for wedding planner, decorator and venue keywords."
+      },
+      {
+       "label": "findit.lk banner ads",
+       "text": "A category banner in the weddings and events section ahead of peak season."
+      },
+      {
+       "label": "Social media management",
+       "text": "A regular feed of real events, setups and behind-the-scenes work."
+      }
+     ]
+    },
+    {
+     "heading": "How we ran it",
+     "ordered": true,
+     "items": [
+      {
+       "text": "Collected the best event photos and videos (with permission)"
+      },
+      {
+       "text": "Built portfolio campaigns ahead of peak seasons"
+      },
+      {
+       "text": "Set up fast replies for enquiries"
+      },
+      {
+       "text": "Reviewed bookings by season"
+      }
+     ]
+    }
+   ],
+   "kpis": [
+    "Event enquiries",
+    "Dates booked in advance",
+    "Enquiries for off-peak events"
+   ],
+   "changed": [
+    "Peak-season dates were booked earlier than before",
+    "Enquiries came from couples who had already seen and liked the company's style",
+    "Quieter months picked up with smaller events and engagements"
+   ],
+   "takeaway": "In weddings, your portfolio sells for you. Put it in front of couples early."
+  },
+  {
+   "id": "case-17",
+   "tag": "Non-profit",
+   "no": "17",
+   "title": "A non-profit builds awareness and a loyal supporter base",
+   "featured": false,
+   "chips": [
+    "Meta ads (Facebook & Instagram)",
+    "Email marketing",
+    "Social media management"
+   ],
+   "paras": [
+    {
+     "heading": "Industry context",
+     "text": "Sri Lankans give generously, especially during festivals and in times of need. Supporters want to see where help goes and to hear about the impact of their giving."
+    },
+    {
+     "heading": "The challenge",
+     "text": "The organisation did important work but few people outside its circle knew about it. Supporters gave once and were rarely heard from again."
+    },
+    {
+     "heading": "Our strategy",
+     "text": "We told real stories (with consent) on social media and set up regular email updates so supporters could see the difference they were helping to make."
+    }
+   ],
+   "lists": [
+    {
+     "heading": "Channels we used",
+     "ordered": false,
+     "items": [
+      {
+       "label": "Meta ads (Facebook & Instagram)",
+       "text": "Story-led videos and awareness campaigns, with simple calls to volunteer, share or donate."
+      },
+      {
+       "label": "Email marketing",
+       "text": "Regular updates to supporters showing how their help was used, plus appeals during key campaigns."
+      },
+      {
+       "label": "Social media management",
+       "text": "A steady stream of field updates and volunteer stories."
+      }
+     ]
+    },
+    {
+     "heading": "How we ran it",
+     "ordered": true,
+     "items": [
+      {
+       "text": "Gathered real stories with consent"
+      },
+      {
+       "text": "Built awareness and appeal campaigns"
+      },
+      {
+       "text": "Set up supporter email updates"
+      },
+      {
+       "text": "Reviewed engagement after each appeal"
+      }
+     ]
+    }
+   ],
+   "kpis": [
+    "Reach and shares",
+    "New supporters",
+    "Repeat supporters"
+   ],
+   "changed": [
+    "Many more people learned about the organisation's work",
+    "Supporters stayed involved and gave again during later appeals",
+    "Volunteer interest grew alongside donations"
+   ],
+   "takeaway": "Supporters stay when they see the difference they make."
+  },
+  {
+   "id": "case-18",
+   "tag": "Logistics & courier",
+   "no": "18",
+   "title": "A courier and logistics company wins more business customers",
+   "featured": false,
+   "chips": [
+    "Meta ads (Facebook & Instagram)",
+    "Google Ads",
+    "findit.lk banner ads",
+    "SEO"
+   ],
+   "paras": [
+    {
+     "heading": "Industry context",
+     "text": "Online sellers and small businesses across Sri Lanka need reliable delivery and cash-on-delivery collection. They choose partners based on coverage, speed and how easy the service is to use."
+    },
+    {
+     "heading": "The challenge",
+     "text": "The company had good island-wide coverage but was seen as just another courier. Online sellers did not understand what made it different."
+    },
+    {
+     "heading": "Our strategy",
+     "text": "We focused on the online seller: clear messaging on coverage, cash-on-delivery and support, and campaigns aimed at people running online stores and Facebook shops."
+    }
+   ],
+   "lists": [
+    {
+     "heading": "Channels we used",
+     "ordered": false,
+     "items": [
+      {
+       "label": "Meta ads (Facebook & Instagram)",
+       "text": "Campaigns aimed at online sellers and small business owners, explaining coverage and cash-on-delivery with easy sign-up."
+      },
+      {
+       "label": "Google Ads",
+       "text": "Search campaigns on courier service, delivery and cash-on-delivery keywords."
+      },
+      {
+       "label": "findit.lk banner ads",
+       "text": "A category banner in the business services section to reach companies looking for delivery partners."
+      },
+      {
+       "label": "SEO",
+       "text": "Service and coverage pages built for local delivery searches."
+      }
+     ]
+    },
+    {
+     "heading": "How we ran it",
+     "ordered": true,
+     "items": [
+      {
+       "text": "Interviewed existing business customers"
+      },
+      {
+       "text": "Built seller-focused messaging and pages"
+      },
+      {
+       "text": "Launched campaigns to online sellers"
+      },
+      {
+       "text": "Reviewed sign-ups by channel monthly"
+      }
+     ]
+    }
+   ],
+   "kpis": [
+    "Business sign-ups",
+    "Sales enquiries",
+    "Coverage page visits"
+   ],
+   "changed": [
+    "More online sellers signed up as business customers",
+    "Sales conversations started with sellers who already understood the service",
+    "The brand became better known among online sellers"
+   ],
+   "takeaway": "Speak to the exact customer you want. For couriers, that's the online seller.",
+   "industryPath": "/b2b-digital-marketing-sri-lanka"
   }
  ]
 }
