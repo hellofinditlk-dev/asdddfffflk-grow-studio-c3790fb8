@@ -50,3 +50,4 @@
 - [x] New page /web-design-packages-sri-lanka with owner's three packages, custom option, add-ons and FAQs, readable by Google
 - [x] Keyword interlinking: links into the page from web design, web development, e-commerce, UI design, two articles, four blog posts and the footer; links out to matching main pages
 - [x] Starting and Business prices on /blog/web-design-sri-lanka aligned to the packages page, including its description (owner approved)
+- [x] Case studies page at /case-studies from owner file (2026-12-15), footer link, links to money and industry pages; no separate per-study pages.

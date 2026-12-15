@@ -42,6 +42,7 @@ import LeadGenerationCampaigns from "@/pages/LeadGenerationCampaigns";
 import EventMarketing from "@/pages/EventMarketing";
 import ProductLaunchEvents from "@/pages/ProductLaunchEvents";
 import WebDesignPackages from "@/pages/WebDesignPackages";
+import CaseStudies from "@/pages/CaseStudies";
 
 /** Build-time only: renders existing money pages unchanged so their text is in the initial HTML. */
 export const moneyPageRoutes: Record<string, React.ComponentType> = {
@@ -105,6 +106,7 @@ export const moneyPageRoutes: Record<string, React.ComponentType> = {
   "/call-center-outsourcing-sri-lanka": CallCenterOutsourcing,
   "/lead-follow-up-services-sri-lanka": LeadFollowUpServices,
   "/web-design-packages-sri-lanka": WebDesignPackages,
+  "/case-studies": CaseStudies,
 };
 
 export function renderMoneyPage(path: string) {

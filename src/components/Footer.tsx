@@ -87,6 +87,7 @@ const Footer = () => (
             <Link to="/photoshoot-sri-lanka" className="hover:text-foreground transition-colors">Photoshoot Services</Link>
             <Link to="/corporate-photography-colombo" className="hover:text-foreground transition-colors">Corporate Photography</Link>
             <Link to="/our-work" className="hover:text-foreground transition-colors">Our Work / Portfolio</Link>
+            <Link to="/case-studies" className="hover:text-foreground transition-colors">Case Studies</Link>
 
           </div>
         </div>
