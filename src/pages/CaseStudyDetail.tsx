@@ -3,6 +3,7 @@ import { CheckCircle, MessageCircle } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
 import PageBreadcrumb from "@/components/PageBreadcrumb";
 import NotFound from "@/pages/NotFound";
+import OurWorkSection from "@/components/OurWorkSection";
 import { Button } from "@/components/ui/button";
 import { useWhatsappNumber } from "@/lib/whatsapp";
 import { CASE_STUDIES_PATH, caseStudiesContent } from "@/data/caseStudies";
@@ -132,7 +133,7 @@ export default function CaseStudyDetail() {
         </div>
       </header>
 
-      <div className="container mx-auto px-4 max-w-3xl py-6 pb-14">
+      <div className="container mx-auto px-4 max-w-3xl py-6">
         <article>
           {brand && (
             <section className="mt-6 rounded-lg border border-primary/30 bg-primary/5 p-5" aria-label={`About ${brand.name}`}>
@@ -144,8 +145,12 @@ export default function CaseStudyDetail() {
           )}
           {page.blocks.map((block, index) => <BlockView key={index} block={block as Block} />)}
         </article>
+      </div>
 
-        <section className="mt-14 rounded-lg bg-secondary/60 border border-border p-6 md:p-8">
+      <div className="mt-12"><OurWorkSection service="a digital marketing campaign" /></div>
+
+      <div className="container mx-auto px-4 max-w-3xl pb-14">
+        <section className="mt-12 rounded-lg bg-secondary/60 border border-border p-6 md:p-8">
           <h2 className="font-heading text-2xl font-bold text-foreground mb-2">{caseStudiesContent.ctaHeading}</h2>
           <p className={`${body} mb-6`}>{caseStudiesContent.ctaText}</p>
           <div className="grid sm:grid-cols-2 gap-4 mb-8">
