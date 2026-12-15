@@ -351,6 +351,11 @@
      "type": "related",
      "items": [
       {
+       "tag": "Automotive",
+       "text": "A vehicle service centre keeps its workshop bays busy",
+       "path": "/case-studies/vehicle-service-social-media-campaign-sri-lanka"
+      },
+      {
        "tag": "B2B & manufacturing",
        "text": "A manufacturer opens doors to new trade buyers",
        "path": "/case-studies/manufacturer-b2b-digital-campaign-sri-lanka"
@@ -2450,6 +2455,11 @@
      "type": "related",
      "items": [
       {
+       "tag": "Beauty & wellness",
+       "text": "A salon builds a fully booked calendar for its busiest seasons",
+       "path": "/case-studies/salon-social-media-campaign-sri-lanka"
+      },
+      {
        "tag": "E-commerce",
        "text": "An online store grows repeat orders and a more loyal customer base",
        "path": "/case-studies/ecommerce-social-media-campaign-sri-lanka"
@@ -3106,6 +3116,11 @@
        "path": "/case-studies/clinic-social-media-campaign-sri-lanka"
       },
       {
+       "tag": "Automotive",
+       "text": "A vehicle service centre keeps its workshop bays busy",
+       "path": "/case-studies/vehicle-service-social-media-campaign-sri-lanka"
+      },
+      {
        "tag": "Education SEO",
        "text": "Building one of Sri Lanka's go-to education portals through SEO",
        "path": "/case-studies/education-portal-seo-case-study-sri-lanka"
@@ -3458,6 +3473,714 @@
        "tag": "Education",
        "text": "A training institute fills new course intakes without last-minute panic",
        "path": "/case-studies/education-institute-social-media-campaign-sri-lanka"
+      },
+      {
+       "tag": "Education SEO",
+       "text": "Building one of Sri Lanka's go-to education portals through SEO",
+       "path": "/case-studies/education-portal-seo-case-study-sri-lanka"
+      }
+     ]
+    }
+   ],
+   "waText": "Hi, I read your case study and want to discuss a campaign"
+  },
+  {
+   "slug": "salon-social-media-campaign-sri-lanka",
+   "title": "A salon builds a fully booked calendar for its busiest seasons | Case Study",
+   "description": "Beauty & wellness case study from Sri Lanka: The salon had talented staff but uneven bookings. Bridal and festive seasons were hectic, quieter months were... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+   "tag": "Beauty & wellness",
+   "h1": "A salon builds a fully booked calendar for its busiest seasons",
+   "lede": "A social media campaign case study from Sri Lanka. We showcased the team's real work and created packages for each season, from bridal and party looks to everyday treatments, so there was always a reason to book.",
+   "note": "Client name withheld for confidentiality.",
+   "chips": [
+    "Meta ads (Facebook & Instagram)",
+    "Google Ads",
+    "findit.lk banner ads",
+    "Social media management"
+   ],
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "The market"
+    },
+    {
+     "type": "p",
+     "content": [
+      {
+       "text": "Beauty services are chosen visually. Clients look at real work, compare packages and book through WhatsApp or Messenger, with bridal and festive seasons driving demand."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "The challenge"
+    },
+    {
+     "type": "p",
+     "content": [
+      {
+       "text": "The salon had talented staff but uneven bookings. Bridal and festive seasons were hectic, quieter months were thin, and most promotion was word of mouth."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Our strategy"
+    },
+    {
+     "type": "p",
+     "content": [
+      {
+       "text": "We showcased the team's real work and created packages for each season, from bridal and party looks to everyday treatments, so there was always a reason to book. Alongside the social campaign, "
+      },
+      {
+       "text": "Google search campaigns",
+       "path": "/google-ads-sri-lanka"
+      },
+      {
+       "text": " caught people who were already searching."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Social media management vs social media campaigns"
+    },
+    {
+     "type": "p",
+     "content": [
+      {
+       "text": "Many businesses ask us what the difference is. This project used both, and each had its own job."
+      }
+     ]
+    },
+    {
+     "type": "vs",
+     "cols": [
+      {
+       "label": "Ongoing, every month",
+       "title": "Social media management",
+       "text": "We look after your page: a monthly content calendar, branded posts and reels, captions, replies and a consistent look.",
+       "items": [
+        "A consistent feed of work, client-approved photos and offers that keeps the page fresh."
+       ],
+       "link": {
+        "text": "Learn about Sri Lanka social media page management",
+        "path": "/social-media-management-sri-lanka"
+       },
+       "campaign": false
+      },
+      {
+       "label": "Goal-based, for a set period",
+       "title": "Social media campaigns",
+       "text": "Paid Facebook and Instagram ads built around one goal, such as bookings, leads, sales or a launch, with targeting, creative and tracking.",
+       "items": [
+        "Reels of transformations and package offers, aimed at women nearby, with booking through WhatsApp and Messenger."
+       ],
+       "link": {
+        "text": "Explore paid social media campaigns",
+        "path": "/social-media-campaigns-sri-lanka"
+       },
+       "campaign": true
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Who we targeted"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "check": false,
+     "items": [
+      [
+       {
+        "text": "Women nearby interested in beauty and self-care"
+       }
+      ],
+      [
+       {
+        "text": "Brides-to-be and families planning weddings"
+       }
+      ],
+      [
+       {
+        "text": "Past clients, for seasonal offers"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "The creative we used"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "check": false,
+     "items": [
+      [
+       {
+        "text": "Transformation reels showing real work (with client permission)"
+       }
+      ],
+      [
+       {
+        "text": "Seasonal package posts"
+       }
+      ],
+      [
+       {
+        "text": "Bridal booking ads timed ahead of wedding season"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Supporting channels"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "check": false,
+     "items": [
+      [
+       {
+        "text": "Google Ads:",
+        "bold": true
+       },
+       {
+        "text": " Search campaigns for salon, bridal and treatment keywords in the salon's area."
+       }
+      ],
+      [
+       {
+        "text": "findit.lk banner ads:",
+        "bold": true
+       },
+       {
+        "text": " A category banner in the beauty and salons section with seasonal packages, plus a main home-page banner ahead of the wedding season."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "How we ran it"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "check": false,
+     "items": [
+      [
+       {
+        "text": "Collected the team's best work (with client permission)"
+       }
+      ],
+      [
+       {
+        "text": "Built season-specific packages"
+       }
+      ],
+      [
+       {
+        "text": "Launched booking-focused campaigns"
+       }
+      ],
+      [
+       {
+        "text": "Kept the calendar of offers ahead of each busy season"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "What we tracked"
+    },
+    {
+     "type": "kpis",
+     "items": [
+      "Bookings by month",
+      "Early bridal reservations",
+      "New clients from social"
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "What changed"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "check": true,
+     "items": [
+      [
+       {
+        "text": "Bookings became more evenly spread across the year"
+       }
+      ],
+      [
+       {
+        "text": "Bridal and festive slots were reserved earlier than before"
+       }
+      ],
+      [
+       {
+        "text": "The salon's page became its strongest source of new clients"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "What made it work"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "check": true,
+     "items": [
+      [
+       {
+        "text": "Showing the team's real work"
+       }
+      ],
+      [
+       {
+        "text": "Selling packages for each season"
+       }
+      ],
+      [
+       {
+        "text": "Making booking effortless"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "takeaway",
+     "text": "In beauty, your work is your ad. Show it often, and make booking effortless."
+    },
+    {
+     "type": "h2",
+     "text": "Questions businesses ask us"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "q": "Do social media ads work for beauty & wellness businesses in Sri Lanka?",
+       "a": "Yes, when they are planned around a clear goal. For beauty & wellness businesses, Facebook and Instagram are where many customers first discover options, so a focused campaign with the right offer and fast replies can bring steady enquiries."
+      },
+      {
+       "q": "Should I choose social media management or a social media campaign?",
+       "a": "Management keeps your page active every month with posts and replies. A campaign is paid advertising built around one goal, such as bookings or leads. Many businesses use both: management builds trust, and campaigns bring new customers."
+      },
+      {
+       "q": "Can you combine Facebook ads with Google Ads and findit.lk banners?",
+       "a": "Yes. Facebook and Instagram reach people while they scroll, Google Ads reaches people already searching, and findit.lk category banners reach people browsing a specific category. We plan them together and track enquiries from each."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Services used in this project"
+    },
+    {
+     "type": "links",
+     "items": [
+      {
+       "text": "Social media campaigns in Sri Lanka",
+       "path": "/social-media-campaigns-sri-lanka"
+      },
+      {
+       "text": "Social media management in sri lanka",
+       "path": "/social-media-management-sri-lanka"
+      },
+      {
+       "text": "Google search campaigns",
+       "path": "/google-ads-sri-lanka"
+      },
+      {
+       "text": "SEO in Sri Lanka",
+       "path": "/seo-services-sri-lanka"
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "More case studies"
+    },
+    {
+     "type": "related",
+     "items": [
+      {
+       "tag": "E-commerce",
+       "text": "An online store grows repeat orders and a more loyal customer base",
+       "path": "/case-studies/ecommerce-social-media-campaign-sri-lanka"
+      },
+      {
+       "tag": "Hotels & tourism",
+       "text": "A boutique south-coast hotel fills its quiet season with direct bookings",
+       "path": "/case-studies/hotel-social-media-campaign-sri-lanka"
+      },
+      {
+       "tag": "Education SEO",
+       "text": "Building one of Sri Lanka's go-to education portals through SEO",
+       "path": "/case-studies/education-portal-seo-case-study-sri-lanka"
+      }
+     ]
+    }
+   ],
+   "waText": "Hi, I read your case study and want to discuss a campaign"
+  },
+  {
+   "slug": "vehicle-service-social-media-campaign-sri-lanka",
+   "title": "A vehicle service centre keeps its workshop bays busy | Case Study",
+   "description": "Automotive case study from Sri Lanka: The service centre depended on repeat customers and walk-ins. Competitors nearby were more visible online,... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+   "tag": "Automotive",
+   "h1": "A vehicle service centre keeps its workshop bays busy",
+   "lede": "A social media campaign case study from Sri Lanka. We put the workshop in front of drivers at the moment they needed a service, and built reminders so past customers came back on time.",
+   "note": "Client name withheld for confidentiality.",
+   "chips": [
+    "Meta ads (Facebook & Instagram)",
+    "Google Ads",
+    "findit.lk banner ads",
+    "Social media management"
+   ],
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "The market"
+    },
+    {
+     "type": "p",
+     "content": [
+      {
+       "text": "Vehicle owners usually pick a workshop when something is due or goes wrong. They search nearby, compare a few options and choose the one that looks reliable and easy to book."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "The challenge"
+    },
+    {
+     "type": "p",
+     "content": [
+      {
+       "text": "The service centre depended on repeat customers and walk-ins. Competitors nearby were more visible online, and new customers did not know the workshop existed."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Our strategy"
+    },
+    {
+     "type": "p",
+     "content": [
+      {
+       "text": "We put the workshop in front of drivers at the moment they needed a service, and built reminders so past customers came back on time. Alongside the social campaign, "
+      },
+      {
+       "text": "Google Ads management in Sri Lanka",
+       "path": "/google-ads-sri-lanka"
+      },
+      {
+       "text": " caught people who were already searching."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Social media management vs social media campaigns"
+    },
+    {
+     "type": "p",
+     "content": [
+      {
+       "text": "Many businesses ask us what the difference is. This project used both, and each had its own job."
+      }
+     ]
+    },
+    {
+     "type": "vs",
+     "cols": [
+      {
+       "label": "Ongoing, every month",
+       "title": "Social media management",
+       "text": "We look after your page: a monthly content calendar, branded posts and reels, captions, replies and a consistent look.",
+       "items": [
+        "Practical car-care tips that keep the brand top of mind between visits."
+       ],
+       "link": {
+        "text": "Learn about social media management services",
+        "path": "/social-media-management-sri-lanka"
+       },
+       "campaign": false
+      },
+      {
+       "label": "Goal-based, for a set period",
+       "title": "Social media campaigns",
+       "text": "Paid Facebook and Instagram ads built around one goal, such as bookings, leads, sales or a launch, with targeting, creative and tracking.",
+       "items": [
+        "Seasonal service offers, before-and-after detailing videos and booking via WhatsApp, aimed at vehicle owners nearby."
+       ],
+       "link": {
+        "text": "Explore Facebook and Instagram ad campaigns",
+        "path": "/social-media-campaigns-sri-lanka"
+       },
+       "campaign": true
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Who we targeted"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "check": false,
+     "items": [
+      [
+       {
+        "text": "Car, van and motorbike owners near the workshop"
+       }
+      ],
+      [
+       {
+        "text": "People searching for servicing or repairs"
+       }
+      ],
+      [
+       {
+        "text": "Past customers due for their next service"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "The creative we used"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "check": false,
+     "items": [
+      [
+       {
+        "text": "Before-and-after detailing videos"
+       }
+      ],
+      [
+       {
+        "text": "Seasonal service offer posts"
+       }
+      ],
+      [
+       {
+        "text": "Car-care tip videos to keep the brand top of mind"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Supporting channels"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "check": false,
+     "items": [
+      [
+       {
+        "text": "Google Ads:",
+        "bold": true
+       },
+       {
+        "text": " Search campaigns on vehicle service, repair and specific brand keywords around the workshop's area."
+       }
+      ],
+      [
+       {
+        "text": "findit.lk banner ads:",
+        "bold": true
+       },
+       {
+        "text": " A category banner in the vehicles and automotive section with service offers, plus a main home-page banner before the festive travel season."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "How we ran it"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "check": false,
+     "items": [
+      [
+       {
+        "text": "Checked how the workshop appeared on Google, Maps and findit.lk"
+       }
+      ],
+      [
+       {
+        "text": "Created seasonal service offers"
+       }
+      ],
+      [
+       {
+        "text": "Ran search and local social ads around the workshop"
+       }
+      ],
+      [
+       {
+        "text": "Set up reminder posts and offers for returning customers"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "What we tracked"
+    },
+    {
+     "type": "kpis",
+     "items": [
+      "Bookings by weekday",
+      "First-time customers",
+      "Returning customers"
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "What changed"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "check": true,
+     "items": [
+      [
+       {
+        "text": "Workshop bookings became more consistent through the week"
+       }
+      ],
+      [
+       {
+        "text": "Many first-time customers came in after finding the centre online"
+       }
+      ],
+      [
+       {
+        "text": "Past customers returned for services more regularly"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "What made it work"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "check": true,
+     "items": [
+      [
+       {
+        "text": "Showing up when drivers need a service"
+       }
+      ],
+      [
+       {
+        "text": "Reminding past customers on time"
+       }
+      ],
+      [
+       {
+        "text": "Using real workshop videos instead of stock images"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "takeaway",
+     "text": "Be visible at the moment of need, and remind people before they forget."
+    },
+    {
+     "type": "h2",
+     "text": "Questions businesses ask us"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "q": "Do social media ads work for automotive businesses in Sri Lanka?",
+       "a": "Yes, when they are planned around a clear goal. For automotive businesses, Facebook and Instagram are where many customers first discover options, so a focused campaign with the right offer and fast replies can bring steady enquiries."
+      },
+      {
+       "q": "Should I choose social media management or a social media campaign?",
+       "a": "Management keeps your page active every month with posts and replies. A campaign is paid advertising built around one goal, such as bookings or leads. Many businesses use both: management builds trust, and campaigns bring new customers."
+      },
+      {
+       "q": "Can you combine Facebook ads with Google Ads and findit.lk banners?",
+       "a": "Yes. Facebook and Instagram reach people while they scroll, Google Ads reaches people already searching, and findit.lk category banners reach people browsing a specific category. We plan them together and track enquiries from each."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Services used in this project"
+    },
+    {
+     "type": "links",
+     "items": [
+      {
+       "text": "Paid social media campaigns",
+       "path": "/social-media-campaigns-sri-lanka"
+      },
+      {
+       "text": "Sri lanka social media page management",
+       "path": "/social-media-management-sri-lanka"
+      },
+      {
+       "text": "Google Ads management in Sri Lanka",
+       "path": "/google-ads-sri-lanka"
+      },
+      {
+       "text": "SEO services in Sri Lanka",
+       "path": "/seo-services-sri-lanka"
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "More case studies"
+    },
+    {
+     "type": "related",
+     "items": [
+      {
+       "tag": "B2B & manufacturing",
+       "text": "A manufacturer opens doors to new trade buyers",
+       "path": "/case-studies/manufacturer-b2b-digital-campaign-sri-lanka"
+      },
+      {
+       "tag": "Beauty & wellness",
+       "text": "A salon builds a fully booked calendar for its busiest seasons",
+       "path": "/case-studies/salon-social-media-campaign-sri-lanka"
       },
       {
        "tag": "Education SEO",

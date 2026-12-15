@@ -55,6 +55,8 @@ export const caseStudyPageSlugs: Record<string, string | undefined> = {
   "case-4": "education-institute-social-media-campaign-sri-lanka",
   "case-5": "real-estate-social-media-campaign-sri-lanka",
   "case-6": "clinic-social-media-campaign-sri-lanka",
+  "case-7": "vehicle-service-social-media-campaign-sri-lanka",
+  "case-9": "salon-social-media-campaign-sri-lanka",
   "case-8": "manufacturer-b2b-digital-campaign-sri-lanka",
   "case-10": "ecommerce-social-media-campaign-sri-lanka",
 };

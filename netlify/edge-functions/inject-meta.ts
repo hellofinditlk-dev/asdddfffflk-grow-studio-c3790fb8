@@ -164,6 +164,16 @@ const META_MAP: Record<string, { title: string; description: string; h1: string 
     description: "Restaurants & cafés case study from Sri Lanka: Weekends were full, but weeknights were slow. The restaurant had a loyal following yet no reliable way to... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
     h1: "A Colombo restaurant turns social buzz into busy weeknights",
   },
+  "/case-studies/vehicle-service-social-media-campaign-sri-lanka": {
+    title: "A vehicle service centre keeps its workshop bays busy | Case Study",
+    description: "Automotive case study from Sri Lanka: The service centre depended on repeat customers and walk-ins. Competitors nearby were more visible online,... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+    h1: "A vehicle service centre keeps its workshop bays busy",
+  },
+  "/case-studies/salon-social-media-campaign-sri-lanka": {
+    title: "A salon builds a fully booked calendar for its busiest seasons | Case Study",
+    description: "Beauty & wellness case study from Sri Lanka: The salon had talented staff but uneven bookings. Bridal and festive seasons were hectic, quieter months were... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+    h1: "A salon builds a fully booked calendar for its busiest seasons",
+  },
   "/web-design-packages-sri-lanka": {
     title: "Website Design Packages in Sri Lanka from LKR 50,000 | Cypher Digital",
     description: "Affordable business website design packages in Sri Lanka from LKR 50,000. 5 to 12 page corporate websites, mobile-ready, SEO-ready, free hosting and .lk domain help. By Cypher Digital, Colombo.",

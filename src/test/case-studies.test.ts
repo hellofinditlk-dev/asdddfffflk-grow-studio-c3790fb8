@@ -17,7 +17,7 @@ describe("case studies page", () => {
   });
 
   it("gives each supplied case study its own page, linked from the main page", () => {
-    expect(caseStudyPages).toHaveLength(10);
+    expect(caseStudyPages).toHaveLength(12);
     const linked = caseStudies.map(study => study.pagePath).filter(Boolean);
     expect(linked.sort()).toEqual(caseStudyPages.map(page => `/case-studies/${page.slug}`).sort());
   });
