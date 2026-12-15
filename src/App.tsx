@@ -277,6 +277,7 @@ const SocialMediaCampaigns = lazy(() => import("./pages/SocialMediaCampaigns"));
 const SocialMediaPackages = lazy(() => import("./pages/SocialMediaPackages"));
 const WebDesignPackages = lazy(() => import("./pages/WebDesignPackages"));
 const CaseStudies = lazy(() => import("./pages/CaseStudies"));
+const CaseStudyDetail = lazy(() => import("./pages/CaseStudyDetail"));
 const SocialMediaStrategy = lazy(() => import("./pages/SocialMediaStrategy"));
 const SocialMediaContentCreation = lazy(() => import("./pages/SocialMediaContentCreation"));
 const SocialMediaLeadGeneration = lazy(() => import("./pages/SocialMediaLeadGeneration"));
@@ -355,6 +356,7 @@ const AppContent = () => {
               <Route path="/web-design-sri-lanka" element={<NewSeoPage11 />} />
               <Route path="/web-design-packages-sri-lanka" element={<WebDesignPackages />} />
               <Route path="/case-studies" element={<CaseStudies />} />
+              <Route path="/case-studies/:slug" element={<CaseStudyDetail />} />
               <Route path="/blog/newspaper-advertising-rates-sri-lanka" element={<BatchTwoArticle12 />} />
               <Route path="/blog/ads-support-sri-lanka" element={<BatchTwoArticle13 />} />
               <Route path="/blog/meta-ads-payment-sri-lanka" element={<BatchTwoArticle14 />} />

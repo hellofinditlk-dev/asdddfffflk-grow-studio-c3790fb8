@@ -43,6 +43,8 @@ import EventMarketing from "@/pages/EventMarketing";
 import ProductLaunchEvents from "@/pages/ProductLaunchEvents";
 import WebDesignPackages from "@/pages/WebDesignPackages";
 import CaseStudies from "@/pages/CaseStudies";
+import CaseStudyDetail from "@/pages/CaseStudyDetail";
+import { caseStudyPages } from "@/data/caseStudyPages";
 
 /** Build-time only: renders existing money pages unchanged so their text is in the initial HTML. */
 export const moneyPageRoutes: Record<string, React.ComponentType> = {
@@ -107,6 +109,7 @@ export const moneyPageRoutes: Record<string, React.ComponentType> = {
   "/lead-follow-up-services-sri-lanka": LeadFollowUpServices,
   "/web-design-packages-sri-lanka": WebDesignPackages,
   "/case-studies": CaseStudies,
+  ...Object.fromEntries(caseStudyPages.map(page => [`/case-studies/${page.slug}`, CaseStudyDetail])),
 };
 
 export function renderMoneyPage(path: string) {
@@ -114,7 +117,7 @@ export function renderMoneyPage(path: string) {
   if (!Page) throw new Error(`Unknown money page ${path}`);
   return renderToString(
     <QueryClientProvider client={new QueryClient()}>
-      <StaticRouter location={path}><Routes><Route path={Page === IndustryPage ? "/:slug" : path} element={<Page />} /></Routes></StaticRouter>
+      <StaticRouter location={path}><Routes><Route path={Page === IndustryPage ? "/:slug" : Page === CaseStudyDetail ? "/case-studies/:slug" : path} element={<Page />} /></Routes></StaticRouter>
     </QueryClientProvider>,
   );
 }

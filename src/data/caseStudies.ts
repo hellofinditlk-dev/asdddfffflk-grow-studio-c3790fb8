@@ -45,6 +45,20 @@ const serviceLinks: Record<string, CaseLink> = {
   "case-10": facebookAds,
 };
 
+/** Hub study id → its own full page; studies without an owner-supplied page have none. */
+export const caseStudyPageSlugs: Record<string, string | undefined> = {
+  "featured-1": "education-portal-seo-case-study-sri-lanka",
+  "featured-2": "offers-directory-brand-seo-case-study-sri-lanka",
+  "case-1": "hotel-social-media-campaign-sri-lanka",
+  "case-2": "restaurant-social-media-campaign-sri-lanka",
+  "case-3": "fashion-brand-social-media-campaign-sri-lanka",
+  "case-4": "education-institute-social-media-campaign-sri-lanka",
+  "case-5": "real-estate-social-media-campaign-sri-lanka",
+  "case-6": "clinic-social-media-campaign-sri-lanka",
+  "case-8": "manufacturer-b2b-digital-campaign-sri-lanka",
+  "case-10": "ecommerce-social-media-campaign-sri-lanka",
+};
+
 export const channelLinks: Record<string, CaseLink | undefined> = {
   "Meta ads (Facebook & Instagram)": facebookAds,
   "Google Ads": googleAds,
@@ -54,6 +68,7 @@ export const channelLinks: Record<string, CaseLink | undefined> = {
 
 export const caseStudies = content.cases.map(study => ({
   ...study,
+  pagePath: caseStudyPageSlugs[study.id] ? `${CASE_STUDIES_PATH}/${caseStudyPageSlugs[study.id]}` : undefined,
   links: [
     serviceLinks[study.id],
     ...(study.industryPath ? [{ label: industryLabels[study.industryPath], path: study.industryPath }] : []),
@@ -78,7 +93,7 @@ export const caseStudiesSchemas = [
       itemListElement: caseStudies.map((study, index) => ({
         "@type": "ListItem",
         position: index + 1,
-        url: `${BASE}${CASE_STUDIES_PATH}#${study.id}`,
+        url: caseStudyPageSlugs[study.id] ? `${BASE}${CASE_STUDIES_PATH}/${caseStudyPageSlugs[study.id]}` : `${BASE}${CASE_STUDIES_PATH}#${study.id}`,
         name: study.title,
       })),
     },

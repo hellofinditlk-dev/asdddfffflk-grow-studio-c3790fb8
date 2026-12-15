@@ -44,7 +44,8 @@ function StudyFooter({ study }: { study: Study }) {
   return (
     <>
       <p className="mt-5 rounded-lg bg-primary/5 border border-primary/20 p-4 text-sm text-foreground"><strong>Takeaway:</strong> {study.takeaway}</p>
-      <p className={`${body} mt-4`}>
+      {study.pagePath && <p className="mt-4 text-sm"><Link to={study.pagePath} className={link}>Read the full case study →</Link></p>}
+      <p className={`${body} mt-3`}>
         Related services:{" "}
         {study.links.map((item, index) => (
           <span key={item.path}>{index > 0 && " · "}<Link to={item.path} className={link}>{item.label}</Link></span>

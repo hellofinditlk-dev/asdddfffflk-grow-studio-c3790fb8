@@ -45,4 +45,4 @@
 - Prerender existing money pages by rendering their unchanged React components at build time (scripts/money-pages-prerender.ts, src/ssr/moneyPages.tsx); add routes there plus a 200! rewrite pair, so crawlers read full text without new page templates.
 - Preserve the legacy signature logo path through a dedicated asset-pointer-backed Vite compatibility plugin that emits a static PNG; sent emails must not depend on changing header image hashes.
 - Keep website package facts in `src/data/webDesignPackages.ts` with their own page; inbound links are scoped.
-- Keep case studies in `src/data/caseStudies*` on one `/case-studies` page; link existing routes only.
+- Keep case studies in `src/data/caseStud*`; detail pages only from owner files; link existing routes only.

@@ -114,6 +114,56 @@ const META_MAP: Record<string, { title: string; description: string; h1: string 
     description: "Digital marketing case studies from Sri Lanka: two SEO growth stories and 10 social media campaigns across hotels, restaurants, retail, education, real estate, healthcare and more. Client names withheld.",
     h1: "Digital marketing case studies from Sri Lanka",
   },
+  "/case-studies/clinic-social-media-campaign-sri-lanka": {
+    title: "A private clinic grows appointments while keeping its message responsible | Case Study",
+    description: "Healthcare case study from Sri Lanka: The clinic wanted more patients for routine and specialist services, but healthcare advertising needs care:... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+    h1: "A private clinic grows appointments while keeping its message responsible",
+  },
+  "/case-studies/ecommerce-social-media-campaign-sri-lanka": {
+    title: "An online store grows repeat orders and a more loyal customer base | Case Study",
+    description: "E-commerce case study from Sri Lanka: The store could get first orders but struggled to bring customers back. Ad costs kept rising, and the... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+    h1: "An online store grows repeat orders and a more loyal customer base",
+  },
+  "/case-studies/education-institute-social-media-campaign-sri-lanka": {
+    title: "A training institute fills new course intakes without last-minute panic | Case Study",
+    description: "Education case study from Sri Lanka: Each intake was a scramble. Most students came from word of mouth, and the institute had no clear picture of... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+    h1: "A training institute fills new course intakes without last-minute panic",
+  },
+  "/case-studies/education-portal-seo-case-study-sri-lanka": {
+    title: "Building one of Sri Lanka's go-to education portals through SEO | SEO Case Study",
+    description: "Education SEO case study from Sri Lanka: A national education platform that helps students find courses, degrees, diplomas, intakes, study-abroad options and... How Cypher Digital used SEO and social media to grow it.",
+    h1: "Building one of Sri Lanka's go-to education portals through SEO",
+  },
+  "/case-studies/fashion-brand-social-media-campaign-sri-lanka": {
+    title: "A clothing brand builds steady online sales beyond the festive rush | Case Study",
+    description: "Retail & fashion case study from Sri Lanka: Sales spiked around Avurudu and December, then dropped off. Ads were being boosted from the page without... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+    h1: "A clothing brand builds steady online sales beyond the festive rush",
+  },
+  "/case-studies/hotel-social-media-campaign-sri-lanka": {
+    title: "A boutique south-coast hotel fills its quiet season with direct bookings | Case Study",
+    description: "Hotels & tourism case study from Sri Lanka: The hotel relied heavily on booking platforms and their commissions. Outside peak season, rooms sat empty,... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+    h1: "A boutique south-coast hotel fills its quiet season with direct bookings",
+  },
+  "/case-studies/manufacturer-b2b-digital-campaign-sri-lanka": {
+    title: "A manufacturer opens doors to new trade buyers | Case Study",
+    description: "B2B & manufacturing case study from Sri Lanka: The company sold mainly through long-standing relationships and sales visits. It had a basic website and... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+    h1: "A manufacturer opens doors to new trade buyers",
+  },
+  "/case-studies/offers-directory-brand-seo-case-study-sri-lanka": {
+    title: "Growing a national offers and business discovery brand | SEO Case Study",
+    description: "Brand & SEO growth case study from Sri Lanka: A Sri Lankan platform for daily offers and promotions, a business directory, jobs, events, classifieds, verified... How Cypher Digital used SEO and social media to grow it.",
+    h1: "Growing a national offers and business discovery brand",
+  },
+  "/case-studies/real-estate-social-media-campaign-sri-lanka": {
+    title: "A property developer attracts better-qualified buyer enquiries | Case Study",
+    description: "Real estate case study from Sri Lanka: The sales team was flooded with enquiries from people who were not ready, or not able, to buy. Time went into... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+    h1: "A property developer attracts better-qualified buyer enquiries",
+  },
+  "/case-studies/restaurant-social-media-campaign-sri-lanka": {
+    title: "A Colombo restaurant turns social buzz into busy weeknights | Case Study",
+    description: "Restaurants & cafés case study from Sri Lanka: Weekends were full, but weeknights were slow. The restaurant had a loyal following yet no reliable way to... How Cypher Digital used social media campaigns, Google Ads and findit.lk banners.",
+    h1: "A Colombo restaurant turns social buzz into busy weeknights",
+  },
   "/web-design-packages-sri-lanka": {
     title: "Website Design Packages in Sri Lanka from LKR 50,000 | Cypher Digital",
     description: "Affordable business website design packages in Sri Lanka from LKR 50,000. 5 to 12 page corporate websites, mobile-ready, SEO-ready, free hosting and .lk domain help. By Cypher Digital, Colombo.",
