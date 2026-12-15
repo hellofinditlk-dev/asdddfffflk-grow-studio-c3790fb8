@@ -111,7 +111,7 @@ const META_MAP: Record<string, { title: string; description: string; h1: string 
   },
   "/case-studies": {
     title: "Digital Marketing Case Studies in Sri Lanka | Cypher Digital",
-    description: "Digital marketing case studies from Sri Lanka: two SEO growth stories and 10 social media campaigns across hotels, restaurants, retail, education, real estate, healthcare and more. Client names withheld.",
+    description: "Digital marketing case studies from Sri Lanka: two SEO growth stories and 10 social media campaigns across hotels, restaurants, retail, education, real estate, healthcare and more. SEO clients Studyway.lk and Findit.lk; campaign client names withheld.",
     h1: "Digital marketing case studies from Sri Lanka",
   },
   "/case-studies/clinic-social-media-campaign-sri-lanka": {

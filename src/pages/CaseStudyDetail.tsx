@@ -6,6 +6,7 @@ import NotFound from "@/pages/NotFound";
 import { Button } from "@/components/ui/button";
 import { useWhatsappNumber } from "@/lib/whatsapp";
 import { CASE_STUDIES_PATH, caseStudiesContent } from "@/data/caseStudies";
+import { caseStudyBrands } from "@/data/caseStudyBrands";
 import { caseStudyPagePath, caseStudyPageSchemas, findCaseStudyPage } from "@/data/caseStudyPages";
 
 const link = "text-primary font-semibold hover:underline";
@@ -100,6 +101,7 @@ export default function CaseStudyDetail() {
   const number = useWhatsappNumber();
   const page = findCaseStudyPage(slug);
   if (!page) return <NotFound />;
+  const brand = caseStudyBrands[page.slug];
   const whatsapp = `https://wa.me/${number}?text=${encodeURIComponent(page.waText)}`;
 
   return (
@@ -115,7 +117,13 @@ export default function CaseStudyDetail() {
           <span className="inline-block rounded-full bg-primary/20 text-xs font-semibold px-3 py-1 mb-4">{page.tag}</span>
           <h1 className="font-heading text-3xl md:text-4xl font-extrabold mb-4 leading-tight">{page.h1}</h1>
           <p className="text-lg opacity-70 leading-relaxed mb-3">{page.lede}</p>
-          <p className="text-sm opacity-60">{page.note}</p>
+          {brand ? (
+            <p className="text-sm">
+              <span className="opacity-60">Client: </span>
+              <a href={brand.url} target="_blank" rel="noopener" className="font-semibold text-primary hover:underline">{brand.name}</a>
+              <span className="opacity-60"> · {brand.standing}</span>
+            </p>
+          ) : <p className="text-sm opacity-60">{page.note}</p>}
           {page.chips.length > 0 && (
             <ul className="flex flex-wrap gap-2 mt-5">
               {page.chips.map(chip => <li key={chip} className="rounded-full border border-background/30 text-xs px-3 py-1">{chip}</li>)}
@@ -126,6 +134,14 @@ export default function CaseStudyDetail() {
 
       <div className="container mx-auto px-4 max-w-3xl py-6 pb-14">
         <article>
+          {brand && (
+            <section className="mt-6 rounded-lg border border-primary/30 bg-primary/5 p-5" aria-label={`About ${brand.name}`}>
+              <p className="text-xs font-semibold uppercase tracking-wide text-primary mb-1">The brand</p>
+              <h2 className="font-heading text-xl font-bold text-foreground mb-2">About {brand.name}</h2>
+              <p className={`${body} mb-2`}>{brand.about}</p>
+              <p className="text-sm"><a href={brand.url} target="_blank" rel="noopener" className={link}>Visit {brand.name}</a> →</p>
+            </section>
+          )}
           {page.blocks.map((block, index) => <BlockView key={index} block={block as Block} />)}
         </article>
 

@@ -1,5 +1,6 @@
 import content from "./caseStudyPagesContent.json";
 import { CASE_STUDIES_PATH } from "./caseStudies";
+import { caseStudyBrands } from "./caseStudyBrands";
 
 const BASE = "https://cypherdigital.lk";
 
@@ -13,11 +14,13 @@ export const findCaseStudyPage = (slug?: string) => caseStudyPages.find(page => 
 export function caseStudyPageSchemas(page: CaseStudyPage) {
   const url = `${BASE}${caseStudyPagePath(page.slug)}`;
   const org = { "@type": "Organization", name: "Cypher Digital", url: `${BASE}/` };
+  const brand = caseStudyBrands[page.slug];
   const faqs = page.blocks.flatMap(block => (block.type === "faq" ? (block.items as { q: string; a: string }[]) : []));
   return [
     {
       "@context": "https://schema.org", "@type": "Article", "@id": `${url}#article`, headline: page.h1, description: page.description,
       about: page.tag, url, mainEntityOfPage: url, author: org, publisher: org, inLanguage: "en-LK",
+      ...(brand ? { mentions: { "@type": "Organization", name: brand.name, url: brand.url } } : {}),
     },
     {
       "@context": "https://schema.org", "@type": "BreadcrumbList",

@@ -1,11 +1,12 @@
 import content from "./caseStudiesContent.json";
+import { caseStudyBrands } from "./caseStudyBrands";
 
 export const CASE_STUDIES_PATH = "/case-studies";
 const BASE = "https://cypherdigital.lk";
 
 export const caseStudiesMeta = {
   title: "Digital Marketing Case Studies in Sri Lanka | Cypher Digital",
-  description: "Digital marketing case studies from Sri Lanka: two SEO growth stories and 10 social media campaigns across hotels, restaurants, retail, education, real estate, healthcare and more. Client names withheld.",
+  description: "Digital marketing case studies from Sri Lanka: two SEO growth stories and 10 social media campaigns across hotels, restaurants, retail, education, real estate, healthcare and more. SEO clients Studyway.lk and Findit.lk; campaign client names withheld.",
   h1: content.h1,
 };
 
@@ -70,6 +71,7 @@ export const channelLinks: Record<string, CaseLink | undefined> = {
 
 export const caseStudies = content.cases.map(study => ({
   ...study,
+  brand: caseStudyPageSlugs[study.id] ? caseStudyBrands[caseStudyPageSlugs[study.id]!] : undefined,
   pagePath: caseStudyPageSlugs[study.id] ? `${CASE_STUDIES_PATH}/${caseStudyPageSlugs[study.id]}` : undefined,
   links: [
     serviceLinks[study.id],

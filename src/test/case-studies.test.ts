@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import { caseStudyPages } from "@/data/caseStudyPages";
+import { caseStudyBrands } from "@/data/caseStudyBrands";
 import { caseStudies, featuredCaseStudies, campaignCaseStudies, caseStudiesContent } from "@/data/caseStudies";
 
 const app = fs.readFileSync("src/App.tsx", "utf8");
@@ -12,8 +13,10 @@ describe("case studies page", () => {
     expect(campaignCaseStudies).toHaveLength(10);
   });
 
-  it("keeps client names withheld", () => {
-    expect(caseStudiesContent.note).toBe("Client names withheld for confidentiality.");
+  it("names only the two SEO clients the owner supplied", () => {
+    expect(caseStudiesContent.note).toContain("Campaign client names withheld");
+    expect(Object.values(caseStudyBrands).map(brand => brand.name)).toEqual(["Studyway.lk", "Findit.lk"]);
+    expect(caseStudies.filter(study => study.brand).map(study => study.id)).toEqual(["featured-1", "featured-2"]);
   });
 
   it("gives each supplied case study its own page, linked from the main page", () => {

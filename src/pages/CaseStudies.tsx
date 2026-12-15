@@ -63,6 +63,13 @@ function StudyHead({ study }: { study: Study }) {
         <span className="text-xs font-semibold text-muted-foreground">{study.no}</span>
       </div>
       <h3 className="font-heading text-xl font-bold text-foreground leading-snug">{study.title}</h3>
+      {study.brand && (
+        <p className="mt-2 text-sm text-foreground">
+          <strong>Client:</strong>{" "}
+          <a href={study.brand.url} target="_blank" rel="noopener" className={link}>{study.brand.name}</a>
+          <span className="text-muted-foreground"> · {study.brand.standing}</span>
+        </p>
+      )}
     </>
   );
 }
