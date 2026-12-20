@@ -1,4 +1,10 @@
 # Roadmap
+## Strengthen the main SEO page without merging URLs (2026-12-20)
+- [x] Review all four pages and preserve existing specialist-to-main links, metadata, sitemap and hosting rules
+- [x] Add managed SEO versus consulting guidance and missing FAQs, using confirmed shared prices
+- [x] Verify actual initial HTML renderer, unique FAQ schema, unchanged metadata and desktop/mobile behaviour; all 703 existing tests passed
+- [ ] Owner: publish and request indexing for SEO Services, then compare matching 28-day query-level periods
+
 ## SEO audit fixes (order 1,2,3,4,6,5,7)
 - [x] 1. One client count (50+), reel price LKR 30,000, remove "#1 Rated"/"+340%" on key pages
 - [x] 1. Street address — owner chose not to show it (2026-12-06)

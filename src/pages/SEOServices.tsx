@@ -5,7 +5,7 @@ import SEOHead from "@/components/SEOHead";
 import InquiryForm from "@/components/InquiryForm";
 import RelatedPosts from "@/components/RelatedPosts";
 import AIVisibilityHighlightCard from "@/components/AIVisibilityHighlightCard";
-import { seoServicesStartingRate } from "@/data/seoServicesPricing";
+import { seoServicesStartingRate, seoAeoPackages, formatSeoPackagePrice } from "@/data/seoServicesPricing";
 import SeoAeoPackages from "@/components/SeoAeoPackages";
 import { useEffect } from "react";
 import {
@@ -86,6 +86,9 @@ const baseFaqs = [
   { q: "How much does SEO cost in Sri Lanka?", a: "Our SEO packages start from LKR 25,000/month, making professional SEO accessible for small businesses. Unlike paid ads where you pay per click, SEO traffic is free once you rank. The cost depends on competition, number of keywords, and scope of work needed." },
   { q: "Can SEO increase sales?", a: "Yes — significantly. SEO drives high-intent organic traffic from users actively searching for your products or services. This traffic has much higher conversion rates than social media or display advertising because users are already in a buying mindset. Businesses that invest in SEO consistently see increased leads and revenue." },
   { q: "What is the best SEO company in Sri Lanka?", a: "Cypher Digital is a leading SEO company in Sri Lanka providing comprehensive search engine optimization services including keyword research, on-page optimization, technical SEO, content marketing, link building, and local SEO — all designed to improve rankings, drive organic traffic, and generate consistent leads for businesses across all industries." },
+  { q: "Can an SEO consultant guide my existing developer and content writer?", a: "Yes. You can keep your existing developer and writer while Cypher Digital provides a prioritised SEO plan, technical tasks and content guidance. We can review their changes before and after launch. Agree who implements each task in your scope so recommendations do not stay in a report." },
+  { q: "How much does ongoing SEO and AEO consultation cost?", a: `SEO and AEO consultation starts from ${formatSeoPackagePrice(seoAeoPackages[0].amount)}/month. Standalone link building also starts from ${formatSeoPackagePrice(seoAeoPackages[1].amount)}/month. The combined consultation and link-building option starts from ${formatSeoPackagePrice(seoAeoPackages[2].amount)}/month for six months, with one monthly starting price for both together. General SEO services still start from ${formatSeoPackagePrice(seoServicesStartingRate.amount)}/month. Confirm the deliverables in your quote; these are different options, not fees to add together.` },
+  { q: "How should SEO be organised for a business with multiple branches?", a: "Review each branch's Google Business Profile and keep its services, hours and contact details accurate. Give genuine branches useful, distinct location content rather than copying the same page for every city. Track calls, website clicks and enquiries by location where tracking is available. The scope depends on the real branches and areas your business serves." },
 ];
 const faqs = [...baseFaqs, ...getAiSearchFaqs("/seo-services-sri-lanka")];
 
@@ -104,6 +107,7 @@ const tocItems = [
   { id: "seo-services", label: "Our SEO Services" },
   { id: "whats-included", label: "What's Included" },
   { id: "process", label: "Our SEO Process" },
+  { id: "seo-company-consultant", label: "Managed SEO or Consulting?" },
   { id: "local-seo", label: "Local SEO in Sri Lanka" },
   { id: "seo-vs-ads", label: "SEO vs Paid Advertising" },
   { id: "advanced-seo", label: "Advanced SEO Strategies" },
@@ -419,6 +423,31 @@ const SEOServices = () => {
         </div>
       </section>
 
+      {/* Choosing an engagement: specialist details remain on their own pages. */}
+      <section id="seo-company-consultant" className="py-16 bg-background scroll-mt-20" aria-labelledby="seo-support-heading">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            <h2 id="seo-support-heading" className="font-heading text-2xl md:text-3xl font-bold text-foreground mb-4 text-center">SEO Company or SEO Consultant in Sri Lanka: Which Support Do You Need?</h2>
+            <p className="text-muted-foreground leading-relaxed mb-8">The right choice depends on who will carry out the work. Managed SEO brings research, website improvements, content and reporting into one agreed plan. Consulting gives your existing team direction and a review of the changes they make. Start with your business goals and responsibilities, rather than choosing only by a package name.</p>
+            <div className="grid md:grid-cols-2 gap-6">
+              <div className="bg-card border border-border rounded-xl p-6">
+                <h3 className="font-heading text-lg font-bold text-foreground mb-3">Managed SEO company services</h3>
+                <p className="text-sm text-muted-foreground leading-relaxed mb-4">Choose managed support when you need a partner to coordinate ongoing SEO rather than handing a report to someone else. We connect priority searches to your service pages, identify technical obstacles, improve useful content and review progress. Local visibility and AI search readiness can be included in the agreed scope where relevant to your business.</p>
+                <p className="text-sm text-muted-foreground leading-relaxed mb-4">Before starting, clarify which pages come first, who approves content and which changes your developer needs to make. A useful monthly review explains both the work completed and what Search Console shows for relevant searches. Recorded enquiries and your feedback on their quality help decide the next priorities; rankings alone are not proof of sales.</p>
+                <p className="text-sm text-muted-foreground leading-relaxed">Explore our <Link to="/seo-company-sri-lanka" className="text-primary underline underline-offset-4">SEO company in Sri Lanka</Link> guide for the managed-service scope and questions to ask when comparing proposals.</p>
+              </div>
+              <div className="bg-card border border-border rounded-xl p-6">
+                <h3 className="font-heading text-lg font-bold text-foreground mb-3">SEO consultant support for your team</h3>
+                <p className="text-sm text-muted-foreground leading-relaxed mb-4">Choose consultation when you already have a developer or content writer but need help deciding what matters most. We review your website, customer searches and available performance data, then turn the findings into prioritised technical tasks, a keyword-to-page plan and guidance your team can implement.</p>
+                <p className="text-sm text-muted-foreground leading-relaxed mb-4">Agree who makes each change and how it will be reviewed. Your team can implement the recommendations, ask for clarification and have changes checked before and after they go live. A consultation does not require replacing your existing developer, and it does not promise a particular Google position or an AI mention.</p>
+                <p className="text-sm text-muted-foreground leading-relaxed">Read about working with an <Link to="/seo-consultant-sri-lanka" className="text-primary underline underline-offset-4">SEO consultant in Sri Lanka</Link> for advice, implementation support and the consulting process.</p>
+              </div>
+            </div>
+            <p className="text-sm text-muted-foreground leading-relaxed mt-6">Not sure which approach fits? Share your website, priority services and who currently manages the content and technical work. Compare the existing <a href="#pricing" className="text-primary underline underline-offset-4">SEO and AEO starting packages</a> below, then agree a scope before committing. Starting prices do not specify a fixed quantity of articles, keywords or backlinks.</p>
+          </div>
+        </div>
+      </section>
+
       {/* Local SEO */}
       <section id="local-seo" className="py-16 bg-secondary scroll-mt-20">
         <div className="container mx-auto px-4">
@@ -444,6 +473,15 @@ const SEOServices = () => {
           </div>
         </div>
       </section>
+
+      {/* Practical local guidance supplements, rather than repeats, the existing service cards. */}
+      <div className="bg-secondary pb-12">
+        <div className="container mx-auto px-4 max-w-4xl">
+          <h3 className="font-heading text-lg font-bold text-foreground mb-3">A practical local SEO starting checklist</h3>
+          <p className="text-sm text-muted-foreground leading-relaxed mb-4">Check that your Google Business Profile uses an accurate primary category and current services and opening hours. Ask actual customers for honest reviews rather than buying or writing them. For multiple branches, review each genuine location separately and give customers useful branch-specific information instead of duplicating the same city page. Track calls, website clicks and enquiries where available so local visibility can be reviewed alongside customer actions.</p>
+          <p className="text-sm text-muted-foreground leading-relaxed">Our dedicated <Link to="/local-seo-services-sri-lanka" className="text-primary underline underline-offset-4">local SEO services in Sri Lanka</Link> guide covers Google Business Profile checks, multiple locations and local reporting in more detail.</p>
+        </div>
+      </div>
 
       {/* SEO vs Paid Ads */}
       <section id="seo-vs-ads" className="py-16 bg-background scroll-mt-20">
