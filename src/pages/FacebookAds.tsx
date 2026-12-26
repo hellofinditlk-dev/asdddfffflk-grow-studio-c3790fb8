@@ -245,6 +245,9 @@ const FacebookAds = () => {
             <p className="text-muted-foreground leading-relaxed">
               <strong className="text-foreground">Facebook marketing</strong> is the practice of promoting a business, product, or service through Facebook's advertising platform (Meta Ads Manager). It includes paid advertising (Facebook Ads and Instagram Ads), organic content posting, audience engagement, and retargeting strategies. Facebook marketing allows businesses in Sri Lanka to reach millions of potential customers with precision targeting based on demographics, interests, behaviors, and location — making it one of the most cost-effective digital marketing channels available.
             </p>
+            <p className="text-muted-foreground leading-relaxed mt-4">
+              Need regular posts and page management alongside paid ads? Compare our <Link to="/social-media-marketing-packages-sri-lanka" className="text-primary font-semibold hover:underline">social media packages in Sri Lanka</Link> for published monthly inclusions, with ad spend quoted separately.
+            </p>
           </div>
         </div>
       </section>

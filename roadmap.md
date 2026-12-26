@@ -65,3 +65,8 @@
 - [x] Sections reordered (services, packages, process, proof early), repeated exact phrase made natural, case study links block added
 - [x] Early keyword links from small-business page and two blog posts; other competing pages already linked early
 - [ ] Owner: publish, request indexing, backlinks, Google reviews; send 28-day export in 3-4 weeks
+
+## Social media packages internal links (2026-12-26)
+- [x] Add natural main-body links from Instagram, TikTok, Facebook Ads, Reel Creation and two relevant articles; strengthen the existing Social Media Management anchor
+- [x] Verify all seven links by clicking through in the running app; URLs and metadata preserved, build OK
+- [ ] Owner: publish the internal-link changes

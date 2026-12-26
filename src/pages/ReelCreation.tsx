@@ -272,7 +272,7 @@ const ReelCreation = () => (
             Rates are based on format, so you know exactly what you pay before you book. Reels also plug straight into our{" "}
             <Link to="/social-media-management-sri-lanka" className="text-primary font-semibold hover:underline">social media management</Link>,{" "}
             <Link to="/instagram-marketing-sri-lanka" className="text-primary font-semibold hover:underline">Instagram marketing</Link> and{" "}
-            <Link to="/tiktok-marketing-sri-lanka" className="text-primary font-semibold hover:underline">TikTok marketing</Link> plans.
+            <Link to="/tiktok-marketing-sri-lanka" className="text-primary font-semibold hover:underline">TikTok marketing</Link> plans. Compare our <Link to="/social-media-marketing-packages-sri-lanka" className="text-primary font-semibold hover:underline">social media packages in Sri Lanka</Link> to see how reels fit into ongoing monthly content.
           </p>
 
         </div>
