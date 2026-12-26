@@ -1,4 +1,5 @@
 import { getAiSearchFaqs } from "@/data/aiSearchFaqs";
+import { campaignCaseStudies } from "@/data/caseStudies";
 import ExtraReachBadge, { WebAdsFeatureLine, webAdsFeatureText } from "@/components/ExtraReachBadge";
 import OurWorkSection from "@/components/OurWorkSection";
 import PayOnlyForBoostBanner from "@/components/PayOnlyForBoostBanner";
@@ -110,19 +111,32 @@ const allServices = [
 
 const tocItems = [
   { id: "what-is", label: "What is Social Media Marketing?" },
-  { id: "why-important", label: "Why It's Important in Sri Lanka" },
-  { id: "platforms", label: "Top Platforms" },
   { id: "services", label: "Our Services" },
+  { id: "pricing", label: "Pricing & Packages" },
   { id: "whats-included", label: "What's Included" },
   { id: "process", label: "Our Process" },
+  { id: "why-important", label: "Why It's Important in Sri Lanka" },
+  { id: "results", label: "Case Studies" },
+  { id: "platforms", label: "Top Platforms" },
   { id: "content-strategy", label: "Content Strategy" },
   { id: "advertising-strategy", label: "Advertising Strategy" },
   { id: "industry-strategies", label: "Industry-Specific Strategies" },
   { id: "influencer", label: "Influencer Marketing" },
   { id: "advanced", label: "Advanced Strategies" },
-  { id: "pricing", label: "Pricing & Packages" },
   { id: "faqs", label: "FAQs" },
 ];
+
+const socialCaseStudySlugs = [
+  "restaurant-social-media-campaign-sri-lanka",
+  "fashion-brand-social-media-campaign-sri-lanka",
+  "salon-social-media-campaign-sri-lanka",
+  "gym-fitness-social-media-campaign-sri-lanka",
+  "vehicle-service-social-media-campaign-sri-lanka",
+  "wedding-events-social-media-campaign-sri-lanka",
+];
+const socialCaseStudies = socialCaseStudySlugs
+  .map((slug) => campaignCaseStudies.find((study) => study.pagePath === `/case-studies/${slug}`))
+  .filter((study): study is NonNullable<typeof study> => Boolean(study));
 
 const SocialMediaManagement = () => {
   const whatsappNumber = useWhatsappNumber();
@@ -246,7 +260,7 @@ const SocialMediaManagement = () => {
               Social Media Marketing Sri Lanka – Expert <span className="text-[hsl(25,95%,53%)]">Social Media Management</span> Services
             </h1>
             <p className="text-lg text-white/60 leading-relaxed mb-8 max-w-2xl mx-auto">
-              Cypher Digital is a leading <strong className="text-white/80">Social Media Marketing Sri Lanka</strong> agency — delivering data-driven Social Media Marketing Sri Lanka campaigns, expert social media management, creative content and powerful Social Media Marketing Sri Lanka strategies that generate real leads, real followers and real revenue for businesses across Colombo, Kandy, Galle and beyond.
+              Cypher Digital is a leading <strong className="text-white/80">social media marketing agency in Sri Lanka</strong> — delivering data-driven campaigns, expert social media management, creative content and powerful strategies that generate real leads, real followers and real revenue for businesses across Colombo, Kandy, Galle and beyond.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Button asChild size="lg" className="bg-primary text-primary-foreground font-semibold hover:bg-primary/90 transition-colors text-sm px-7 h-12 rounded-xl">
@@ -281,16 +295,43 @@ const SocialMediaManagement = () => {
         </div>
       </section>
 
+      {/* Snippet Bait + TOC */}
+      <section className="py-16 lg:py-20" id="what-is">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            {/* Definition Box - Featured Snippet Target */}
+            <div className="bg-primary/5 border-l-4 border-primary rounded-r-xl p-6 mb-12">
+              <h2 className="font-heading text-xl font-extrabold mb-3">What Is Social Media Marketing?</h2>
+              <p className="text-sm text-muted-foreground leading-relaxed">
+                <strong>Social media marketing in Sri Lanka</strong> is the end-to-end service of promoting your business on Facebook, Instagram, TikTok and LinkedIn — including strategy, graphic & video creation, scheduling, community engagement, inbox management, paid social media advertising and monthly performance reporting. Cypher Digital is a social media marketing agency combining social media management and paid social media marketing to help Sri Lankan SMEs grow leads, followers and revenue.
+              </p>
+            </div>
+
+            {/* Table of Contents */}
+            <div className="bg-card border border-border rounded-xl p-6">
+              <h3 className="font-heading text-sm font-bold mb-4">On this page</h3>
+              <div className="grid sm:grid-cols-2 gap-1">
+                {tocItems.map((item) => (
+                  <a key={item.id} href={`#${item.id}`} className="text-xs text-muted-foreground hover:text-primary transition-colors py-1">
+                    → {item.label}
+                  </a>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Why Social Media Marketing Sri Lanka */}
       <section className="py-16 lg:py-20">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
-            <h2 className="font-heading text-2xl md:text-3xl font-extrabold mb-6">Why Social Media Marketing Sri Lanka is the Fastest Way to Grow Your Business</h2>
+            <h2 className="font-heading text-2xl md:text-3xl font-extrabold mb-6">Why Social Media Marketing Is the Fastest Way to Grow a Business in Sri Lanka</h2>
             <p className="text-sm text-muted-foreground leading-relaxed mb-4">
               Social media marketing in Sri Lanka has transformed from occasional posting into the most powerful tool Sri Lankan businesses have for building brand awareness, generating qualified leads, and converting followers into paying customers. With over 8.4 million active social media users in Sri Lanka spending an average of 2 hours 45 minutes daily on Facebook, Instagram, and TikTok, businesses that invest in professional social media marketing Sri Lanka consistently outperform those that don't.
             </p>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              At Cypher Digital, our social media marketing services in Sri Lanka go far beyond posting content. We develop data-driven strategies, create platform-native content, manage your community, and run targeted paid campaigns — giving your business a complete social media marketing Sri Lanka solution with clear monthly reporting.
+              At Cypher Digital, our social media marketing services in Sri Lanka go far beyond posting content. We develop data-driven strategies, create platform-native content, manage your community, and run targeted paid campaigns — giving your business a complete social media marketing solution with clear monthly reporting.
             </p>
           </div>
         </div>
@@ -351,38 +392,241 @@ const SocialMediaManagement = () => {
         </div>
       </section>
 
-      {/* Snippet Bait + TOC */}
-      <section className="py-16 lg:py-20" id="what-is">
+      {/* Our Services */}
+      <section className="py-16 lg:py-20" id="services">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
-            {/* Definition Box - Featured Snippet Target */}
-            <div className="bg-primary/5 border-l-4 border-primary rounded-r-xl p-6 mb-12">
-              <h2 className="font-heading text-xl font-extrabold mb-3">What is Social Media Marketing Sri Lanka?</h2>
-              <p className="text-sm text-muted-foreground leading-relaxed">
-                <strong>Social Media Marketing Sri Lanka</strong> is the end-to-end service of promoting your business on Facebook, Instagram, TikTok and LinkedIn — including Social Media Marketing Sri Lanka strategy, graphic & video creation, scheduling, community engagement, inbox management, paid social media advertising and monthly performance reporting. Cypher Digital is a leading Social Media Marketing Sri Lanka agency combining social media management and paid social media marketing to help Sri Lankan SMEs grow leads, followers and revenue.
+            <div className="text-center mb-12">
+              <p className="text-xs font-semibold uppercase tracking-widest text-primary mb-4">What We Offer</p>
+              <h2 className="font-heading text-2xl md:text-3xl font-extrabold">Social Media Management &amp; Marketing Services We Offer in Sri Lanka</h2>
+            </div>
+            <div className="space-y-5">
+              {[
+                { icon: <Target className="w-5 h-5" />, title: "Social Media Strategy Development", desc: "We create a tailored social media strategy based on your industry, target audience, and business goals. Every campaign starts with research, competitor analysis, and clear KPIs." },
+                { icon: <Layers className="w-5 h-5" />, title: "Content Creation & Management", desc: "Our creative team designs and produces posts, Reels, Stories, carousels, and videos that resonate with your audience and reflect your brand identity." },
+                { icon: <Megaphone className="w-5 h-5" />, title: "Social Media Advertising", desc: "We run high-performance paid campaigns on Facebook Ads, Instagram Ads, and TikTok Ads to drive traffic, generate leads, and increase sales." },
+                { icon: <MessageCircle className="w-5 h-5" />, title: "Community Management", desc: "We handle comments, direct messages, and customer queries professionally — building trust and keeping your audience engaged around the clock." },
+                { icon: <BarChart3 className="w-5 h-5" />, title: "Analytics & Reporting", desc: "We track engagement, reach, conversions, and ROI with detailed monthly performance reports so you always know what's working." },
+              ].map((service, i) => (
+                <div key={i} className="bg-card border border-border rounded-xl p-6 flex items-start gap-4 hover:border-primary/20 transition-colors">
+                  <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary shrink-0">{service.icon}</div>
+                  <div>
+                    <h3 className="font-heading text-sm font-bold mb-1">{service.title}</h3>
+                    <p className="text-xs text-muted-foreground leading-relaxed">{service.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Pricing */}
+      <section className="py-20 lg:py-28 bg-secondary" id="pricing">
+        <div className="container mx-auto px-4">
+          <div className="max-w-5xl mx-auto">
+            <div className="text-center mb-12">
+              <p className="text-xs font-semibold uppercase tracking-widest text-primary mb-4">Pricing</p>
+              <h2 className="font-heading text-2xl md:text-3xl font-extrabold">Social Media Marketing Packages in Sri Lanka — Transparent Pricing, No Lock-in Contracts</h2>
+              <p className="text-sm text-muted-foreground mt-3 max-w-2xl mx-auto">Transparent pricing with no lock-in contracts. Choose a plan that fits your business — and upgrade anytime as you grow.</p>
+              <p className="text-sm text-muted-foreground mt-4 max-w-3xl mx-auto leading-relaxed">
+                Our social media marketing packages in Sri Lanka are built for businesses at every stage of growth. Whether you're a small business needing a professional online presence or an established brand ready to scale with video content and paid advertising, there's a social media marketing package for you — with clear pricing, no hidden fees, and no annual contracts. Every package includes content strategy, custom graphic design, post scheduling, community management, and a detailed monthly analytics report.
               </p>
             </div>
 
-            {/* Table of Contents */}
-            <div className="bg-card border border-border rounded-xl p-6">
-              <h3 className="font-heading text-sm font-bold mb-4">📋 Table of Contents</h3>
-              <div className="grid sm:grid-cols-2 gap-1">
-                {tocItems.map((item) => (
-                  <a key={item.id} href={`#${item.id}`} className="text-xs text-muted-foreground hover:text-primary transition-colors py-1">
-                    → {item.label}
-                  </a>
+            <ExtraReachBadge />
+            <PayOnlyForBoostBanner />
+
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">
+              {[
+                { name: "Basic", price: "LKR 85,000", posts: "12 Posts / Month", desc: "Facebook & Instagram — Perfect for small businesses getting started", features: ["12 Social Media Posts","3 Reel Creations (stock footage, 45 sec)","Special Day Post Creation","Facebook Cover Image Creation","Cross-posting on TikTok","Web Ads Publishing (Findit.lk / StudyWay.lk)","Story Post Sharing","Reports Sharing"], featured: false, msg: "Hi%2C%20I%20am%20interested%20in%20the%20Basic%20package%20(LKR%2085%2C000)" },
+                { name: "Silver", price: "LKR 100,000", posts: "15 Posts / Month", desc: "Facebook & Instagram — For growing brands that want real content", features: ["15 Social Media Posts","3 Reel Creations (4-hr location shoot, editing, posting, 45 sec)","Special Day Post Creation","Facebook Cover Image Creation","TikTok Reels Cross-Posting","Web Ads Publishing (Findit.lk / StudyWay.lk)","One Email Campaign — 350,000 Corporate Database","Story Post Sharing","Report Sharing"], featured: true, msg: "Hi%2C%20I%20am%20interested%20in%20the%20Silver%20package%20(LKR%20100%2C000)" },
+                { name: "Gold", price: "LKR 150,000", posts: "20 Posts / Month", desc: "Facebook, Instagram & LinkedIn — Full-service for serious growth", features: ["20 Social Media Posts","3 Reel Creations (4-hr location shoot, editing, posting, 45 sec)","Special Day Post Creation","Facebook Cover Image Creation","Cross-posting on LinkedIn","TikTok Reels Cross-Posting","Web Ads Publishing (Findit.lk / StudyWay.lk)","Two Email Campaigns — 350,000 Corporate Database","Story Post Sharing","Report Sharing"], featured: false, msg: "Hi%2C%20I%20am%20interested%20in%20the%20Gold%20package%20(LKR%20150%2C000)" },
+                { name: "Platinum", price: "LKR 250,000", posts: "Unlimited Posts / Month", desc: "Facebook, Instagram, LinkedIn & TikTok — Full-scale management", features: ["Unlimited Social Media Posts","8 Reel Creations (8-hr location shoot, editing, posting, 45 sec)","Special Day Post Creation","Facebook Cover Image Creation","Cross-posting on Meta and LinkedIn","TikTok Reels Cross-Posting + Strategy","Web Ads Publishing (Findit.lk / StudyWay.lk)","Four Email Campaigns — 350,000 Corporate Database","Story Post Sharing","Report Sharing"], featured: false, msg: "Hi%2C%20I%20am%20interested%20in%20the%20Platinum%20package%20(LKR%20250%2C000)" },
+              ].map((pkg, i) => (
+                <div key={i} className={`relative bg-card border rounded-2xl p-6 flex flex-col ${pkg.featured ? "border-[hsl(25,95%,53%)] shadow-card lg:scale-[1.02]" : "border-border"}`}>
+                  {pkg.featured && (
+                    <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-[hsl(25,95%,53%)] text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full whitespace-nowrap">Most Popular</span>
+                  )}
+                  <h3 className="font-heading text-xl font-extrabold mb-1">{pkg.name}</h3>
+                  <p className="font-heading text-2xl font-extrabold text-foreground mb-1">{pkg.price}<span className="text-xs font-semibold text-muted-foreground">/month</span></p>
+                  <p className="text-sm font-semibold text-primary mb-1">{pkg.posts}</p>
+                  <p className="text-xs text-muted-foreground mb-5">{pkg.desc}</p>
+                  <ul className="space-y-2 mb-6 flex-1">
+                    {pkg.features.map((f, j) => (
+                      <li key={j} className={`flex items-start gap-2 text-xs ${f === webAdsFeatureText ? "bg-primary/10 border border-primary/25 rounded-lg p-2 -mx-1 font-semibold" : ""}`}>
+                        <CheckCircle className="w-3.5 h-3.5 text-primary mt-0.5 shrink-0" />
+                        <span>{f === webAdsFeatureText ? <WebAdsFeatureLine /> : f}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <Button asChild className={`w-full font-semibold rounded-xl h-11 ${pkg.featured ? "bg-[hsl(25,95%,53%)] !text-white hover:bg-[hsl(25,95%,45%)] border-none" : "bg-primary text-primary-foreground hover:bg-primary/90"}`}>
+                    <a href={`https://wa.me/94760317477?text=${pkg.msg}%20%E2%80%94%20can%20you%20send%20me%20the%20details%3F`} target="_blank" rel="noopener noreferrer">Get Started →</a>
+                  </Button>
+                </div>
+              ))}
+            </div>
+
+            <div className="mb-10">
+              <PaybackCard />
+            </div>
+
+            {/* Video creation add-ons */}
+            <div className="bg-card border border-border rounded-2xl p-6 mb-6">
+              <h3 className="font-heading text-lg md:text-xl font-extrabold mb-2">Video Creation Add-Ons</h3>
+              <p className="text-sm text-muted-foreground mb-5 max-w-3xl">Need extra reels or landscape video content beyond your package? Add them on individually — and unlike most agencies, we can also get your business listed and advertised on Findit.lk and StudyWay.lk as part of the package.</p>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm">
+                  <thead>
+                    <tr className="border-b border-border bg-secondary">
+                      <th className="text-left p-3 font-semibold">Service</th>
+                      <th className="text-left p-3 font-semibold text-[hsl(25,95%,53%)]">Price</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {[
+                      ["45-second Reel Video Creation", "LKR 30,000 + travel cost"],
+                      ["Landscape Video Creation", "LKR 40,000+ + travel cost"],
+                    ].map((row, i) => (
+                      <tr key={i} className="border-b border-border last:border-0">
+                        <td className="p-3">{row[0]}</td>
+                        <td className="p-3 font-semibold">{row[1]}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div className="bg-card border border-border rounded-2xl p-6 text-center">
+              <p className="text-sm text-muted-foreground">Not sure which package is right for you? <strong className="text-foreground">Chat with us on WhatsApp</strong> — we'll recommend the best plan for your budget and goals in 5 minutes.</p>
+              <Button asChild className="mt-4 bg-[hsl(25,95%,53%)] !text-white hover:bg-[hsl(25,95%,45%)] font-semibold rounded-xl h-11 px-6 border-none">
+                <a href="https://wa.me/94760317477?text=Hi%2C%20I%20need%20help%20choosing%20the%20right%20social%20media%20package%20for%20my%20business" target="_blank" rel="noopener noreferrer">Help Me Choose a Package →</a>
+              </Button>
+            </div>
+
+            {/* Comparison */}
+            <div className="mt-16">
+              <div className="text-center mb-8">
+                <p className="text-xs font-semibold uppercase tracking-widest text-primary mb-3">Why Choose Us</p>
+                <h3 className="font-heading text-xl md:text-2xl font-extrabold">Cypher Digital vs. In-House vs. Freelancer</h3>
+              </div>
+              <div className="overflow-x-auto bg-card border border-border rounded-2xl">
+                <table className="w-full text-xs md:text-sm">
+                  <thead>
+                    <tr className="border-b border-border bg-secondary">
+                      <th className="text-left p-4 font-semibold">Factor</th>
+                      <th className="text-left p-4 font-semibold text-[hsl(25,95%,53%)]">Cypher Digital</th>
+                      <th className="text-left p-4 font-semibold text-muted-foreground">In-House Hire</th>
+                      <th className="text-left p-4 font-semibold text-muted-foreground">Freelancer</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {[
+                      ["Monthly Cost", "Custom Quote — Chat with Us", "LKR 80K–150K + benefits", "LKR 20K–60K (variable)"],
+                      ["Strategy & Planning", "✓ Full strategy included", "Depends on experience", "✗ Rarely included"],
+                      ["Content Design", "✓ Dedicated design team", "One person (limited)", "Basic, inconsistent"],
+                      ["Video / Reels Production", "✓ Included in packages", "Extra cost / skill gap", "✗ Usually extra"],
+                      ["Paid Ads Management", "✓ Meta & TikTok certified", "Training required", "Hit or miss"],
+                      ["Reporting & Analytics", "✓ Monthly detailed report", "Manual, time-consuming", "✗ Rarely provided"],
+                      ["Contract Flexibility", "✓ Month-to-month", "Permanent employee", "Per project / variable"],
+                      ["Sick Days / Leave Cover", "✓ Team always available", "✗ Pages go silent", "✗ No cover"],
+                    ].map((row, i) => (
+                      <tr key={i} className="border-b border-border last:border-0">
+                        <td className="p-4 font-medium">{row[0]}</td>
+                        <td className="p-4 text-primary font-semibold">{row[1]}</td>
+                        <td className="p-4 text-muted-foreground">{row[2]}</td>
+                        <td className="p-4 text-muted-foreground">{row[3]}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <div className="text-center mt-8">
+                <Button asChild size="lg" className="bg-[hsl(25,95%,53%)] !text-white hover:bg-[hsl(25,95%,45%)] font-semibold rounded-xl h-12 px-8 border-none">
+                  <a href="https://wa.me/94760317477?text=Hi%2C%20I%20want%20to%20compare%20Cypher%20Digital%20packages%20for%20my%20business" target="_blank" rel="noopener noreferrer">Find the Right Plan for My Business →</a>
+                </Button>
+              </div>
+            </div>
+
+            {/* Flexible points */}
+            <div className="mt-16 grid sm:grid-cols-2 gap-4">
+              {flexiblePoints.map((point, i) => (
+                <div key={i} className="flex items-start gap-3 bg-card border border-border rounded-xl p-4 hover:border-primary/20 transition-colors">
+                  <CheckCircle className="w-4 h-4 text-primary mt-0.5 shrink-0" />
+                  <span className="text-sm">{point}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* What's Included + Form */}
+      <section className="py-20 lg:py-28" id="whats-included">
+        <div className="container mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-20">
+            <div>
+              <h2 className="font-heading text-2xl md:text-3xl font-extrabold mb-8">What's Included in Our Social Media Management Packages</h2>
+              <div className="space-y-3">
+                {features.map((feature, i) => (
+                  <div key={i} className="flex items-start gap-3 p-3 rounded-lg hover:bg-secondary transition-colors">
+                    <CheckCircle className="w-5 h-5 text-primary mt-0.5 shrink-0" />
+                    <span className="text-sm">{feature}</span>
+                  </div>
                 ))}
+              </div>
+
+              <h3 className="font-heading text-lg font-bold mt-12 mb-6">Why This Works</h3>
+              <div className="space-y-3">
+                {benefits.map((b, i) => (
+                  <div key={i} className="flex items-start gap-3">
+                    <CheckCircle className="w-4 h-4 text-muted-foreground mt-0.5 shrink-0" />
+                    <span className="text-sm text-muted-foreground">{b}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div>
+              <div className="bg-card rounded-2xl p-7 md:p-8 shadow-card border border-border sticky top-24">
+                <h3 className="font-heading text-lg font-bold mb-1.5">Get a Free Quote</h3>
+                <p className="text-sm text-muted-foreground mb-6">
+                  Tell us about your business and we'll create a custom social media marketing strategy.
+                </p>
+                <InquiryForm service="social media management" whatsappNumber={whatsappNumber} />
               </div>
             </div>
           </div>
         </div>
       </section>
 
+      {/* Process Steps */}
+      <section className="py-20 lg:py-28 bg-secondary" id="process">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <p className="text-xs font-semibold uppercase tracking-widest text-primary mb-4">How It Works</p>
+            <h2 className="font-heading text-2xl md:text-3xl font-extrabold">Our Social Media Management Process</h2>
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {processSteps.map((step, i) => (
+              <div key={i} className="text-center group">
+                <div className="w-12 h-12 rounded-full border-2 border-primary/20 text-primary font-heading font-bold text-sm flex items-center justify-center mx-auto mb-4 group-hover:bg-primary group-hover:text-primary-foreground group-hover:border-primary transition-colors">
+                  {String(i + 1).padStart(2, "0")}
+                </div>
+                <h3 className="font-heading text-sm font-bold mb-1.5">{step.title}</h3>
+                <p className="text-xs text-muted-foreground leading-relaxed">{step.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Why Important */}
-      <section className="py-16 lg:py-20 bg-secondary" id="why-important">
+      <section className="py-16 lg:py-20" id="why-important">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
-            <h2 className="font-heading text-2xl md:text-3xl font-extrabold mb-6">Why Choose Our Social Media Marketing Sri Lanka Services?</h2>
+            <h2 className="font-heading text-2xl md:text-3xl font-extrabold mb-6">Why Choose Our Social Media Marketing Services in Sri Lanka?</h2>
             <p className="text-sm text-muted-foreground leading-relaxed mb-8">
               Sri Lanka has a rapidly growing digital audience, with millions of users active daily on social media platforms. Businesses across every industry — from restaurants and fashion brands to real estate companies and educational institutions — are leveraging social media to connect with customers, build brands, and drive sales.
             </p>
@@ -455,6 +699,32 @@ const SocialMediaManagement = () => {
         </div>
       </section>
 
+      {/* Results: links to owner-supplied case studies */}
+      <section className="py-16 lg:py-20 bg-secondary" id="results">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            <p className="text-xs font-semibold uppercase tracking-widest text-primary mb-4">Case Studies</p>
+            <h2 className="font-heading text-2xl md:text-3xl font-extrabold mb-4">Social Media Campaigns We Have Run for Sri Lankan Businesses</h2>
+            <p className="text-sm text-muted-foreground leading-relaxed mb-8">
+              See how social media marketing worked for businesses in different industries. Each case study explains the goal, the channels we used and what changed. Client names are withheld.
+            </p>
+            <div className="grid sm:grid-cols-2 gap-4">
+              {socialCaseStudies.map((study) => (
+                <Link key={study.id} to={study.pagePath!} className="bg-card border border-border rounded-xl p-5 hover:border-primary/30 transition-colors group">
+                  <p className="text-xs font-semibold text-primary mb-1">{study.tag}</p>
+                  <p className="text-sm font-semibold group-hover:text-primary transition-colors">{study.title}</p>
+                </Link>
+              ))}
+            </div>
+            <p className="text-sm text-muted-foreground mt-6">
+              <Link to="/case-studies" className="text-primary font-semibold hover:underline">View all case studies →</Link>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <OurWorkSection service="social media management" showLatestVideos />
+
       {/* Platforms */}
       <section className="py-16 lg:py-20" id="platforms">
         <div className="container mx-auto px-4">
@@ -478,95 +748,6 @@ const SocialMediaManagement = () => {
                 </div>
               ))}
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Our Services */}
-      <section className="py-16 lg:py-20 bg-secondary" id="services">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto">
-            <div className="text-center mb-12">
-              <p className="text-xs font-semibold uppercase tracking-widest text-primary mb-4">What We Offer</p>
-              <h2 className="font-heading text-2xl md:text-3xl font-extrabold">Social Media Management &amp; Marketing Sri Lanka — Services We Offer</h2>
-            </div>
-            <div className="space-y-5">
-              {[
-                { icon: <Target className="w-5 h-5" />, title: "Social Media Strategy Development", desc: "We create a tailored social media strategy based on your industry, target audience, and business goals. Every campaign starts with research, competitor analysis, and clear KPIs." },
-                { icon: <Layers className="w-5 h-5" />, title: "Content Creation & Management", desc: "Our creative team designs and produces posts, Reels, Stories, carousels, and videos that resonate with your audience and reflect your brand identity." },
-                { icon: <Megaphone className="w-5 h-5" />, title: "Social Media Advertising", desc: "We run high-performance paid campaigns on Facebook Ads, Instagram Ads, and TikTok Ads to drive traffic, generate leads, and increase sales." },
-                { icon: <MessageCircle className="w-5 h-5" />, title: "Community Management", desc: "We handle comments, direct messages, and customer queries professionally — building trust and keeping your audience engaged around the clock." },
-                { icon: <BarChart3 className="w-5 h-5" />, title: "Analytics & Reporting", desc: "We track engagement, reach, conversions, and ROI with detailed monthly performance reports so you always know what's working." },
-              ].map((service, i) => (
-                <div key={i} className="bg-card border border-border rounded-xl p-6 flex items-start gap-4 hover:border-primary/20 transition-colors">
-                  <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary shrink-0">{service.icon}</div>
-                  <div>
-                    <h3 className="font-heading text-sm font-bold mb-1">{service.title}</h3>
-                    <p className="text-xs text-muted-foreground leading-relaxed">{service.desc}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* What's Included + Form */}
-      <section className="py-20 lg:py-28" id="whats-included">
-        <div className="container mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-12 lg:gap-20">
-            <div>
-              <h2 className="font-heading text-2xl md:text-3xl font-extrabold mb-8">What's Included in Our Social Media Management Sri Lanka Packages</h2>
-              <div className="space-y-3">
-                {features.map((feature, i) => (
-                  <div key={i} className="flex items-start gap-3 p-3 rounded-lg hover:bg-secondary transition-colors">
-                    <CheckCircle className="w-5 h-5 text-primary mt-0.5 shrink-0" />
-                    <span className="text-sm">{feature}</span>
-                  </div>
-                ))}
-              </div>
-
-              <h3 className="font-heading text-lg font-bold mt-12 mb-6">Why This Works</h3>
-              <div className="space-y-3">
-                {benefits.map((b, i) => (
-                  <div key={i} className="flex items-start gap-3">
-                    <CheckCircle className="w-4 h-4 text-muted-foreground mt-0.5 shrink-0" />
-                    <span className="text-sm text-muted-foreground">{b}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div>
-              <div className="bg-card rounded-2xl p-7 md:p-8 shadow-card border border-border sticky top-24">
-                <h3 className="font-heading text-lg font-bold mb-1.5">Get a Free Quote</h3>
-                <p className="text-sm text-muted-foreground mb-6">
-                  Tell us about your business and we'll create a custom social media marketing strategy.
-                </p>
-                <InquiryForm service="social media management" whatsappNumber={whatsappNumber} />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Process Steps */}
-      <section className="py-20 lg:py-28 bg-secondary" id="process">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <p className="text-xs font-semibold uppercase tracking-widest text-primary mb-4">How It Works</p>
-            <h2 className="font-heading text-2xl md:text-3xl font-extrabold">Our Social Media Management Sri Lanka Process</h2>
-          </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {processSteps.map((step, i) => (
-              <div key={i} className="text-center group">
-                <div className="w-12 h-12 rounded-full border-2 border-primary/20 text-primary font-heading font-bold text-sm flex items-center justify-center mx-auto mb-4 group-hover:bg-primary group-hover:text-primary-foreground group-hover:border-primary transition-colors">
-                  {String(i + 1).padStart(2, "0")}
-                </div>
-                <h3 className="font-heading text-sm font-bold mb-1.5">{step.title}</h3>
-                <p className="text-xs text-muted-foreground leading-relaxed">{step.desc}</p>
-              </div>
-            ))}
           </div>
         </div>
       </section>
@@ -733,7 +914,7 @@ const SocialMediaManagement = () => {
         <div className="container mx-auto px-4 max-w-3xl">
           <div className="text-center mb-12">
             <p className="text-xs font-semibold uppercase tracking-widest text-primary mb-4">FAQ</p>
-              <h2 className="font-heading text-2xl md:text-3xl font-extrabold">Frequently Asked Questions About Social Media Marketing Sri Lanka</h2>
+              <h2 className="font-heading text-2xl md:text-3xl font-extrabold">Frequently Asked Questions About Social Media Marketing in Sri Lanka</h2>
           </div>
           <div className="space-y-4">
             {faqs.map((faq, i) => (
@@ -789,148 +970,6 @@ const SocialMediaManagement = () => {
                 <p className="text-xs text-muted-foreground leading-relaxed">{l.desc}</p>
               </Link>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing */}
-      <OurWorkSection service="social media management" showLatestVideos />
-      <section className="py-20 lg:py-28 bg-secondary" id="pricing">
-        <div className="container mx-auto px-4">
-          <div className="max-w-5xl mx-auto">
-            <div className="text-center mb-12">
-              <p className="text-xs font-semibold uppercase tracking-widest text-primary mb-4">Pricing</p>
-              <h2 className="font-heading text-2xl md:text-3xl font-extrabold">Best Social Media Marketing Sri Lanka Packages — Transparent Pricing, No Lock-in Contracts</h2>
-              <p className="text-sm text-muted-foreground mt-3 max-w-2xl mx-auto">Transparent pricing with no lock-in contracts. Choose a plan that fits your business — and upgrade anytime as you grow.</p>
-              <p className="text-sm text-muted-foreground mt-4 max-w-3xl mx-auto leading-relaxed">
-                Our social media marketing packages in Sri Lanka are built for businesses at every stage of growth. Whether you're a small business needing a professional online presence or an established brand ready to scale with video content and paid advertising, there's a social media marketing package for you — with clear pricing, no hidden fees, and no annual contracts. Every package includes content strategy, custom graphic design, post scheduling, community management, and a detailed monthly analytics report.
-              </p>
-            </div>
-
-            <ExtraReachBadge />
-            <PayOnlyForBoostBanner />
-
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">
-              {[
-                { name: "Basic", price: "LKR 85,000", posts: "12 Posts / Month", desc: "Facebook & Instagram — Perfect for small businesses getting started", features: ["12 Social Media Posts","3 Reel Creations (stock footage, 45 sec)","Special Day Post Creation","Facebook Cover Image Creation","Cross-posting on TikTok","Web Ads Publishing (Findit.lk / StudyWay.lk)","Story Post Sharing","Reports Sharing"], featured: false, msg: "Hi%2C%20I%20am%20interested%20in%20the%20Basic%20package%20(LKR%2085%2C000)" },
-                { name: "Silver", price: "LKR 100,000", posts: "15 Posts / Month", desc: "Facebook & Instagram — For growing brands that want real content", features: ["15 Social Media Posts","3 Reel Creations (4-hr location shoot, editing, posting, 45 sec)","Special Day Post Creation","Facebook Cover Image Creation","TikTok Reels Cross-Posting","Web Ads Publishing (Findit.lk / StudyWay.lk)","One Email Campaign — 350,000 Corporate Database","Story Post Sharing","Report Sharing"], featured: true, msg: "Hi%2C%20I%20am%20interested%20in%20the%20Silver%20package%20(LKR%20100%2C000)" },
-                { name: "Gold", price: "LKR 150,000", posts: "20 Posts / Month", desc: "Facebook, Instagram & LinkedIn — Full-service for serious growth", features: ["20 Social Media Posts","3 Reel Creations (4-hr location shoot, editing, posting, 45 sec)","Special Day Post Creation","Facebook Cover Image Creation","Cross-posting on LinkedIn","TikTok Reels Cross-Posting","Web Ads Publishing (Findit.lk / StudyWay.lk)","Two Email Campaigns — 350,000 Corporate Database","Story Post Sharing","Report Sharing"], featured: false, msg: "Hi%2C%20I%20am%20interested%20in%20the%20Gold%20package%20(LKR%20150%2C000)" },
-                { name: "Platinum", price: "LKR 250,000", posts: "Unlimited Posts / Month", desc: "Facebook, Instagram, LinkedIn & TikTok — Full-scale management", features: ["Unlimited Social Media Posts","8 Reel Creations (8-hr location shoot, editing, posting, 45 sec)","Special Day Post Creation","Facebook Cover Image Creation","Cross-posting on Meta and LinkedIn","TikTok Reels Cross-Posting + Strategy","Web Ads Publishing (Findit.lk / StudyWay.lk)","Four Email Campaigns — 350,000 Corporate Database","Story Post Sharing","Report Sharing"], featured: false, msg: "Hi%2C%20I%20am%20interested%20in%20the%20Platinum%20package%20(LKR%20250%2C000)" },
-              ].map((pkg, i) => (
-                <div key={i} className={`relative bg-card border rounded-2xl p-6 flex flex-col ${pkg.featured ? "border-[hsl(25,95%,53%)] shadow-card lg:scale-[1.02]" : "border-border"}`}>
-                  {pkg.featured && (
-                    <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-[hsl(25,95%,53%)] text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full whitespace-nowrap">Most Popular</span>
-                  )}
-                  <h3 className="font-heading text-xl font-extrabold mb-1">{pkg.name}</h3>
-                  <p className="font-heading text-2xl font-extrabold text-foreground mb-1">{pkg.price}<span className="text-xs font-semibold text-muted-foreground">/month</span></p>
-                  <p className="text-sm font-semibold text-primary mb-1">{pkg.posts}</p>
-                  <p className="text-xs text-muted-foreground mb-5">{pkg.desc}</p>
-                  <ul className="space-y-2 mb-6 flex-1">
-                    {pkg.features.map((f, j) => (
-                      <li key={j} className={`flex items-start gap-2 text-xs ${f === webAdsFeatureText ? "bg-primary/10 border border-primary/25 rounded-lg p-2 -mx-1 font-semibold" : ""}`}>
-                        <CheckCircle className="w-3.5 h-3.5 text-primary mt-0.5 shrink-0" />
-                        <span>{f === webAdsFeatureText ? <WebAdsFeatureLine /> : f}</span>
-                      </li>
-                    ))}
-                  </ul>
-                  <Button asChild className={`w-full font-semibold rounded-xl h-11 ${pkg.featured ? "bg-[hsl(25,95%,53%)] !text-white hover:bg-[hsl(25,95%,45%)] border-none" : "bg-primary text-primary-foreground hover:bg-primary/90"}`}>
-                    <a href={`https://wa.me/94760317477?text=${pkg.msg}%20%E2%80%94%20can%20you%20send%20me%20the%20details%3F`} target="_blank" rel="noopener noreferrer">Get Started →</a>
-                  </Button>
-                </div>
-              ))}
-            </div>
-
-            <div className="mb-10">
-              <PaybackCard />
-            </div>
-
-            {/* Video creation add-ons */}
-            <div className="bg-card border border-border rounded-2xl p-6 mb-6">
-              <h3 className="font-heading text-lg md:text-xl font-extrabold mb-2">Video Creation Add-Ons</h3>
-              <p className="text-sm text-muted-foreground mb-5 max-w-3xl">Need extra reels or landscape video content beyond your package? Add them on individually — and unlike most agencies, we can also get your business listed and advertised on Findit.lk and StudyWay.lk as part of the package.</p>
-              <div className="overflow-x-auto">
-                <table className="w-full text-sm">
-                  <thead>
-                    <tr className="border-b border-border bg-secondary">
-                      <th className="text-left p-3 font-semibold">Service</th>
-                      <th className="text-left p-3 font-semibold text-[hsl(25,95%,53%)]">Price</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {[
-                      ["45-second Reel Video Creation", "LKR 30,000 + travel cost"],
-                      ["Landscape Video Creation", "LKR 40,000+ + travel cost"],
-                    ].map((row, i) => (
-                      <tr key={i} className="border-b border-border last:border-0">
-                        <td className="p-3">{row[0]}</td>
-                        <td className="p-3 font-semibold">{row[1]}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            </div>
-
-            <div className="bg-card border border-border rounded-2xl p-6 text-center">
-              <p className="text-sm text-muted-foreground">Not sure which package is right for you? <strong className="text-foreground">Chat with us on WhatsApp</strong> — we'll recommend the best plan for your budget and goals in 5 minutes.</p>
-              <Button asChild className="mt-4 bg-[hsl(25,95%,53%)] !text-white hover:bg-[hsl(25,95%,45%)] font-semibold rounded-xl h-11 px-6 border-none">
-                <a href="https://wa.me/94760317477?text=Hi%2C%20I%20need%20help%20choosing%20the%20right%20social%20media%20package%20for%20my%20business" target="_blank" rel="noopener noreferrer">Help Me Choose a Package →</a>
-              </Button>
-            </div>
-
-            {/* Comparison */}
-            <div className="mt-16">
-              <div className="text-center mb-8">
-                <p className="text-xs font-semibold uppercase tracking-widest text-primary mb-3">Why Choose Us</p>
-                <h3 className="font-heading text-xl md:text-2xl font-extrabold">Cypher Digital vs. In-House vs. Freelancer</h3>
-              </div>
-              <div className="overflow-x-auto bg-card border border-border rounded-2xl">
-                <table className="w-full text-xs md:text-sm">
-                  <thead>
-                    <tr className="border-b border-border bg-secondary">
-                      <th className="text-left p-4 font-semibold">Factor</th>
-                      <th className="text-left p-4 font-semibold text-[hsl(25,95%,53%)]">Cypher Digital</th>
-                      <th className="text-left p-4 font-semibold text-muted-foreground">In-House Hire</th>
-                      <th className="text-left p-4 font-semibold text-muted-foreground">Freelancer</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {[
-                      ["Monthly Cost", "Custom Quote — Chat with Us", "LKR 80K–150K + benefits", "LKR 20K–60K (variable)"],
-                      ["Strategy & Planning", "✓ Full strategy included", "Depends on experience", "✗ Rarely included"],
-                      ["Content Design", "✓ Dedicated design team", "One person (limited)", "Basic, inconsistent"],
-                      ["Video / Reels Production", "✓ Included in packages", "Extra cost / skill gap", "✗ Usually extra"],
-                      ["Paid Ads Management", "✓ Meta & TikTok certified", "Training required", "Hit or miss"],
-                      ["Reporting & Analytics", "✓ Monthly detailed report", "Manual, time-consuming", "✗ Rarely provided"],
-                      ["Contract Flexibility", "✓ Month-to-month", "Permanent employee", "Per project / variable"],
-                      ["Sick Days / Leave Cover", "✓ Team always available", "✗ Pages go silent", "✗ No cover"],
-                    ].map((row, i) => (
-                      <tr key={i} className="border-b border-border last:border-0">
-                        <td className="p-4 font-medium">{row[0]}</td>
-                        <td className="p-4 text-primary font-semibold">{row[1]}</td>
-                        <td className="p-4 text-muted-foreground">{row[2]}</td>
-                        <td className="p-4 text-muted-foreground">{row[3]}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-              <div className="text-center mt-8">
-                <Button asChild size="lg" className="bg-[hsl(25,95%,53%)] !text-white hover:bg-[hsl(25,95%,45%)] font-semibold rounded-xl h-12 px-8 border-none">
-                  <a href="https://wa.me/94760317477?text=Hi%2C%20I%20want%20to%20compare%20Cypher%20Digital%20packages%20for%20my%20business" target="_blank" rel="noopener noreferrer">Find the Right Plan for My Business →</a>
-                </Button>
-              </div>
-            </div>
-
-            {/* Flexible points */}
-            <div className="mt-16 grid sm:grid-cols-2 gap-4">
-              {flexiblePoints.map((point, i) => (
-                <div key={i} className="flex items-start gap-3 bg-card border border-border rounded-xl p-4 hover:border-primary/20 transition-colors">
-                  <CheckCircle className="w-4 h-4 text-primary mt-0.5 shrink-0" />
-                  <span className="text-sm">{point}</span>
-                </div>
-              ))}
-            </div>
           </div>
         </div>
       </section>

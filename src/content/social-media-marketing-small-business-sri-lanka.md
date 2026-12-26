@@ -2,7 +2,7 @@
 
 You started your business to sell, cook, teach, design or fix things, not to spend every evening making Facebook posts. But your customers are on Facebook, Instagram, TikTok and WhatsApp, and if your page goes quiet, they go to the shop that posted yesterday.
 
-Cypher Digital handles social media for small businesses across Sri Lanka. We plan your posts, design them, shoot reels, run your ads and reply to the questions that come in, so your page keeps bringing customers while you run the business.
+Cypher Digital handles social media for small businesses across Sri Lanka. We plan your posts, design them, shoot reels, run your ads and reply to the questions that come in, so your page keeps bringing customers while you run the business. For the full service and all packages, see [social media marketing in Sri Lanka](/social-media-management-sri-lanka).
 
 Clear monthly pricing in rupees. No long-term contract. You keep full ownership of your pages.
 

@@ -60,3 +60,8 @@
 - [x] Eight more owner-supplied campaign case studies (2026-12-15): cards on /case-studies (now 18 campaigns) plus their own pages, prerendered and in the sitemap.
 - [x] Our Portfolio section (videos, behind the scenes, creatives) under every individual case study page (owner 2026-12-15).
 - [x] Name Studyway.lk and Findit.lk on the two SEO case studies as Sri Lanka's number one in their category (owner 2026-12-15)
+
+## 2026-12-26 Social Media Management page rearranged for "social media marketing Sri Lanka"
+- [x] Sections reordered (services, packages, process, proof early), repeated exact phrase made natural, case study links block added
+- [x] Early keyword links from small-business page and two blog posts; other competing pages already linked early
+- [ ] Owner: publish, request indexing, backlinks, Google reviews; send 28-day export in 3-4 weeks
